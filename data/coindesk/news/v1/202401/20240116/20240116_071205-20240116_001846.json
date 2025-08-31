@@ -1,0 +1,3554 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 42409055,
+        "GUID": "GJVPKSa3D710Liw1gcC4Ml",
+        "PUBLISHED_ON": 1705389125,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/dd58bb92e2164658d6c3d25a4e25a384db5620cf-1440x810.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Bitcoin's 'Sell The Fact' Pullback Came From Binance, OKX: Kaiko ",
+        "SUBTITLE": "The cumulative volume delta (CVD) indicator show traders from Binance have led the so-called \"sell-the-fact\" pullback in bitcoin.",
+        "AUTHORS": "Omkar Godbole",
+        "URL": "https://coindesk.com/markets/2024/01/16/bitcoins-sell-the-fact-pullback-came-from-binance-okx-kaiko",
+        "SOURCE_ID": 5,
+        "BODY": "Bitcoin [BTC] has come under pressure since spot exchange-traded funds (ETF) began trading in the U.S. last Thursday. Data tracked by Paris-based Kaiko show the selling pressure has been concentrated on Binance, the leading crypto exchange by trading volumes, OKX, and Upbit.\n\nBitcoin, the leading cryptocurrency by market value, changed hands at $42,700 at press time, representing a 12% drop from the high of $48,975 reached Thursday. The price drop seems to have stemmed from traders taking profits on long (buy) positions initiated in anticipation of ETFs\u2019 debut.\n\nAn indicator called the cumulative volume delta (CVD) shows traders from Binance led the so-called \u201csell-the-fact\u201d pullback in bitcoin. The CVD tracks the net difference between buying and selling volumes over time, offering a total of net bullish/bearish pressures in the market. Positive values indicate excess purchase volume, while negative values suggest otherwise.\n\nBinance\u2019s spot market CVD flipped positive last Thursday and has been falling ever since, representing a capital outflow equivalent to nearly 5,000 BTC, data tracked by Kaiko show. South Korea\u2019s Upbit has seen the second-largest net capital outflow, followed by Itbit and OKX.\n\n\u201cThe ETFs began trading last Thursday, with a strong surge in cumulative volume delta (CVD) across all major exchanges; a net of nearly 3k BTC was market bought on Binance in the hour surrounding market open in the U.S. However, as some had feared, sell the news took hold, and Binance\u2019s CVD quickly fell into the negative, as did OKX\u2019s,\u201d Kaiko said in a weekly report published Monday.\n\n\u201cItbit, another institutional exchange, though with lower volumes, showed consistent selling, along with Upbit, showing consistent selling with few retraces,\u201d Kaiko added.\n\nThe CVD on Coinbase, the custody partner for most of the ETFs, and Bitstamp has held positive, implying a net capital inflow amid the price weakness.\n\nPer some analysts, prices could slide further to $40,000 and lower before the pullback runs out of steam. The initial performance of the ETFs has been weak relative to Bloomberg analysts\u2019 projection of $4 billion in inflows on the first day alone, which supports the case for a deeper price drop.",
+        "KEYWORDS": "Bitcoin|Binance|OKX|Upbit|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743002537,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480467,
+        "GUID": "https://thecryptobasic.com/?p=69304",
+        "PUBLISHED_ON": 1705388892,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+        "TITLE": "Shiba Inu (SHIB) Reveals Its \u201cTrue Strength\u201d",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecryptobasic.com/2024/01/16/shiba-inu-shib-reveals-its-true-strength/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=shiba-inu-shib-reveals-its-true-strength",
+        "SOURCE_ID": 65,
+        "BODY": "The Shiba Inu ecosystem team has revealed the major benefit of having the ShibArmy by its side. No matter how\u2026 The post Shiba Inu (SHIB) Reveals Its \u201cTrue Strength\u201d first appeared on The Crypto Basic .",
+        "KEYWORDS": "Market|SHIB|Shiba Inu",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705389122,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 65,
+            "SOURCE_KEY": "thecryptobasic",
+            "NAME": "The Crypto Basic",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+            "URL": "https://thecryptobasic.com/category/latest-crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673258252
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480365,
+        "GUID": "https://cryptonews.com/?p=151767",
+        "PUBLISHED_ON": 1705388816,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22480365.jpeg",
+        "TITLE": "SEC Agrees to Postpone Terraform Labs Trial Pending Do Kwon\u2019s Extradition",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/sec-agrees-to-postpone-terraform-labs-trial-pending-do-kwons-extradition.htm",
+        "SOURCE_ID": 52,
+        "BODY": "The U.S. Securities and Exchange Commission (SEC) has filed in agreement with Terraform Labs to postpone the civil trial against Do Kwon and his former company, amid ongoing extradition proceedings. According to Reuters, in its recent court filing in Manhattan federal court, the SEC has requested a modest postponement of the originally scheduled January 29 The post SEC Agrees to Postpone Terraform Labs Trial Pending Do Kwon\u2019s Extradition appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|Do Kwon|SEC|Terraform Labs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705388847,
+        "UPDATED_ON": 1705388848,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 34,
+                "NAME": "LUNA",
+                "CATEGORY": "LUNA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480341,
+        "GUID": "https://en.bitcoinsistemi.com/goldman-sachs-economists-predicted-when-and-how-many-times-the-fed-will-cut-interest-rates-in-2024/",
+        "PUBLISHED_ON": 1705388765,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/81/default.png",
+        "TITLE": "Goldman Sachs Economists Predicted When and How Many Times the Fed Will Cut Interest Rates in 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.bitcoinsistemi.com/goldman-sachs-economists-predicted-when-and-how-many-times-the-fed-will-cut-interest-rates-in-2024/",
+        "SOURCE_ID": 81,
+        "BODY": "Analysts from Goldman Sachs made some predictions about when the FED will start reducing interest rates. Continue Reading: Goldman Sachs Economists Predicted When and How Many Times the Fed Will Cut Interest Rates in 2024",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705388767,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 81,
+            "SOURCE_KEY": "bitcoinsistemi",
+            "NAME": "BitcoinSistemi",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/81/default.png",
+            "URL": "https://en.bitcoinsistemi.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497750,
+            "CREATED_ON": 1692873798,
+            "UPDATED_ON": 1692873836
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480296,
+        "GUID": "https://news.bitcoin.com/?p=628256",
+        "PUBLISHED_ON": 1705388411,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22480296.jpeg",
+        "TITLE": "Ukrainian Police Collaborate With Europol to Apprehend Alleged Cryptojacking Mastermind",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/ukrainian-police-collaborate-with-europol-to-apprehend-alleged-cryptojacking-mastermind/",
+        "SOURCE_ID": 14,
+        "BODY": "The Ukrainian police, in collaboration with Europol, recently apprehended the alleged mastermind behind a cryptojacking scheme. According to a statement released by Europol, the arrest underscores why the private sector should collaborate with law enforcement. Law Enforcement and Private Sector Collaboration The Ukrainian police recently arrested a 29-year-old man accused of masterminding a complex cryptojacking",
+        "KEYWORDS": "Regulation|Crypto|crypto mining|Cryptocurrency|cryptojacking|Europol|Law Enforcement",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705388655,
+        "UPDATED_ON": 1705388655,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480224,
+        "GUID": "https://www.cryptopolitan.com/?p=445108",
+        "PUBLISHED_ON": 1705388367,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22480224.jpeg",
+        "TITLE": "Christians More Likely to Embrace AI in the Workplace, Survey Finds",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/christians-embrace-ai-in-the-workplace/",
+        "SOURCE_ID": 43,
+        "BODY": "A recent survey conducted by the Barna Group in the United States has shed light on using artificial intelligence (AI) technology among religious groups, particularly Christians. The survey, titled \u201c4 Ways U.S. Adults Are Embracing Artificial Intelligence (or Not),\u201d analyzed responses from over 1,500 adults to understand the impact of AI in the workforce and",
+        "KEYWORDS": "AI in Daily Life|AI|AI in faith and sprituality|AI in the workplace|Christians",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705388388,
+        "UPDATED_ON": 1705388390,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480222,
+        "GUID": "https://www.cryptopolitan.com/?p=445114",
+        "PUBLISHED_ON": 1705388292,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22480222.jpeg",
+        "TITLE": "IMF Director distinguishes between crypto assets and currency",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/imf-director-on-crypto-assets-and-currency/",
+        "SOURCE_ID": 43,
+        "BODY": "In the wake of the recent approval of Bitcoin spot exchange-traded funds (ETFs) in the United States, the International Monetary Fund (IMF) Managing Director Kristalina Georgieva, has offered her perspective on the cryptocurrency market. While the ETF approval has generated considerable excitement within the crypto industry, Georgieva has expressed critical views about the nature of",
+        "KEYWORDS": "Industry News|imf",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705388388,
+        "UPDATED_ON": 1705388389,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22480035,
+        "GUID": "https://cryptonews.com/?p=151759",
+        "PUBLISHED_ON": 1705387789,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22480035.jpeg",
+        "TITLE": "Circle CEO Jeremy Allaire Expects US to Pass Stablecoin Legislation in 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/circle-ceo-jeremy-allaire-expects-us-to-pass-stablecoin-legislation-in-2024.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Circle CEO Jeremy Allaire has expressed his confidence in the United States finally passing long-awaited stablecoin legislation this year. In a recent interview with CNBC at the World Economic Forum\u2019s annual meeting in Davos, Switzerland, Allaire said there is growing momentum in the country\u2019s efforts to regulate digital currencies tied to the US dollar. \u201cI The post Circle CEO Jeremy Allaire Expects US to Pass Stablecoin Legislation in 2024 appeared first on Cryptonews .",
+        "KEYWORDS": "Altcoin News|Circle|Regulation|Stablecoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705387797,
+        "UPDATED_ON": 1705387797,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479948,
+        "GUID": "https://coinpedia.org/?p=261598",
+        "PUBLISHED_ON": 1705387439,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "CRV Price Teases Reversal To $1 Despite Immense Bearish Stress",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/crv-price-teases-reversal-to-1-despite-immense-bearish-stress/",
+        "SOURCE_ID": 53,
+        "BODY": "The post CRV Price Teases Reversal To $1 Despite Immense Bearish Stress appeared first on Coinpedia Fintech News Despite the remarkable comeback in Q4 2023 with the overall market recovery, the CRV price hardly gave a 4% overall return in 2023. Taking a few bearish step-downs, the Curve DAO token price falls by 23% from the height of $0.72. The recent pullback in the CRV price limits the possibility of a golden crossover \u2026",
+        "KEYWORDS": "Price Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705387511,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 18,
+                "NAME": "CRV",
+                "CATEGORY": "CRV"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479909,
+        "GUID": "https://cryptonews.com/?p=151774",
+        "PUBLISHED_ON": 1705387380,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22479909.jpeg",
+        "TITLE": "Pro Crypto Candidate Vivek Ramaswamy Drops Out of U.S Presidential Race",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/pro-crypto-candidate-vivek-ramaswamy-drops-out-of-u-s-presidential-race.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Pro crypto Republican presidential candidate Vivek Ramaswamy has suspended his campaign after securing a fourth-place finish in Iowa. Ramaswamy, who had pledged to streamline the Securities and Exchange Commission (SEC) and advocate for a clear crypto policy if elected, announced the suspension during his concession speech. Expressing gratitude to his supporters, Ramaswamy also made a The post Pro Crypto Candidate Vivek Ramaswamy Drops Out of U.S Presidential Race appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|News|Crypto Regulations|Donald Trump|USA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705387412,
+        "UPDATED_ON": 1705387414,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479557,
+        "GUID": "https://www.cryptopolitan.com/?p=445092",
+        "PUBLISHED_ON": 1705386209,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22479557.jpeg",
+        "TITLE": "ProBit Global Announces Exclusive 50% Discount on MUSIC Tokens",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/probit-global-announces-exclusive-50-discount-on-music-tokens/",
+        "SOURCE_ID": 43,
+        "BODY": "Vilnius, Lithuania, January 16th, 2024, Chainwire ProBit Global, a top 20 global cryptocurrency exchange, is excited to announce an exclusive promotion providing its users the opportunity to purchase Gala Music (MUSIC) tokens at a 50% discount. The limited-time offer will run from January 23rd to 29th, 2024. Load Up on Limited-Time Token Discounts Through the",
+        "KEYWORDS": "Press Release|bitcoin|crypto|exchange|Funding|Token|web3",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705386285,
+        "UPDATED_ON": 1705386287,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479475,
+        "GUID": "https://coinpedia.org/?p=261581",
+        "PUBLISHED_ON": 1705386029,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Flare Price Hypes Post Google Cloud Announcement! What\u2019s Next For FLR Price?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/flare-price-hypes-post-google-cloud-announcement-whats-next-for-flr-price/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Flare Price Hypes Post Google Cloud Announcement! What\u2019s Next For FLR Price? appeared first on Coinpedia Fintech News The cryptocurrency market witnessed a stable weekend as the top tokens displayed a sideways trend, indicating a cool-off from the price action the industry had recently recorded. On the other hand, mid-cap altcoins have gained significant momentum in recent days, highlighting a switch of interest among investors. Following the news of Google Cloud possibly joining \u2026",
+        "KEYWORDS": "Price Analysis|Altcoins",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705386093,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 122,
+                "NAME": "FLR",
+                "CATEGORY": "FLR"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479382,
+        "GUID": "https://coinpedia.org/?p=261572",
+        "PUBLISHED_ON": 1705385806,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Vivek Ramaswamy is Dropped Out from the 2024 US Presidential Race",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/vivek-ramaswamy-is-dropped-out-from-the-2024-us-presidential-race/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Vivek Ramaswamy is Dropped Out from the 2024 US Presidential Race appeared first on Coinpedia Fintech News Vivek Ramaswamy began his journey as a presidential candidate on February 21, 2023. Ramaswamy was inspired by Donald Trump\u2019s 2016 victory who once served himself as president of the US. On January 15, 2024, Vivek Ramaswamy announced the end of his presidential campaign after Trump\u2019s win in the Iowa caucus. The presidential candidate Vivek Ramaswamy \u2026",
+        "KEYWORDS": "News|Crypto news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705385825,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479380,
+        "GUID": "https://coinpedia.org/?p=261574",
+        "PUBLISHED_ON": 1705385784,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Dogecoin Price Prediction 2024, Is it the End of the Legendary DOGE?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/press-release/dogecoin-price-prediction-2024-is-it-the-end-of-legendary-doge/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Dogecoin Price Prediction 2024, Is it the End of the Legendary DOGE? appeared first on Coinpedia Fintech News As the crypto landscape moves into 2024, with Bitcoin edging towards the $50K mark, the entire altcoin market, including meme coins like Dogecoin (DOGE) is imbued with a bullish sentiment. This optimism is driven by several fundamental catalysts and events that are expected to ignite a new bull run. However, Dogecoin\u2019s current price dynamics suggest \u2026",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705385825,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479349,
+        "GUID": "https://en.coin-turk.com/?p=125083",
+        "PUBLISHED_ON": 1705385688,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22479349.jpeg",
+        "TITLE": "Crypto Market Update: Bitcoin and Altcoins\u2019 Latest Status",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/crypto-market-update-bitcoin-and-altcoins-latest-status-2/",
+        "SOURCE_ID": 79,
+        "BODY": "Stagnant day in crypto, with some altcoins diverging from Bitcoin. Bitcoin price slightly up, altcoins like Ethereum and BNB show mixed results. Continue Reading: Crypto Market Update: Bitcoin and Altcoins\u2019 Latest Status",
+        "KEYWORDS": "Altcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705385731,
+        "UPDATED_ON": 1705385732,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42418854,
+        "GUID": "ha93388BwWkPe8xtcUCnFt",
+        "PUBLISHED_ON": 1705385466,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/9ee714c74cc76ee21d23a2df6cc79b884cfa5381-1920x1080.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Binance Thailand Crypto Exchange Open for Trading ",
+        "SUBTITLE": "The crypto exchange is a joint venture between Binance and Thailand's Gulf Innova.",
+        "AUTHORS": "Sam Reynolds",
+        "URL": "https://coindesk.com/business/2024/01/16/binance-thailand-crypto-exchange-open-for-trading",
+        "SOURCE_ID": 5,
+        "BODY": "Binance and Gulf Innova, a subsidiary of Gulf Energy Development, said that their joint venture crypto exchange Binance Thailand is now open for trading.\n\n\u201cWe are deeply humbled to finally announce the launch of our local platform to the general public in Thailand. Over the past year, we have been working closely with Thai regulators, putting substantial effort into detailed planning,\u201d Nirun Fuwattananukul, CEO of Gulf Binance, said in a statement.\n\nBinance TH offers digital asset exchange services with Thai baht trading pairs and integrates with local banks in Thailand while also partnering with Binance Kazakhstan for brokerage services under the supervision of Thailand\u2019s SEC, the company said in a release.\n\n\u201cWith the full operation of Binance TH by our Thai joint venture to the general public in Thailand, we will uphold our unwavering commitment to security, transparency, and service quality. Blockchain technology and digital assets carry the power to bring about financial inclusion,\" Richard Teng, CEO of Binance, added in a release. \u201cThis is a strategic step forward, setting the stage for Thailand\u2019s impending role as a key player in the global digital finance landscape.\u201d\n\nThe exchange secured a license from Thailand\u2019s Ministry of Finance to establish a regulated crypto exchange and broker in May of last year, CoinDesk previously reported.\n\nBinance first announced the joint venture in January 2022.",
+        "KEYWORDS": "Binance|Thailand|Gulf Energy",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004027,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479048,
+        "GUID": "https://coinedition.com/?p=362760",
+        "PUBLISHED_ON": 1705384800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+        "TITLE": "KuCoin To List Manta Network\u2019s Native Token on Spot Trading",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinedition.com/kucoin-to-list-manta-networks-native-token-on-spot-trading/",
+        "SOURCE_ID": 7,
+        "BODY": "Renowned centralized cryptocurrency exchange KuCoin has announced its support for the Manta Network, a modular blockchain focused on zero-knowledge (ZK) applications. In a recent statement via its official blog and X handle, KuCoin disclosed plans to list the native token of Manta Network, MANTA. In the notification, KuCoin expressed pride in supporting the native token The post KuCoin To List Manta Network\u2019s Native Token on Spot Trading appeared first on Coin Edition .",
+        "KEYWORDS": "News|KuCoin (KCS)|Market News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705384845,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 7,
+            "SOURCE_KEY": "coinquora",
+            "NAME": "Coin Edition",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+            "URL": "https://coinedition.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497768,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673259737
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 143,
+                "NAME": "ZK",
+                "CATEGORY": "ZK"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42418860,
+        "GUID": "ha93388BwWkPe8xtcUCnN7",
+        "PUBLISHED_ON": 1705383935,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/aa7695ad4f6e23063b400a36f7b53fe14ead6aae-4000x2250.jpg?w=300&h=300&fit=crop",
+        "TITLE": "OKX\u2019s Middle East Business Wins Dubai Virtual Assets License",
+        "SUBTITLE": "OKX Middle East Fintech FZE will be offering local currency trading pairs such as AED/BTC, AED/ETH, and more in the coming weeks, said OKX General Manager for MENA Region Rifad Mahasneh. ",
+        "AUTHORS": "Ian Allison",
+        "URL": "https://coindesk.com/business/2024/01/16/okxs-middle-east-business-wins-dubai-virtual-assets-license",
+        "SOURCE_ID": 5,
+        "BODY": "OKX Middle East Fintech FZE, the cryptocurrency exchange\u2019s Dubai-based subsidiary, has received a license from the Dubai Virtual Assets Regulatory Authority (VARA), which will be put into full operational use within the next few weeks, the firm said on Tuesday.\n\nThe Dubai virtual assets services provider (VASP) license will enable fiat transactions and allow the firm to provide spot services and spot pairs to institutional and retail customers via the exchanges and its app.\n\nDubai is fast becoming the preferred destination for much of the crypto cognoscenti. OKX, which now ranks as the world\u2019s second-largest exchange by volume, had been given a preparatory license by VARA back in June of last year, but the latest announcement updates this to the operational level.\n\n\u201cThis allows us to offer services to UAE residents, which we\u2019re going after, including spot trading and fiat-related services, which means deposits and withdrawals of local currency, United Arab Emirates dirham (AED),\u201d said Rifad Mahasneh, OKX General Manager for the MENA Region in an interview. \u201cIn addition to that, we\u2019ll be offering local currency trading pairs, so AED/BTC, AED/ETH, and the others, which is something new that we\u2019re doing.\u201d\n\n\n",
+        "KEYWORDS": "OKX",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004028,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479262,
+        "GUID": "https://thecryptobasic.com/?p=69296",
+        "PUBLISHED_ON": 1705383901,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+        "TITLE": "Ripple CTO Sheds Light on 25 Billion XRP Transaction Attempt",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecryptobasic.com/2024/01/16/ripple-cto-sheds-light-on-25-billion-xrp-transaction-attempt/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ripple-cto-sheds-light-on-25-billion-xrp-transaction-attempt",
+        "SOURCE_ID": 65,
+        "BODY": "The Ripple CTO David Schwartz recently shed light on the 25 billion XRP transaction attempt, which sought to exploit Bitfinex\u2026 The post Ripple CTO Sheds Light on 25 Billion XRP Transaction Attempt first appeared on The Crypto Basic .",
+        "KEYWORDS": "Market|Bitfinex|Ripple CTO|XRP|XRP Ledger|XRPL",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705385514,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 65,
+            "SOURCE_KEY": "thecryptobasic",
+            "NAME": "The Crypto Basic",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+            "URL": "https://thecryptobasic.com/category/latest-crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673258252
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478780,
+        "GUID": "https://coinpedia.org/?p=261569",
+        "PUBLISHED_ON": 1705383898,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Bitcoin Rejects From the Key Area: Sentiments May Go Bearish with a Fresh Descending Curve",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/bitcoin-rejects-from-the-key-area-sentiments-may-go-bearish-with-a-fresh-descending-curve/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Bitcoin Rejects From the Key Area: Sentiments May Go Bearish with a Fresh Descending Curve appeared first on Coinpedia Fintech News With the prices of the majority of the tokens hovering within a minor range, the markets display more uncertainty over the impending trend. With a massive 51% drop in trading volume in the last 24 hours, the markets remain trapped within a narrow range. In the meantime, the Bitcoin price is trying hard to reach \u2026",
+        "KEYWORDS": "Price Analysis|Bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383966,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42418857,
+        "GUID": "ha93388BwWkPe8xtcUCnHx",
+        "PUBLISHED_ON": 1705383541,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/2efd57d031b8390a098fbae91a7867bb06da3712-1920x1080.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Vivek Ramaswamy, Crypto-Friendly U.S. Presidential Candidate, Suspends Campaign",
+        "SUBTITLE": "The former biotech executive was the only Republican contender to have a crypto plan.",
+        "AUTHORS": "Sam Reynolds",
+        "URL": "https://coindesk.com/policy/2024/01/16/vivek-ramaswamy-crypto-friendly-us-presidential-candidate-suspends-campaign",
+        "SOURCE_ID": 5,
+        "BODY": "Vivek Ramaswamy \u2013 who pledged to lay off most of the Securities and Exchange Commission (SEC) and direct a path for digital assets policy if elected President\u2013 suspended his campaign for Republican leadership after a fourth-place finish in Iowa.\n\nIn his concession speech, Ramaswamy thanked his supporters and endorsed former President Donald Trump.\n\n\u201cI\u2019m going to appear with Donald Trump at a rally in New Hampshire to lay out what I see and what we see for the future of the country,\u201d he said.\n\nRamaswamy\u2019s crypto plan emphasized safeguarding software developers and unhosted digital wallets, treating most cryptocurrencies as commodities, and significantly reducing the SEC\u2019s influence in the crypto sector.\n\n\u201cA big part of what we\u2019re missing today is clarity from our regulators,\u201d Ramaswamy said in a prior interview with CoinDesk TV. \u201cWhat we\u2019re going to have is rescinding any of those regulations that are allowing the regulatory state to go after perfectly legal behavior, but by claiming that somehow it shouldn\u2019t exist because they don\u2019t like it. All of that can end on my watch.\n\nDuring a Republican leadership debate in December, Ramaswamy said that regulations need to play catch-up to the fast-moving world of digital assets.\n\n\u201cThe fact that SBF was able to do what he did FTX shows that whatever they have is the current framework isn\u2019t working,\u201d he said on stage.\n\n\"It\u2019s nothing short of embarrassing that Gary Gensler, the SEC chair, couldn\u2019t even confirm in front of Congress whether Ethereum is a regulated security,\u201d he said during the December debate, referring to the debate inside the SEC on whether ether (ETH) is a security.\n\n\u201cThis is another example of the administrative state going too far,\u201d he continued.\n\nThe SEC is withholding from CoinDesk the emails and notes that influenced William Hinman\u2019s pivotal 2018 speech at the Yahoo Markets Summit, only providing heavily redacted versions, where he declared ether not a security, a significant moment in cryptocurrency history.\n\nAccording to a disclosure from earlier this year, Ramaswamy owns between $100,001-$250,000 of bitcoin [BTC] in a Coinbase (COIN) account and between $15,001 and $50,000 in ether.\n\nSee more: Vivek Ramaswamy Discusses Crypto Policy Changes If Elected President\n\n\n",
+        "KEYWORDS": "Vivek ramaswamy|Republican|Republican Party",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004028,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478627,
+        "GUID": "https://en.coin-turk.com/?p=125077",
+        "PUBLISHED_ON": 1705383287,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22478627.jpeg",
+        "TITLE": "Large Bitcoin Wallets Move Old BTC Amid Market Uncertainty",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/large-bitcoin-wallets-move-old-btc-amid-market-uncertainty/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin price remains quiet around $42,000 after ETF approval. Large wallet addresses actively transfer old BTC, reducing average age. Continue Reading: Large Bitcoin Wallets Move Old BTC Amid Market Uncertainty",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383412,
+        "UPDATED_ON": 1705383413,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478564,
+        "GUID": "https://coinpedia.org/?p=261560",
+        "PUBLISHED_ON": 1705383098,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Bitcoin ETF Approval Leads to Massive BTC Shift by Grayscale: A Liquidity Threat?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/bitcoin-etf-approval-leads-to-massive-btc-shift-by-grayscale-a-liquidity-threat/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Bitcoin ETF Approval Leads to Massive BTC Shift by Grayscale: A Liquidity Threat? appeared first on Coinpedia Fintech News Following the approval of 11 spot Bitcoin ETFs, several firms are reshuffling their Bitcoin holdings, raising concerns of a potential sell-off or liquidation in the current complex market conditions. Grayscale\u2019s Massive Bitcoin Transfer After Spot ETF Approval Casts Doubt Grayscale Investments, notably, has moved thousands of Bitcoin to multiple addresses within 30 days, sparking speculation \u2026",
+        "KEYWORDS": "News|Bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383164,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478561,
+        "GUID": "https://www.cryptonewsz.com/?p=237409",
+        "PUBLISHED_ON": 1705383073,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+        "TITLE": "Crypto Gold: New Bitcoin rival for Ethereum users forecasted to yield massive $44000 per 1K invested",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptonewsz.com/crypto-gold-new-bitcoin-rival-for-ethereum-users-forecasted-to-yield-massive-44000-per-1k-invested/",
+        "SOURCE_ID": 40,
+        "BODY": "The Mollars Initial Coin Offering has started off strong for a second week. As global trading markets open today, the $MOLLARS token presale saw a big increase in buys this morning. Now, numbers are expected to jump upwards further as a decentralized finance [DeFi] analyst from the Baltimore Post Examiner published a positive prediction for \u2026",
+        "KEYWORDS": "Presales",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383160,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 40,
+            "SOURCE_KEY": "cryptonewsz",
+            "NAME": "CryptoNewsZ",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+            "URL": "https://www.cryptonewsz.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497778,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680683988
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 205,
+                "NAME": "TOKEN SALE",
+                "CATEGORY": "TOKEN SALE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478619,
+        "GUID": "https://news.bitcoin.com/?p=628139",
+        "PUBLISHED_ON": 1705383029,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22478619.jpeg",
+        "TITLE": "Ripple\u2019s XRP Ousted From Hong Kong Virtual Asset Consortium\u2019s Top Crypto Index",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/ripples-xrp-ousted-from-hong-kong-virtual-asset-consortiums-top-crypto-index/",
+        "SOURCE_ID": 14,
+        "BODY": "As Hong Kong strengthens its crypto regulatory framework and embraces ETFs, the Hong Kong Virtual Asset Consortium (HKVAC) has updated its crypto indexes, showing a preference for tokens with market performance and growing industry partnerships. Ripple\u2019s XRP Loses Ground in HVAC\u2019s Crypto Index Revamp The Hong Kong Virtual Asset Consortium has revised its key crypto",
+        "KEYWORDS": "Altcoins|Crypto|Cryptocurrency|Hong Kong Virtual Asset Consortium|SOL|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383396,
+        "UPDATED_ON": 1705383397,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478531,
+        "GUID": "https://coinpedia.org/?p=261562",
+        "PUBLISHED_ON": 1705382986,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Unveiling the Much Awaited Crypto Platform of the Year: KoinBay",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/sponsored/unveiling-much-awaited-crypto-platform-of-the-year-koinbay/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Unveiling the Much Awaited Crypto Platform of the Year: KoinBay appeared first on Coinpedia Fintech News The cryptocurrency market, a dynamic arena of innovation and volatility, has witnessed the emergence of a new contender poised to redefine the trading landscape: KoinBay. More than just another exchange, KoinBay presents a paradigm shift, empowering traders of all stripes with a treasure trove of features and a relentless focus on user experience. Trading Options \u2026",
+        "KEYWORDS": "Sponsored",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705383048,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478495,
+        "GUID": "https://www.newsbtc.com/?p=569732",
+        "PUBLISHED_ON": 1705382915,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22478495.jpeg",
+        "TITLE": "UNI Price Prediction \u2013 Uniswap Momentum Reignites, 15% Lift-off Possible",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/uni/uni-price-prediction-uniswap-8/",
+        "SOURCE_ID": 21,
+        "BODY": "UNI price is moving higher from the $5.65 support. Uniswap is up 5% and it seems like the bulls could aim a fresh surge toward the $8.00 zone. UNI started a fresh increase above the $6.00 and $6.20 resistance levels. The price is trading above $6.50 and the 100 simple moving average (4 hours). There was a break above a key bearish trend line with resistance near $6.60 on the 4-hour chart of the UNI/USD pair (data source from Kraken). The pair is showing bullish signs and might rally if it clears the $7.25 resistance. UNI Price Aims Higher After forming a support base above $5.65, UNI started a fresh increase. The bulls were able to push Uniswap\u2019s price above the $6.00 and $6.20 resistance levels, outperforming Bitcoin and Ethereum. There was a break above a key bearish trend line with resistance near $6.60 on the 4-hour chart of the UNI/USD pair. The pair even cleared the $6.75 resistance level. It is now approaching the 50% Fib retracement level of the downward move from the $8.24 swing high to the $5.67 low. UNI is now trading above $6.50 and the 100 simple moving average (4 hours). Immediate resistance on the upside is near the $6.95 level. The next key resistance is near the $7.250 level. It is close to the 61.8% Fib retracement level of the downward move from the $8.24 swing high to the $5.67 low. Source: UNIUSD on TradingView.com A close above the $7.25 level could open the doors for more gains in the near term. The next key resistance could be near $7.65, above which the bulls are likely to aim a test of the $8.00 level. Any more gains might send UNI toward $8.25. Dips Supported in Uniswap? If UNI price fails to climb above $6.95 or $7.25, it could correct further lower. The first major support is near the $6.60 level or the 100 simple moving average (4 hours). The next major support is near the $6.25 level. A downside break below the $6.25 support might open the doors for a push toward $6.00. Technical Indicators 4-Hours MACD \u2013 The MACD for UNI/USD is gaining momentum in the bullish zone. 4-Hours RSI (Relative Strength Index) \u2013 The RSI for UNI/USD is well above the 50 level. Major Support Levels \u2013 $6.60, $6.25 and $6.00. Major Resistance Levels \u2013 $6.95, $7.25 and $8.00.",
+        "KEYWORDS": "UNI|UNIBTC|Uniswap|Uniswap Price|uniusd|UNIUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705382928,
+        "UPDATED_ON": 1705382928,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 53,
+                "NAME": "UNI",
+                "CATEGORY": "UNI"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42418856,
+        "GUID": "ha93388BwWkPe8xtcUCnIz",
+        "PUBLISHED_ON": 1705382622,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/b4f560a851884d065dd06515abc85e4b9c4733e1-1625x930.png?w=300&h=300&fit=crop",
+        "TITLE": "Hong Kong Crypto Exchange HashKey Becomes Crypto Unicorn After $100M Raise",
+        "SUBTITLE": "Operator of licensed Hong Kong exchange says raise will promote compliant, innovative global growth.",
+        "AUTHORS": "Sam Reynolds",
+        "URL": "https://coindesk.com/business/2024/01/16/hashkey-becomes-crypto-unicorn-after-closing-100m-raise",
+        "SOURCE_ID": 5,
+        "BODY": "HashKey Group, which operates the Hong Kong-based crypto exchange, has \u201cnearly\u201d met its $100 million fundraising target, the firm said on Tuesday.\n\nHashKey announced the fundraising round in August, shortly after it won a license from Hong Kong\u2019s security regulator to offer retail crypto trading. The firm did not disclose the investors in the round and now has a valuation of $1.2 billion post-raise, giving it a \u201cunicorn\u201d status.\n\nUnicorn is a term used to describe private companies with a valuation of $1 billion or more.\n\nIn October, CoinDesk reported that crypto fundraising in the third quarter of 2023 reached a three-year low of $2.1 billion across 297 deals, the smallest since Q4 2020, amid an industry downturn exacerbated by FTX\u2019s collapse, with a shift in focus towards early-stage and infrastructure projects.\n\nHowever, given the dynamic rally bitcoin and other major digital assets had in the fourth quarter of 2023, along with the recent approval of the bitcoin ETF, many funds are changing their tune and have a sense of optimism going into 2024.",
+        "KEYWORDS": "Hong Kong|Hashkey capital|hashkey",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004027,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479261,
+        "GUID": "https://thecryptobasic.com/?p=69225",
+        "PUBLISHED_ON": 1705382500,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+        "TITLE": "Expert Questions How Ripple Can Go For IPO With This Happening",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecryptobasic.com/2024/01/16/expert-questions-how-ripple-can-go-for-ipo-with-this-happening/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=expert-questions-how-ripple-can-go-for-ipo-with-this-happening",
+        "SOURCE_ID": 65,
+        "BODY": "Pro-XRP lawyer Bill Morgan has raised a pertinent question regarding Ripple\u2019s potential Initial Public Offering in the United States. Attorney\u2026 The post Expert Questions How Ripple Can Go For IPO With This Happening first appeared on The Crypto Basic .",
+        "KEYWORDS": "Market|Ripple|SEC|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705385514,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 65,
+            "SOURCE_KEY": "thecryptobasic",
+            "NAME": "The Crypto Basic",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+            "URL": "https://thecryptobasic.com/category/latest-crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673258252
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22479556,
+        "GUID": "https://www.cryptopolitan.com/?p=445067",
+        "PUBLISHED_ON": 1705382400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22479556.jpeg",
+        "TITLE": "IMF Analysis Reveals AI\u2019s 40% Impact on Jobs",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/imf-analysis-reveals-ais-40-impact-on-jobs/",
+        "SOURCE_ID": 43,
+        "BODY": "In a groundbreaking analysis that could reshape the global workforce, the International Monetary Fund (IMF) has released a comprehensive 42-page report titled \u201cGen-AI: Artificial Intelligence and the Future of Work.\u201d This report unveils the IMF\u2019s projection that artificial intelligence is on track to disrupt 40% of all jobs globally, ushering in what they refer to",
+        "KEYWORDS": "AI in Daily Life|AI|Job disruption",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705386285,
+        "UPDATED_ON": 1705386286,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478200,
+        "GUID": "https://coinpedia.org/?p=261557",
+        "PUBLISHED_ON": 1705381987,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Bitcoin Price To Drop Below $40K By January End",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/bitcoin-price-to-drop-below-40k-by-january-end/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Bitcoin Price To Drop Below $40K By January End appeared first on Coinpedia Fintech News Bitcoinhyper opened up about the approval of Bitcoin\u2019s ETF, which got everyone excited. However, the market didn\u2019t respond as expected, and there was a significant drop from $49,000. In this article, we\u2019ll look at why this happened and discuss what could happen next. Something interesting is that the first day of trading for the Bitcoin \u2026",
+        "KEYWORDS": "Price Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705382011,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478157,
+        "GUID": "https://www.cryptopolitan.com/?p=445078",
+        "PUBLISHED_ON": 1705381827,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22478157.jpeg",
+        "TITLE": "Elon Musk\u2019s Strategic Power Play \u2013 Seeking Increased Influence in Tesla\u2019s Future AI and Robotics",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/elon-musk-power-play-seeking-influence-tesla/",
+        "SOURCE_ID": 43,
+        "BODY": "In a groundbreaking development within the corporate realm, Elon Musk, the mastermind behind Tesla and SpaceX, has unveiled his ambitious plan to elevate his voting control in Tesla to approximately 25%. Currently holding a 13% stake in the company, Musk\u2019s strategic move isn\u2019t merely a play for power but a calculated maneuver to shape Tesla\u2019s",
+        "KEYWORDS": "Innovators|AI|Elon Musk|Tesla",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705381837,
+        "UPDATED_ON": 1705381839,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22478132,
+        "GUID": "https://cryptopotato.com/?p=301802",
+        "PUBLISHED_ON": 1705381810,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/27/22478132.jpeg",
+        "TITLE": "Tether Dominance Reaches 71% as Market Cap Surges to Record $95B: Glassnode",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptopotato.com/tether-dominance-reaches-71-as-market-cap-surges-to-record-95b-glassnode/",
+        "SOURCE_ID": 27,
+        "BODY": "Tether's financial success goes beyond stablecoins, with a $3B Bitcoin investment portfolio as of Jan 4, 2024, proving substantial profit.",
+        "KEYWORDS": "AA News|Crypto News|Stablecoins|Tether (USDT)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705381822,
+        "UPDATED_ON": 1705381822,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 27,
+            "SOURCE_KEY": "cryptopotato",
+            "NAME": "Crypto Potato",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+            "URL": "https://cryptopotato.com/category/crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1458086400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621041
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22477769,
+        "GUID": "https://www.newsbtc.com/?p=569729",
+        "PUBLISHED_ON": 1705380665,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22477769.jpeg",
+        "TITLE": "Ethereum Price Rangebound \u2013 Can ETH Pump Again To Retest $2,700?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/eth/ethereum-price-rangebound-2440/",
+        "SOURCE_ID": 21,
+        "BODY": "Ethereum price corrected lower and tested the $2,440 support. ETH is now trading in a range and facing hurdles near the $2,550 and $2,585 levels. Ethereum is attempting a fresh increase from the $2,450 level. The price is trading just above $2,500 and the 100-hourly Simple Moving Average. There was a break above a connecting bearish trend line with resistance near $2,510 on the hourly chart of ETH/USD (data feed via Kraken). The pair could gain bullish momentum if it clears the $2,550 and $2,585 resistance levels. Ethereum Price Holds Key Support Ethereum price started a downside correction below the $2,620 support zone. ETH even declined below the $2,550 support, but the bulls were active near $2,440. A low was formed near $2,469 and the price is now trading in a range, like Bitcoin. There was a minor increase above the $2,500 level. The price climbed above the 50% Fib retracement level of the recent decline from the $2,588 swing high to the $2,469 low. Besides, there was a break above a connecting bearish trend line with resistance near $2,510 on the hourly chart of ETH/USD. Ethereum is now trading just above $2,500 and the 100-hourly Simple Moving Average. On the upside, the price is facing resistance near the $2,540 level or the 61.8% Fib retracement level of the recent decline from the $2,588 swing high to the $2,469 low. Source: ETHUSD on TradingView.com The next major resistance is now near $2,585. A clear move above the $2,585 level might start a decent increase. In the stated case, the price could rise toward the $2,650 level. The main resistance is now forming near the $2,720 level. A close above the $2,720 resistance could start another major increase. The next key resistance is near $2,780. Any more gains might send the price toward the $2,880 zone. Another Drop in ETH? If Ethereum fails to clear the $2,585 resistance, it could start another decline. Initial support on the downside is near the $2,495 level. The next key support could be the $2,445 zone. A downside break below the $2,445 support might send the price further lower. In the stated case, Ether could test the $2,380 support. Any more losses might send the price toward the $2,320 level. Technical Indicators Hourly MACD \u2013 The MACD for ETH/USD is losing momentum in the bullish zone. Hourly RSI \u2013 The RSI for ETH/USD is now just above the 50 level. Major Support Level \u2013 $2,445 Major Resistance Level \u2013 $2,585",
+        "KEYWORDS": "ETH|ethbtc|ethereum|ethusd|ETHUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705380701,
+        "UPDATED_ON": 1705380701,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22477286,
+        "GUID": "https://cryptonews.com/?p=151745",
+        "PUBLISHED_ON": 1705379141,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22477286.jpeg",
+        "TITLE": "Hong Kong Licensed Crypto Exchange Hashkey Operator Raises $100M With $1.2B Valuation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/hong-kong-licensed-crypto-exchange-hashkey-operator-raises-100m.htm",
+        "SOURCE_ID": 52,
+        "BODY": "In a recent funding round, HashKey Group, the operator of one of Hong Kong\u2019s two licensed crypto exchanges, successfully raised close to $100 million with a valuation of over $1.2 billion. Hashkey Group announced the completion of the series A funding round earlier today in a statement, revealing that both existing and new investors contributed The post Hong Kong Licensed Crypto Exchange Hashkey Operator Raises $100M With $1.2B Valuation appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|News|Crypto Exchange|Hong Kong|Web3",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705379219,
+        "UPDATED_ON": 1705379221,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22476870,
+        "GUID": "https://coinpedia.org/?p=261554",
+        "PUBLISHED_ON": 1705377790,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Hashkey has Completed $100 million Series-A Financing!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/crypto-live-news/hashkey-has-completed-100-million-series-a-financing/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Hashkey has Completed $100 million Series-A Financing! appeared first on Coinpedia Fintech News Hong Kong\u2019s largest exchange Hashkey has completed $100 million series-A funding, exceeding $1 billion valuation. The newly raised capital will be used to strengthen the Web3 system, enhancing product diversification. This will attract will investors for Hashkey including institutional investors and Web3 institutions. Web3 is booming in Hong Kong as the government embracing crypto and \u2026",
+        "KEYWORDS": "Crypto Live News|Crypto news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705377810,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22476893,
+        "GUID": "https://news.bitcoin.com/?p=628296&preview=true&preview_id=628296",
+        "PUBLISHED_ON": 1705377657,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22476893.jpeg",
+        "TITLE": "Apple and Google Remove Several Major Crypto Exchanges From App Stores in India Following Regulatory Crackdown",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/apple-and-google-remove-several-major-crypto-exchanges-from-app-stores-in-india-following-regulatory-crackdown/",
+        "SOURCE_ID": 14,
+        "BODY": "Apple and Google have removed several major crypto exchanges from their app stores in India after the Indian Financial Intelligence Unit flagged nine crypto service providers as operating illegally in the country. Various telecom networks and internet service providers in India are also blocking the websites of affected crypto exchanges. India Continues Crackdown on Uncompliant",
+        "KEYWORDS": "Regulation|app stpres|Apple|bitcoin investments|bitcoin trading|Crypto|crypto india|Cryptocurrency|Google",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705377916,
+        "UPDATED_ON": 1705377917,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22476827,
+        "GUID": "https://www.cryptopolitan.com/?p=445043",
+        "PUBLISHED_ON": 1705377619,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22476827.jpeg",
+        "TITLE": "Real Axe\u2019s AI-Powered Triumph at Ngee Ann Poly Event",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/real-axes-ai-powered-triumph-ngee-ann-poly/",
+        "SOURCE_ID": 43,
+        "BODY": "In a groundbreaking display of innovation and technological prowess, Real Axe, a prominent figure in experiential technology, stole the show at the Ngee Ann Poly Open House held from January 4th to 6th, 2024. Through the seamless integration of Artificial Intelligence (AI), Real Axe reshaped the event\u2019s landscape, delivering an unparalleled interactive experience for students,",
+        "KEYWORDS": "AI|Explained|AI-Powered|Real Axe",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705377633,
+        "UPDATED_ON": 1705377633,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22476197,
+        "GUID": "https://www.cryptopolitan.com/?p=445036",
+        "PUBLISHED_ON": 1705375673,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22476197.jpeg",
+        "TITLE": "AI-Driven Battery Breakthrough \u2013 70% Less Lithium, Endless Possibilities",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/ai-driven-battery-70-less-lithium/",
+        "SOURCE_ID": 43,
+        "BODY": "In a pioneering collaboration with Microsoft, scientists have achieved a major breakthrough in battery technology by harnessing the power of artificial intelligence (AI). The focus of this innovation lies in developing a novel material for constructing batteries that demand up to 70% less lithium compared to existing models. This groundbreaking achievement targets the electrolyte aspect",
+        "KEYWORDS": "AI|Innovators|AI-driven battery",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705375728,
+        "UPDATED_ON": 1705375729,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22475874,
+        "GUID": "https://coinpedia.org/?p=261549",
+        "PUBLISHED_ON": 1705374734,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Top 2 Altcoins For 10x Profits This Year",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/top-2-altcoins-for-10x-profits-this-year/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Top 2 Altcoins For 10x Profits This Year appeared first on Coinpedia Fintech News In a recent video by The Fomo Factory, the analyst opened up about the 2024 crypto bull run, hinting a shift towards altcoins. Despite acknowledging the potential for high Bitcoin prices, they believe 2024 holds more promise for the altcoin market. The analyst delves into their strategy, highlighting specific altcoins they are considering and the \u2026",
+        "KEYWORDS": "Price Analysis|Altcoins|Bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705374798,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 62,
+                "NAME": "ZRX",
+                "CATEGORY": "ZRX"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22475746,
+        "GUID": "https://www.newsbtc.com/?p=569723",
+        "PUBLISHED_ON": 1705374350,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22475746.jpeg",
+        "TITLE": "Bitcoin Price Consolidates Losses, Why 100 SMA Is The Key To Recovery",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-consolidates-43250/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price is struggling below the $43,500 resistance zone. BTC could start another decline if it stays below the 100 hourly SMA. Bitcoin price started a major decline from the $49,000 resistance zone. The price is trading below $43,250 and the 100 hourly Simple moving average. There is a key declining channel forming with resistance near $43,050 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could start a fresh decline if it stays below the $43,250 resistance zone. Bitcoin Price Turns Red Bitcoin price started a major decline from the $49,000 resistance zone. BTC traded below the $46,500 and $45,000 support levels to enter a short-term bearish zone. The bears even pushed the price below the $42,500 support zone before the bulls appeared. A low was formed near $41,476 and the price is now consolidating losses. It recovered a few points above the $42,000 level. The price tested the 23.6% Fib retracement level of the key drop from the $49,000 swing high to the $41,476 low. Bitcoin is now trading below $43,250 and the 100 hourly Simple moving average. There is also a key declining channel forming with resistance near $43,050 on the hourly chart of the BTC/USD pair. On the upside, immediate resistance is near the $43,000 level and the channel zone. The first major resistance is $43,250 or the 100 hourly Simple moving average. A clear move above the $43,250 resistance could send the price toward the $44,450 resistance. Source: BTCUSD on TradingView.com The next resistance is now forming near the $45,250 level. It is near the 50% Fib retracement level of the key drop from the $49,000 swing high to the $41,476 low. A close above the $45,250 level could start a strong increase and send the price higher. The next major resistance sits at $47,000. More Losses In BTC? If Bitcoin fails to rise above the $43,250 resistance zone, it could start a fresh decline. Immediate support on the downside is near the $42,120 level. The next major support is $41,500. If there is a close below $41,500, the price could gain bearish momentum. In the stated case, the price could drop toward the $40,000 support in the near term. Technical indicators: Hourly MACD \u2013 The MACD is now losing pace in the bearish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now below the 50 level. Major Support Levels \u2013 $42,120, followed by $41,500. Major Resistance Levels \u2013 $43,050, $43,250, and $44,450.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705374420,
+        "UPDATED_ON": 1705374421,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22475623,
+        "GUID": "https://cryptonews.com/?p=151487",
+        "PUBLISHED_ON": 1705374004,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22475623.jpeg",
+        "TITLE": "Chinese \u2018Criminals Used Digital Yuan to Launder Money\u2019 \u2013 Prosecutors",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/chinese-criminals-used-digital-yuan-to-launder-money-prosecutors.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Source: dule964Adobe Chinese law enforcers say they have shut down a gang that was using digital yuan wallets to launder money. Per the media outlet The Paper, the gang was allegedly active in the Yuecheng District, in the municipality of Shaoxing, Zhejiang Province. The Shaoxing Public Security Bureau said it had arrested and detained seven The post Chinese \u2018Criminals Used Digital Yuan to Launder Money\u2019 \u2013 Prosecutors appeared first on Cryptonews .",
+        "KEYWORDS": "Altcoin News|News|China|Digital Yuan",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705374031,
+        "UPDATED_ON": 1705374033,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22475109,
+        "GUID": "https://news.bitcoin.com/?p=628284&preview=true&preview_id=628284",
+        "PUBLISHED_ON": 1705372219,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22475109.jpeg",
+        "TITLE": "SEC Chair Gary Gensler Sees Irony in Spot Bitcoin ETF Approval \u2014 \u2018This Was About Centralization\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/sec-chair-gary-gensler-sees-irony-in-spot-bitcoin-etf-approval-this-was-about-centralization/",
+        "SOURCE_ID": 14,
+        "BODY": "U.S. Securities and Exchange Commission (SEC) Chair Gary Gensler sees irony in the approval of spot bitcoin exchange-traded funds (ETFs). \u201cThis was about centralization and traditional means of finance,\u201d said Gensler, warning: \u201cInvestors should be aware that this underlying asset is a highly speculative, volatile asset, and amongst its use cases is really for illicit",
+        "KEYWORDS": "Regulation|Centralization|Crypto|Cryptocurrency|Gary Gensler|Satoshi Nakamoto|SEC|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705372356,
+        "UPDATED_ON": 1705372356,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22474604,
+        "GUID": "https://en.coin-turk.com/?p=125074",
+        "PUBLISHED_ON": 1705370688,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22474604.jpeg",
+        "TITLE": "Understanding the Misconception of Bitcoin as \u201cDigital Gold\u201d",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/understanding-the-misconception-of-bitcoin-as-digital-gold/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin's recent popularity surge sparks renewed debates. Comparing Bitcoin to gold oversimplifies complex differences. Continue Reading: Understanding the Misconception of Bitcoin as \u201cDigital Gold\u201d",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705370701,
+        "UPDATED_ON": 1705370703,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22474422,
+        "GUID": "https://en.coin-turk.com/?p=125071",
+        "PUBLISHED_ON": 1705370076,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22474422.jpeg",
+        "TITLE": "US Presidential Candidate Vivek Ramaswamy Proposes Bold Crypto Regulation Policies",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/us-presidential-candidate-vivek-ramaswamy-proposes-bold-crypto-regulation-policies/",
+        "SOURCE_ID": 79,
+        "BODY": "Vivek Ramaswamy outlines key policy proposals for crypto regulation. Emphasizes transparent rules, individual rights, and fostering innovation. Continue Reading: US Presidential Candidate Vivek Ramaswamy Proposes Bold Crypto Regulation Policies",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705370156,
+        "UPDATED_ON": 1705370158,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22474020,
+        "GUID": "https://decrypt.co/?p=212946",
+        "PUBLISHED_ON": 1705368669,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/22474020.jpeg",
+        "TITLE": "AI Misinformation Could Rock the 2024 Elections\u2014Here's How OpenAI Plans to Fight It",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/212946/ai-misinformation-could-rock-2024-elections-how-openai-plans-fight",
+        "SOURCE_ID": 44,
+        "BODY": "OpenAI has intensified its efforts to prevent AI misuse, including deepfakes, to protect democratic processes amid the upcoming elections.",
+        "KEYWORDS": "Artificial Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705368879,
+        "UPDATED_ON": 1705368887,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42418853,
+        "GUID": "ha93388BwWkPe8xtcUCnEr",
+        "PUBLISHED_ON": 1705368217,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/b34166cb93482dc9e59bda87411f0a6e5b7376a0-1920x1080.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Solana Mobile to Sell Second Crypto Smartphone",
+        "SUBTITLE": "The successor to Saga will have new hardware and a cheaper price point, according to a person familiar with the plans.  ",
+        "AUTHORS": "Danny Nelson",
+        "URL": "https://coindesk.com/business/2024/01/16/solana-mobile-to-sell-second-crypto-smartphone-source",
+        "SOURCE_ID": 5,
+        "BODY": "Solana Mobile plans to launch a second smartphone as it looks to ride the unlikely success of its first crypto-ready smartphone, a person familiar with the matter said.\n\nThe upcoming phone will have the same basic features as its predecessor, called Saga: an onboard crypto wallet, custom Android software and a \"dApp store\" for crypto applications \u2013 but at a cheaper price point and with different hardware, the person said. The original phone cost $1000 when it first launched last year but later saw prices reduced amid struggling sales.\n\nThe new Solana Mobile phone could help tamp down what's become a red-hot secondary market for the severely limited supply of existing Saga smartphones. At press time a factory-sealed Saga device was catching bids at $3,200 on eBay, five times more than its price five weeks ago.\n\nBack then Saga's backers were preparing to move on from their experimental phone, which had sought to create a mobile-first platform for crypto traders and NFT collectors but struggled to find a market big enough to justify its existence.\n\nThat changed in an instant when crypto traders realized the phone came with an allocation of BONK tokens that more than covered the price of the device. In less than a week the Saga sold out.\n\nIn the ensuing month Saga phones continued to yield dividends for their owners, with various projects airdropping lucrative tokens and NFT to the 15,000 phones in the wild. Those airdrops have bolstered the community around Saga and prompted more Solana developers to look into building mobile applications.\n\nA representative for Solana Mobile did not immediately return a request for comment.",
+        "KEYWORDS": "Solana|Mobile Phones|Exclusive ",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004027,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497736,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 113,
+                "NAME": "BONK",
+                "CATEGORY": "BONK"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22473639,
+        "GUID": "https://en.coin-turk.com/?p=125068",
+        "PUBLISHED_ON": 1705367677,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22473639.jpeg",
+        "TITLE": "Barry Silbert\u2019s Mysterious Deletion of Past Tweets",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/barry-silberts-mysterious-deletion-of-past-tweets/",
+        "SOURCE_ID": 79,
+        "BODY": "Barry Silbert deleted many of his old tweets, causing speculation. Some of Silbert's notable tweets were preserved by a user named Pledditor. Continue Reading: Barry Silbert\u2019s Mysterious Deletion of Past Tweets",
+        "KEYWORDS": "Bitcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705367770,
+        "UPDATED_ON": 1705367772,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22474605,
+        "GUID": "https://timestabloid.com/?p=27300",
+        "PUBLISHED_ON": 1705367093,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Solana Trader Turns 3 SOL Into $170,000 With A Single Trade. Here\u2019s how",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/trader-turns-3-sol-into-170000-with-a-single-trade-heres-how/",
+        "SOURCE_ID": 67,
+        "BODY": "The allure of memecoins, fueled by the meteoric rise of Dogecoin (DOGE) and Shiba Inu (SHIB), continues to grip the crypto market. Meme coins are often born from online communities and viral trends, promising the opportunity for extraordinary returns. For a fortunate trader, one recent trade with a Solana-based meme coin proved how explosive these The post Solana Trader Turns 3 SOL Into $170,000 With A Single Trade. Here\u2019s how appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|SOL|Solana",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705370703,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497776,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22473383,
+        "GUID": "https://news.bitcoin.com/?p=628279&preview=true&preview_id=628279",
+        "PUBLISHED_ON": 1705366830,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22473383.jpeg",
+        "TITLE": "IMF Chief Sees Crypto as Asset Class \u2014 Says Bitcoin Won\u2019t Dethrone US Dollar as Dominant Currency",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/imf-chief-sees-crypto-as-asset-class-says-bitcoin-wont-dethrone-us-dollar-as-dominant-currency/",
+        "SOURCE_ID": 14,
+        "BODY": "International Monetary Fund (IMF) chief Kristalina Georgieva sees crypto as an asset class, not money. She dismissed concerns of bitcoin potentially displacing the U.S. dollar as the world\u2019s dominant currency, citing the size of the U.S. economy and the depth and sophistication of its capital markets as key factors. IMF Chief on Crypto and US",
+        "KEYWORDS": "Regulation|Bitcoin|Crypto|Cryptocurrency|IMF|spot bitcoin ETFs|spot crypto ETFs|US Dollar",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705366944,
+        "UPDATED_ON": 1705366945,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22473385,
+        "GUID": "https://www.newsbtc.com/?p=569693",
+        "PUBLISHED_ON": 1705366820,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Top Analyst Anticipates Dogecoin Surge To $0.10, But There\u2019s A Catch",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/dogecoin/top-analyst-anticipates-dogecoin-surge-to-0-10-but-theres-a-catch/",
+        "SOURCE_ID": 21,
+        "BODY": "Elon Musk-backed meme coin Dogecoin (DOGE) has seen a significant price correction in recent days, falling over 14% in the past 30 days, due to the market\u2019s waning sentiment surrounding the hype generated by the approval of Bitcoin Exchange Traded Funds (ETFs), and the lack of bullish catalysts. After reaching an 11-month high of $0.1073 on December 11, 2023, DOGE witnessed a decline to the $0.0743 level. However, over the past 7 days, the meme coin has managed to break the downtrend, recording a 2% surge. This positive movement has led a prominent crypto analyst to predict a potential upward movement towards the previously lost $0.10 mark. However, there is a crucial support cluster that the cryptocurrency must maintain for this anticipated rise to occur. Rebound Opportunity For Dogecoin Renowned crypto analyst Ali Martinez has provided insightful analysis on the prospects of Dogecoin following its recent price correction. Martinez has drawn attention to the TD Sequential indicator, a technical analysis tool used to identify potential trend reversals and price exhaustion points. According to Martinez, the TD Sequential indicator has recently presented a buy signal on the 3-day chart of Dogecoin as seen in the chart below. Related Reading: Chainlink (LINK) Breakout: Accumulation Zone Points To Upside Potential, $20 In Sight According to Martinez\u2019s analysis, the TD Sequential indicator suggests a potential rebound opportunity for DOGE. However, he emphasizes the critical importance of a key support cluster centered around the $0.074 mark. Maintaining this support level is crucial for Dogecoin to realize its upward potential and regain positive momentum. Key Levels To Watch In addition to this pivotal support, several other key levels should\u00a0be closely monitored as they could significantly impact the future price action of the meme coin. The first noteworthy level is the support near $0.078. This level plays a vital role as a foundation for maintaining price stability. It represents a zone where buying pressure is expected to outweigh selling pressure, indicating a higher probability of DOGE sustaining its upward trajectory. Another level of significance is the $0.075 level, which has recently demonstrated strong support for the token. Dogecoin has rebounded from this level and is currently trading just above it, reinforcing the importance of this price point in determining future price movements. Related Reading: Solid TVL Slingshots SUI Price To Break $1 For New All-Time High \u2013 Details Conversely, resistance around $0.088 poses a significant barrier to DOGE\u2019s continued upward movement. To sustain its positive trajectory and reach higher levels such as $0.09, the token must overcome this resistance. Subsequently, it would face further hurdles at the $0.940 and $0.9824 levels before attempting to regain the $0.10 mark. The future price movements of Dogecoin remain uncertain, and it is yet to be determined which side, whether bullish or bearish, will prevail. The outcome of this battle could significantly influence the mid-term direction of the token\u2019s price. Featured image from Shutterstock, chart from TradingView.com",
+        "KEYWORDS": "Dogecoin|DOGE news|Doge price|DOGE price analysis|DOGE price performance|DOGE price prediction|Dogecoin (DOGE)|Dogecoin analysis|Dogecoin Bullish|Dogecoin Bullish Signal|Dogecoin Buy Signal|Dogecoin news|dogecoin price|Dogecoin price action|Dogecoin price analysis|Dogecoin Price break|Dogecoin price breakout|Dogecoin price chart|Dogecoin Price daily chart|Dogecoin Price decline|dogeusd|dogeusdt|DOGEUSDT price analysis|DOGEUSDT price chart",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705366947,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 31,
+                "NAME": "LINK",
+                "CATEGORY": "LINK"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22473450,
+        "GUID": "https://u.today/shiba-inu-shib-becoming-bullish-ethereum-eth-price-screams-rally-continuation-bitcoin-btc-not",
+        "PUBLISHED_ON": 1705366800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/22473450.jpeg",
+        "TITLE": "Shiba Inu (SHIB) Becoming Bullish, Ethereum (ETH) Price Screams Rally Continuation, Bitcoin (BTC) Not Giving Up Market Dominance",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/shiba-inu-shib-becoming-bullish-ethereum-eth-price-screams-rally-continuation-bitcoin-btc-not",
+        "SOURCE_ID": 64,
+        "BODY": "Top-tier crypto assets currently in correction mode, but all of them show reversal potential",
+        "KEYWORDS": "Shiba Inu",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705367132,
+        "UPDATED_ON": 1705367134,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497741,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22473425,
+        "GUID": "https://timestabloid.com/?p=27304",
+        "PUBLISHED_ON": 1705366177,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Here Is Likely Timeline For XRP Spot ETF",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/here-is-likely-timeline-for-xrp-spot-etf/",
+        "SOURCE_ID": 67,
+        "BODY": "It was a landmark moment last week when the U.S. Securities and Exchange Commission (SEC) approved spot Bitcoin ETFs in the U.S. Now, eyes turn towards other prominent cryptocurrencies, with Ethereum (ETH) and XRP leading the pack as potential candidates. The Ethereum ETF race is already on. Asset giants like BlackRock, Ark Invest, and VanEck The post Here Is Likely Timeline For XRP Spot ETF appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Ripple|XRP|XRP ETF",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705367049,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497776,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22472849,
+        "GUID": "https://en.coin-turk.com/?p=125065",
+        "PUBLISHED_ON": 1705365280,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22472849.jpeg",
+        "TITLE": "Bitcoin\u2019s Volatile Journey and Analysts\u2019 Predictions on Market Liquidity",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/bitcoins-volatile-journey-and-analysts-predictions-on-market-liquidity/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin experienced volatility after an analyst's liquidity warning. Analysts predict a potential horizontal trend for Bitcoin's price. Continue Reading: Bitcoin\u2019s Volatile Journey and Analysts\u2019 Predictions on Market Liquidity",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705365292,
+        "UPDATED_ON": 1705365294,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22472779,
+        "GUID": "https://ambcrypto.com/?p=363997",
+        "PUBLISHED_ON": 1705365045,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Korean crypto exchanges drive January\u2019s altcoin trades",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/korean-crypto-exchanges-drive-januarys-altcoin-trades/",
+        "SOURCE_ID": 32,
+        "BODY": "Coinbase has 45% of its trading activity dominated by altcoins, compared to Upbit's 87%.",
+        "KEYWORDS": "Altcoin|News|News 1|Social|Trading View",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705365101,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22472748,
+        "GUID": "https://bitcoinworld.co.in/?p=62620",
+        "PUBLISHED_ON": 1705364972,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Rosario, Argentina Witnessed First-ever Rental Agreement In Bitcoin (BTC)",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/rosario-argentina-witnessed-first-ever-rental-agreement-in-bitcoin-btc/",
+        "SOURCE_ID": 82,
+        "BODY": "Rosario, Argentina sees its first-ever Bitcoin rental agreement, with $100 monthly payments in Bitcoin. President Milei\u2019s reforms open the door to crypto use in Argentina, alongside a tax scheme for The post Rosario, Argentina Witnessed First-ever Rental Agreement In Bitcoin (BTC) appeared first on BitcoinWorld .",
+        "KEYWORDS": "Bitcoin News|Latest News|News|Argentina|BITCOIN|BTC|Rental Agreement|Rosario",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705365010,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22472657,
+        "GUID": "https://bitcoinworld.co.in/?p=62617",
+        "PUBLISHED_ON": 1705364657,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "PEPE, FLOKI, BONK Dip In Crypto Market Fluctuation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/pepe-floki-bonk-dip-in-crypto-market-fluctuation/",
+        "SOURCE_ID": 82,
+        "BODY": "Meme Coins PEPE, FLOKI and BONK Dip, following trend of market fluctuation. Pepe\u2019s 1.65% price dip mirrors the market\u2019s cautious mood amid declining Bitcoin ETF excitement. Floki\u2019s staking surge contrasts The post PEPE, FLOKI, BONK Dip In Crypto Market Fluctuation appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|BONK|Crypto|Dip|Floki|Market Fluctuation|PEPE",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705364732,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 113,
+                "NAME": "BONK",
+                "CATEGORY": "BONK"
+            },
+            {
+                "TYPE": "122",
+                "ID": 93,
+                "NAME": "PEPE",
+                "CATEGORY": "PEPE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 107,
+                "NAME": "FLOKI",
+                "CATEGORY": "FLOKI"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22472569,
+        "GUID": "https://bitcoinworld.co.in/?p=62609",
+        "PUBLISHED_ON": 1705364326,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Google Cloud Adopts Flare Blockchain As A Validator And Infrastructure Provider",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/google-cloud-adopts-flare-blockchain-as-a-validator-and-infrastructure-provider/",
+        "SOURCE_ID": 82,
+        "BODY": "Google Cloud has joined the Flare blockchain as a validator and infrastructure provider. According to the announcement made on the X account, Google Cloud will cooperate with Flare Network. Flare The post Google Cloud Adopts Flare Blockchain As A Validator And Infrastructure Provider appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|Flare Blockchain|Google Cloud|Infrastructure Provider|validator",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705364414,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 122,
+                "NAME": "FLR",
+                "CATEGORY": "FLR"
+            }
+        ]
+    }
+]

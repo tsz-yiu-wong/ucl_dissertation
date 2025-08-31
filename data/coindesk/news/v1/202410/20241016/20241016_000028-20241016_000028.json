@@ -1,0 +1,50 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 34751096,
+        "GUID": "https://ambcrypto.com/?p=433409",
+        "PUBLISHED_ON": 1729036828,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Breaking down Kamala Harris\u2019 crypto plans for \u2018more than 20% of Black Americans\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/breaking-down-kamala-harris-crypto-plans-for-more-than-20-of-black-americans/",
+        "SOURCE_ID": 32,
+        "BODY": "Will Kamala Harris\u2019s pro-crypto stance actually give her an advantage in the election?",
+        "KEYWORDS": "News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1729036887,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497887,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    }
+]

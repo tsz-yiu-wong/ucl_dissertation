@@ -1,0 +1,692 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 22716942,
+        "GUID": "https://www.newsbtc.com/?p=570997",
+        "PUBLISHED_ON": 1706058053,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22716942.jpeg",
+        "TITLE": "Ethereum Whale Transfers Across Exchanges And DeFi, What Is Going On?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/ethereum/ethereum-whale-transfers-across-exchanges-and-defi-what-is-going-on/",
+        "SOURCE_ID": 21,
+        "BODY": "An Ethereum (ETH) whale has recently executed a series of transactions, carrying out a considerable movement of funds across various platforms. The blockchain analytics platform Spot On Chain initially brought to light this activity, involving roughly $46.02 million in ETH tokens. Deciphering The Whale\u2019s $46M ETH Transfer Across Major Platforms The whale, operating through a network of eight wallets, initiated the withdrawal of these funds from major exchanges, Binance and Bitfinex. The complexity of these transactions did not end there. Following the withdrawals at an average price of around $2,419 per ETH, the whale engaged with Lido, a prominent liquid staking solution. Related Reading: Ethereum\u2019s Tipping Point: Analyst Warns Of Steep Drop To $2,000 This move involved withdrawing 50.15 million USDT from Aave, a well-known decentralized finance (DeFi) protocol, and exchanging the stablecoin for 19,021 ETH, amounting to $46.02 million. Spot On Chain also revealed that three wallets still hold about 30 million USDT in Aave. Over the past 2 days, an entity with 8 wallets withdrew $46.02M in $ETH from #Binance and #Bitfinex at ~$2,419, then staked with #Lido: \u2013 5 wallets withdrew 50.15M $USDT from #Aave to CEX for 19,021 $ETH ($46.02M). \u2013 3 wallets still hold ~30M $USDT in #Aave and may deposit it\u2026 pic.twitter.com/vqPYTTaWjT \u2014 Spot On Chain (@spotonchain) January 23, 2024 This lingering balance has sparked curiosity as it might indicate that these funds might soon be deployed into a centralized exchange (CEX) for further acquisition of Ethereum. The context of these whale movements is particularly crucial, considering the current market conditions Ethereum is experiencing. Over the last 24 hours, Ethereum\u2019s price has dropped by 7.7% to trade at $2,211. This bearish trend is not isolated, as the entire crypto market, led by Bitcoin, appears to be in a downturn. Based on the key support zone between $2,380 and $2,461 highlighted by crypto analyst Ali, Ethereum appears to have breached a critical demand zone. This break could lead to a further plunge towards the $2,000 mark, escalating concerns about a bigger correction. Ethereum Plunge: Liquidations Amid Sell-offs The Ethereum market has seen a dip in value and a noticeable impact on traders. Data from Coinglass highlights that the recent market conditions have led to significant liquidations. In just 24 hours, over 137,000 traders were liquidated, amounting to $357 million. Ethereum traders bear a significant portion of these total liquidations, with long and short traders suffering $72.82 million and 6.30 million in liquidations, respectively,\u00a0in the past 24 hours. Interestingly, these market conditions have coincided with notable actions by Celsius, a crypto lending firm currently navigating financial challenges. Recent on-chain analysis indicated that Celsius has been actively moving large sums of Ethereum, including a 13,000 ETH deposit on Coinbase. The #Celsius wallet deposited 13K $ETH($30.34M) to #Coinbase and 2,200 $ETH($5.13M) to #FalconX again in the past 10 hours. Currently, 2 staking wallets of #Celsius still hold 557,081 $ETH($1.3B). Address:https://t.co/3gGOucC9gYhttps://t.co/zodN4gzVHKhttps://t.co/Jjt9fCN2Ej pic.twitter.com/E9DIZ9KDAH \u2014 Lookonchain (@lookonchain) January 23, 2024 This aligns with reports from Arkham Intelligence, which noted that Celsius liquidated over $125 million in Ethereum to address its financial obligations. This auction was primarily geared towards paying off creditors, aligning with the firm\u2019s bankruptcy proceedings. Featured image from Unsplash, Chart from TradingView",
+        "KEYWORDS": "Ethereum|altcoin|bitcoin|btc|crypto|ETH|ethereum|ethereum etf|ETHUSDT|Spot Ethereum ETF",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706058086,
+        "UPDATED_ON": 1706058087,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22716512,
+        "GUID": "https://bitcoinworld.co.in/?p=63244",
+        "PUBLISHED_ON": 1706056927,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Abra Settles With Texas Securities Regulators, Customers Can Now Withdraw Their Funds",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/abra-settles-with-texas-securities-regulators-customers-can-now-withdraw-their-funds/",
+        "SOURCE_ID": 82,
+        "BODY": "Cryptocurrency platform Abra has reached a settlement with Texas securities regulators, enabling customers to withdraw their funds and ensuring compliance with existing securities laws. Abra recently reached a settlement with The post Abra Settles With Texas Securities Regulators, Customers Can Now Withdraw Their Funds appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|Abra|customers|Funds|Texas Securities Regulators|Withdraw",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706056984,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497859,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22716386,
+        "GUID": "https://en.coin-turk.com/?p=126702",
+        "PUBLISHED_ON": 1706056582,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22716386.jpeg",
+        "TITLE": "Bitcoin Searches for New Lows; CEEK and CHZ Coin Price Analysis",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/bitcoin-searches-for-new-lows-ceek-and-chz-coin-price-analysis/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin price continues to search for new lows below $40,000. CEEK Coin struggles with progress, failing to get listed on major exchanges. Continue Reading: Bitcoin Searches for New Lows; CEEK and CHZ Coin Price Analysis",
+        "KEYWORDS": "Technical Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706056635,
+        "UPDATED_ON": 1706056637,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 154,
+                "NAME": "CHZ",
+                "CATEGORY": "CHZ"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22716373,
+        "GUID": "https://bitcoinworld.co.in/?p=63243",
+        "PUBLISHED_ON": 1706056555,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Don\u2019t Fall Prey As The SEC, Here\u2019s How To Prevent A SIM Swap Attack",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/dont-fall-prey-as-the-sec-heres-how-to-prevent-a-sim-swap-attack/",
+        "SOURCE_ID": 82,
+        "BODY": "The SEC fell prey to a SIM swap attack a day before the Bitcoin ETF approval, you don\u2019t need to fall prey too. Here\u2019s how to prevent a SIM swap The post Don\u2019t Fall Prey As The SEC, Here\u2019s How To Prevent A SIM Swap Attack appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|fall|Prevent|Prey|SEC|SIM swap attack",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706056620,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497859,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22716268,
+        "GUID": "https://news.bitcoin.com/?p=629688&preview=true&preview_id=629688",
+        "PUBLISHED_ON": 1706056244,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22716268.jpeg",
+        "TITLE": "Mad Money Host Jim Cramer Doubts Bitcoin Will Find Its Footing as Selloff Continues",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/mad-money-host-jim-cramer-doubts-bitcoin-will-find-its-footing-as-selloff-continues/",
+        "SOURCE_ID": 14,
+        "BODY": "Jim Cramer, the host of CNBC\u2019s Mad Money show, has doubled down on his bearish bitcoin price outlook, predicting that the cryptocurrency will continue to struggle against the backdrop of a plummeting crypto market. \u201cUnlikely that bitcoin finds its footing,\u201d Cramer emphasized, after previously declaring the recent price drop a \u201cnasty beginning\u201d to a significant",
+        "KEYWORDS": "Markets and Prices|Bitcoin Forecasts|Bitcoin Predictions|Crypto|crypto celebrities|Cryptocurrency|Jim Cramer|jim cramer bitcoin|mad money bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706056345,
+        "UPDATED_ON": 1706056346,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22717275,
+        "GUID": "https://timestabloid.com/?p=27705",
+        "PUBLISHED_ON": 1706056209,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Google Bard and ChatGPT Give Timeline for Shiba Inu to Hit $0.0005, $0.005 and $0.05",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/google-bard-and-chatgpt-give-timeline-for-shiba-inu-to-hit-0-0005-0-005-and-0-05/",
+        "SOURCE_ID": 67,
+        "BODY": "Shiba Inu (SHIB), the second-largest meme coin in the market, has been struggling to hold $0.00001 for a while. Its lackluster performance might be shaking the confidence of some community members. However, some still believe there\u2019s hope for SHIB. With major upcoming developments like the Bitcoin halving event and many others planned out by the The post Google Bard and ChatGPT Give Timeline for Shiba Inu to Hit $0.0005, $0.005 and $0.05 appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|ChatGPT|SHIB|SHIB Price|Shiba Inu|Shiba Inu Price",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706058927,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22716341,
+        "GUID": "https://u.today/heres-when-xrp-fall-might-conclude-solana-sol-recovery-underway-triple-cardano-ada-support-to-save",
+        "PUBLISHED_ON": 1706056200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/22716341.jpeg",
+        "TITLE": "Here's When XRP Fall Might Conclude, Solana (SOL) Recovery Underway, Triple Cardano (ADA) Support to Save Day",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/heres-when-xrp-fall-might-conclude-solana-sol-recovery-underway-triple-cardano-ada-support-to-save",
+        "SOURCE_ID": 64,
+        "BODY": "Sellers are not backing down, as cryptocurrency market sees major pressure surge",
+        "KEYWORDS": "XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706056537,
+        "UPDATED_ON": 1706056537,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497850,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22715991,
+        "GUID": "https://www.cryptopolitan.com/?p=450362",
+        "PUBLISHED_ON": 1706055532,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22715991.jpeg",
+        "TITLE": "FINRA: 70% of crypto communications violate regulations",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/70-crypto-communications-violate-regulations/",
+        "SOURCE_ID": 43,
+        "BODY": "Cryptocurrency, the digital gold rush of our times, has hit a regulatory snag. The Financial Industry Regulatory Authority (FINRA) has unleashed a thunderbolt in the form of a report: approximately 70% of crypto-related communications are tangled in a web of violations. These aren\u2019t just minor missteps; they\u2019re serious breaches involving false, exaggerated, and misleading claims.",
+        "KEYWORDS": "Industry News|FINRA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706055546,
+        "UPDATED_ON": 1706055547,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22715897,
+        "GUID": "https://en.coinotag.com/xrp-etf-approval-unlikely-soon-despite-growing-crypto-etf-market/",
+        "PUBLISHED_ON": 1706055317,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/22715897.jpeg",
+        "TITLE": "XRP ETF Approval Unlikely Soon Despite Growing Crypto ETF Market",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/xrp-etf-approval-unlikely-soon-despite-growing-crypto-etf-market/",
+        "SOURCE_ID": 77,
+        "BODY": "This article explores the challenges facing the approval of a spot XRP ETF, analyzing the SEC's stance, market dynamics, and expert opinions. The post XRP ETF Approval Unlikely Soon Despite Growing Crypto ETF Market appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "News|Ripple|ETF|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706055354,
+        "UPDATED_ON": 1706055355,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22715920,
+        "GUID": "https://decrypt.co/?p=213978",
+        "PUBLISHED_ON": 1706055276,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/22715920.jpeg",
+        "TITLE": "Palworld Isn\u2019t a Crypto Game\u2014But It Is a Vampire Attack on Pok\u00e9mon",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/213978/palworld-isnt-crypto-game-but-vampire-attack-pokemon",
+        "SOURCE_ID": 44,
+        "BODY": "It's \"Pok\u00e9mon with guns\" and it's the hottest thing in gaming right now. Why Palworld is the video game equivalent of a crypto vampire attack.",
+        "KEYWORDS": "Gaming",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706055355,
+        "UPDATED_ON": 1706055366,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22715863,
+        "GUID": "https://timestabloid.com/?p=27708",
+        "PUBLISHED_ON": 1706055104,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "XRP Community Reacts To Gemini Exchange Anticipated Announcement",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/xrp-community-reacts-to-gemini-exchange-anticipated-announcement/",
+        "SOURCE_ID": 67,
+        "BODY": "XRP enthusiasts on Gemini can now do more with their cryptocurrency holdings on the exchange, with the introduction of XRP perpetual contracts. This long-awaited announcement follows a strategic social media campaign that fueled speculation within the XRP community. While some are disappointed that the news fell short of initial expectations, the launch marks a significant The post XRP Community Reacts To Gemini Exchange Anticipated Announcement appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Gemini|Gemini Exchange|Ripple|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706055265,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22715724,
+        "GUID": "https://en.coin-turk.com/?p=126699",
+        "PUBLISHED_ON": 1706054755,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22715724.jpeg",
+        "TITLE": "Terra Classic (LUNC) Faces Major Sell-Off and Uncertain Future",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/terra-classic-lunc-faces-major-sell-off-and-uncertain-future/",
+        "SOURCE_ID": 79,
+        "BODY": "LUNC lost about two-thirds of its capital since December 2023. Market cap dropped by $200 million in one week, falling out of top 100. Continue Reading: Terra Classic (LUNC) Faces Major Sell-Off and Uncertain Future",
+        "KEYWORDS": "Altcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706054841,
+        "UPDATED_ON": 1706054843,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 35,
+                "NAME": "LUNC",
+                "CATEGORY": "LUNC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    }
+]

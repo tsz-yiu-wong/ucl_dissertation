@@ -1,0 +1,2378 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 39931883,
+        "GUID": "https://www.newsbtc.com/?p=690726",
+        "PUBLISHED_ON": 1738723432,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitcoin Price Pulls Back Again: Key Support Levels to Watch",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-pulls-back-100k/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price started another decline from the $102,500 zone. BTC is trimming gains and struggling to stay above the $96,500 support zone. Bitcoin started a fresh decline below the $100,000 level. The price is trading below $99,500 and the 100 hourly Simple moving average. There is a new connecting bearish trend line forming with resistance at $99,000 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could start another increase if it stays above the $95,500 zone. Bitcoin Price Dips Below $100,000 Bitcoin price failed to continue higher above the $102,500 zone . It started another decline below the $100,000 zone. BTC gained bearish momentum for a move below the $98,500 and $97,500 levels. The bears pushed the price below the 50% Fib retracement level of the upward move from the $91,000 swing low to the $102,500 high. The price even tested the $96,500 support zone and is currently consolidating losses . There is also a new connecting bearish trend line forming with resistance at $99,000 on the hourly chart of the BTC/USD pair. Bitcoin price is now trading below $98,000 and the 100 hourly Simple moving average. On the upside, immediate resistance is near the $98,000 level. The first key resistance is near the $99,000 level. The next key resistance could be $100,000. A close above the $100,000 resistance might send the price further higher. In the stated case, the price could rise and test the $102,500 resistance level. Any more gains might send the price toward the $103,500 level. More Losses In BTC? If Bitcoin fails to rise above the $99,000 resistance zone, it could start a fresh decline. Immediate support on the downside is near the $96,500 level. The first major support is near the $95,500 level or the 61.8% Fib retracement level of the upward move from the $91,000 swing low to the $102,500 high. The next support is now near the $93,750 zone. Any more losses might send the price toward the $95,500 support in the near term. Technical indicators: Hourly MACD \u2013 The MACD is now losing pace in the bullish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now below the 50 level. Major Support Levels \u2013 $96,500, followed by $95,500. Major Resistance Levels \u2013 $99,000 and $100,000.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738723434,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39931565,
+        "GUID": "https://news.bitcoin.com/?p=702545&preview=true&preview_id=702545",
+        "PUBLISHED_ON": 1738722617,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/39931565.jpeg",
+        "TITLE": "Coinbase Secures UK Approval, Unlocking Ambitious Expansion Plans for Mass Adoption",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/coinbase-secures-uk-approval-unlocking-ambitious-expansion-plans-for-mass-adoption/",
+        "SOURCE_ID": 14,
+        "BODY": "Coinbase has secured UK regulatory approval, cementing its dominance as the country\u2019s largest registered digital asset provider and accelerating its global expansion in crypto and fiat services. Crypto Giant Coinbase Gets FCA Approval Cryptocurrency exchange Coinbase (Nasdaq: COIN) announced on Feb. 3 that it has secured its virtual asset service provider (VASP) registration in the",
+        "KEYWORDS": "Exchanges|Coinbase|License|United Kingdom UK",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738722786,
+        "UPDATED_ON": 1738722786,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39931096,
+        "GUID": "https://en.coinotag.com/breakingnews/solanas-on-chain-gdp-soars-213-in-q4-2024-revealing-impressive-growth-across-major-applications/",
+        "PUBLISHED_ON": 1738721717,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "Solana\u2019s On-Chain GDP Soars 213% in Q4 2024, Revealing Impressive Growth Across Major Applications",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/solanas-on-chain-gdp-soars-213-in-q4-2024-revealing-impressive-growth-across-major-applications/",
+        "SOURCE_ID": 77,
+        "BODY": "On February 5th, COINOTAG reported significant findings from a recent Messari analysis regarding the performance of Solana. According to the report, Solana\u2019s on-chain Gross Domestic Product (GDP), represented by total",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738721723,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39931302,
+        "GUID": "https://thecoinrise.com/top-cryptos-to-join-now-qubetics-leads-asset-tokenization-polkadot-powers-blockchain-interoperability-and-near-protocol-strengthens-scalability/",
+        "PUBLISHED_ON": 1738721704,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39931302.jpeg",
+        "TITLE": "Top Cryptos to Join Now: Qubetics Leads Asset Tokenization, Polkadot Powers Blockchain Interoperability, and NEAR Protocol Strengthens Scalability.",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/top-cryptos-to-join-now-qubetics-leads-asset-tokenization-polkadot-powers-blockchain-interoperability-and-near-protocol-strengthens-scalability/",
+        "SOURCE_ID": 60,
+        "BODY": "The crypto space is experiencing a wave of transformation as projects push the boundaries of scalability, interoperability, and real-world adoption. NEAR Protocol has faced significant price fluctuations, with its value dropping over 12% in the past session, reflecting the market\u2019s volatility. Despite this, analysts see NEAR as a long-term blockchain contender due to its ability to recover rapidly from market downturns. Polkadot continues to establish itself as a multichain champion, enabling different blockchains to communicate and interact. By introducing parachains, it has given developers the freedom to create custom blockchains that enhance blockchain efficiency and adoption. Among these strong contenders, Qubetics stands out with its innovative Real World Asset Tokenization Marketplace. This project is tackling the inefficiencies of traditional financial systems, offering seamless interoperability and a transparent, secure trading environment. With a thriving presale, selling over 460 million tokens and raising $11.9 million, Qubetics is rapidly becoming a must-watch crypto project. Qubetics \u2013 Revolutionizing Real World Asset Tokenization Traditional financial markets often struggle with inefficiencies, high transaction fees, and slow settlements. Qubetics is set to change that by introducing a blockchain-based Real World Asset Tokenization Marketplace. By allowing businesses and individuals to tokenize tangible assets such as real estate, fine art, and commodities, Qubetics is opening up new investment opportunities. How Qubetics\u2019 Tokenization Marketplace Works Imagine owning a fraction of high-value real estate without needing massive capital. Qubetics allows investors to buy, sell, and trade tokenized assets seamlessly, democratizing access to valuable assets that were once exclusive to large financial institutions. For businesses, this platform offers greater liquidity by enabling quicker asset transfers without relying on traditional banking intermediaries. This means companies can raise funds by selling tokenized shares of their assets while investors gain exposure to diversified, high-value markets. TICSScan \u2013 Empowering Blockchain Transparency A vital part of the Qubetics ecosystem is TICSScan, a blockchain explorer that provides in-depth insights into transaction activity, validator performance, and smart contract management. This transparency ensures that every transaction on the Qubetics blockchain is verifiable, enhancing trust within the ecosystem. Qubetics Presale \u2013 A Golden Opportunity Currently, in its 20th stage, the Qubetics presale has already attracted over 18,300 holders. With tokens priced at $0.0667, analysts are optimistic about its growth trajectory, expecting significant adoption upon its mainnet launch. Polkadot \u2013 The Multichain Champion Polkadot is redefining blockchain interoperability, allowing multiple chains to work together in a unified ecosystem. Instead of separate blockchains operating in silos, Polkadot\u2019s parachain structure connects them, ensuring seamless data sharing and scalability. Parachains enable projects to create custom blockchains optimized for specific use cases while still benefiting from Polkadot\u2019s security and scalability. This means that DeFi platforms, NFT marketplaces, and enterprise applications can build on Polkadot without facing the same congestion issues as single-chain networks. With a rapidly expanding developer community and major partnerships, Polkadot is one of the most robust blockchain networks today. As enterprises and governments seek scalable blockchain solutions, Polkadot is positioning itself as a leader in real-world blockchain integration. NEAR Protocol \u2013 A Scalable Blockchain for the Future NEAR Protocol has gained traction as one of the most developer-friendly blockchain platforms. Despite recent price volatility, NEAR continues to show resilience with significant recovery patterns. This Layer-1 blockchain is designed for speed, low fees, and scalability. By utilizing sharding technology, NEAR ensures that transactions are processed efficiently without causing network congestion. This makes it an ideal blockchain for DeFi applications, gaming platforms, and decentralized marketplaces. While NEAR has experienced recent price fluctuations, its ability to recover quickly shows strong market demand. As adoption increases, this blockchain is expected to maintain its status as one of the top cryptos to join now. Why Real World Asset Tokenization is the Future With growing adoption of blockchain technology, real-world asset tokenization is set to disrupt traditional finance. Qubetics is leading this movement, ensuring seamless interoperability between physical and digital assets. As blockchain transparency becomes increasingly essential, TICSScan plays a crucial role in providing users with real-time insights into transactions and network activity. Conclusion \u2013 The Future of Crypto is Here For those looking to invest in transformative blockchain projects, Qubetics , Polkadot, and NEAR Protocol stand out as the top cryptos to join now. Whether it\u2019s Qubetics\u2019 asset tokenization marketplace, Polkadot\u2019s multichain capabilities, or NEAR\u2019s scalability solutions, these projects are shaping the future of decentralized finance. For More Information: Qubetics: https://qubetics.com Telegram: https://t.me/qubetics Twitter: https://x.com/qubetics FAQs 1.Why is Qubetics considered a top crypto to join now? Qubetics is disrupting the asset tokenization market, offering transparency, security, and seamless interoperability. 2.How does Polkadot\u2019s multichain structure improve blockchain adoption? By connecting multiple blockchains, Polkadot ensures scalability, security, and seamless data sharing. 3.Why is NEAR Protocol gaining traction despite market fluctuations? NEAR utilizes sharding technology for efficient transactions, making it a preferred choice for DeFi and gaming applications. 4.What role does TICSScan play in Qubetics\u2019 ecosystem? TICSScan provides real-time blockchain insights, enabling users to track transactions, smart contracts, and validator performance. 5.How can I invest in the Qubetics presale? The Qubetics presale is in its 20th stage, with tokens available at $0.0667. Over 460 million tokens have been sold so far. The post Top Cryptos to Join Now: Qubetics Leads Asset Tokenization, Polkadot Powers Blockchain Interoperability, and NEAR Protocol Strengthens Scalability. appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|Qubetics",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738722184,
+        "UPDATED_ON": 1738722184,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 21,
+                "NAME": "DOT",
+                "CATEGORY": "DOT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39931855,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=29306",
+        "PUBLISHED_ON": 1738720980,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Dogecoin Price Prediction: DOGE Could Keep Crashing as RCOF Hints at a 12,000% Rally",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/dogecoin-price-prediction-doge-could-keep-crashing-as-rcof-hints-at-a-12000-rally/",
+        "SOURCE_ID": 95,
+        "BODY": "The Dogecoin price has been on a steady decline since the start of February. This abysmal performance has seen crypto analysts predict that DOGE could continue plunging. As a result, investors are flocking to RCO Finance (RCOF) , an emerging AI altcoin that has raised over $12.73 million during its ongoing public presale. Why are Dogecoin (DOGE) investors pivoting toward RCO Finance (RCOF)? Let\u2019s find out! Dogecoin Price Dumps 25% In A Week: What\u2019s Next? Dogecoin has performed dismally over the past week, tumbling by double digits. On January 27, the Dogecoin price was trading at around $0.3335. After trading around this range for days, the Dogecoin price experienced a sharp drop on February 2. This slump came after Bitcoin (BTC) plunged below the $100,000 support level, triggering a bearish trend in the altcoin market. The resulting downtrend saw Dogecoin (DOGE) trade as low as $0.2477 on February 3. Notably, this price means Dogecoin (DOGE) has plunged 25% in a week. Moreover, experts expect the Dogecoin price to plummet further as investors migrate to tokens with better prospects. RCO Finance: A Trading And Investment Hub With AI Features With the Dogecoin price grappling with the renewed bearish trend in the crypto market, investors are searching for alternative investments to hedge against further losses. To address this need, investors are flocking to RCO Finance , a budding DeFi platform that supports over 12,500 asset classes, including tokenized real-world assets (RWAs). By combining the crypto and TradFi industries, RCO Finance lets you create a robust investment portfolio that can withstand the current bear market. While this offering is impressive, it mainly complements RCO Finance\u2019s top feature, an AI-powered robo advisor. The robo advisor is RCO Finance\u2019s flagship feature because it leverages machine learning and advanced algorithms to analyze data from prominent sources like Bloomberg and Reuters. With the carefully curated data, the robo advisor is able to offer custom investment insights based on your risk tolerance and financial goals. These recommendations can tell you when to enter, double down, or exit positions for the highest possible returns and minimal risk exposure. For example, the robo advisor could have suggested purchasing Dogecoin (DOGE) before the Q4 2024 rally. Also, the robo advisor could have prompted you to sell before the Dogecoin price crashed. RCO Finance designed its robo advisor with you in mind. To this end, RCO Finance allows you to customize your trading station, giving the robo advisor the power to trade on your behalf. This feature saves you the time and effort needed to find high-potential investments early. Thus far, RCO Finance has launched its beta platform , allowing you to interact with the robo advisor and other features early. Notably, RCO Finance has rolled out its beta platform while still running its presale. This milestone explains why this budding DeFi platform has already onboarded over 10,000 users. RCOF: A One-Of-A-Kind Investment Opportunity As the Dogecoin price continues crashing, investors are shifting to RCOF to hedge against more losses. DOGE investors and other crypto enthusiasts are rushing to buy RCOF because it is a safe investment. It is worth noting that SolidProof, a leader in blockchain security, audited RCOF\u2019s smart contract and found it was vulnerability-free. The crypto space is also buzzing about RCOF because of its robust tokenomics. Notably, RCOF is a deflationary token with a maximum supply of 800 million tokens. This tokenomics model positions RCOF for tremendous growth as the RCO Finance ecosystem scales. As of February 3, RCOF was in Stage 5 of its presale. RCOF\u2019s price during this stage is $0.1. This price is set to jump to $0.13 when RCOF kickstarts Stage 6. Also, RCOF is poised to generate more gains for Stage 5 investors, seeing as its listing price is $0.4-$0.6. Astonishingly, experts foresee RCOF surging 12,000% in Q1 2025. In doing so, RCOF will have mirrored the 12,800% climb in the Dogecoin price in 2021. This forecast explains why you should snag this rare opportunity and join the RCOF presale today! For more information about the RCO Finance (RCOF) Presale: Visit RCO Finance Presale Join The RCO Finance Community",
+        "KEYWORDS": "Blockchain News|Crypto News Today|Press Releases|Crypto Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738723343,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497668,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39930701,
+        "GUID": "https://www.newsbtc.com/?p=690584",
+        "PUBLISHED_ON": 1738720845,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/39930701.jpeg",
+        "TITLE": "Key Indicator Signals DCA Opportunity Amid Bitcoin Buyer Momentum",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/key-indicator-signals-dca-opportunity-amid-bitcoin-buyer-momentum/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price performance over the past week has been marked by volatility and mixed signals for investors. After briefly rising above the $100,000 price mark on Tuesday, BTC has since fallen back and now hovers just above $99,000. The rebound that initially raised market sentiment appears to have been short-lived, as the cryptocurrency struggles to regain the upward momentum needed to break through higher resistance levels. Related Reading: Why Bitcoin\u2019s Price Crash Could Be a Buying Opportunity for Big Players Bitcoin Smart DCA Flashes\u2014What This Means While BTC faces these ups and downs, Darkfost, a contributor on CryptoQuant\u2019s QuickTake platform, highlighted a potential opportunity for investors employing a dollar-cost averaging (DCA) strategy. According to Darkfost, the Smart DCA indicator was recently triggered, suggesting that current price levels may be a \u201cfavorable\u201d entry point for those looking to accumulate BTC over time. Darkfost explained that by comparing Bitcoin\u2019s average price to its short-term realized price\u2014ranging from one week to one month\u2014this indicator aims to identify optimal zones for long-term accumulation. The analyst added: When executed properly, a DCA strategy can generate substantial returns in the short, mid, or long term, depending on the investor\u2019s goals. However, this indicator should be used alongside other metrics and a broader market analysis for optimal accuracy and effectiveness. Signs of Bullish Momentum Emerge While short-term price fluctuations have rattled some investors, other analysts point to underlying trends that hint at bullish potential. Another CryptoQuant analyst, Onatt, observed that buyer activity is beginning to outweigh selling pressure. Related Reading: After The Bitcoin Crash: Will It Rise Or Drop Again? 5 Key Indicators Using data from Coinbase, Onatt noted a visible premium indicating strong demand for Bitcoin, even in the face of recent volatility. Furthermore, negative funding rates\u2014driven by approximately $2 billion in long liquidations\u2014suggest a market environment where buyers are taking advantage of discounted prices to position themselves for a potential upward movement. Onatt also explained: Bitcoin\u2019s upward momentum remains likely as long as USDT dominance stays below 4.65%, signaling continued market confidence and potential for further recovery. Adding to this sentiment, analyst Ali identified a critical demand zone for Bitcoin between $96,475 and $99,360. According to Ali, as long as this range holds as a support level, the market outlook favors the bulls. A breakout above the $102,350 to $103,900 supply zone could further strengthen the bullish case, potentially setting the stage for a sustained recovery. #Bitcoin $BTC has reclaimed a critical demand zone between $96,475 and $99,360 as support. As long as this level holds, the odds favor the bulls; especially if the $102,350\u2013$103,900 supply wall breaks. pic.twitter.com/FLpwRqYVuu \u2014 Ali (@ali_charts) February 4, 2025 Featured image created with DALL-E, Chart from TradingView",
+        "KEYWORDS": "Bitcoin News|bitcoin|btc|BTCUSDT|crypto|crypto market|cryptoquant",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738720931,
+        "UPDATED_ON": 1738720931,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39931301,
+        "GUID": "https://thecoinrise.com/ethereum-struggles-as-mantra-surges-60-traders-turn-to-web3bays-trustless-shopping-platform-presale-hits-1m/",
+        "PUBLISHED_ON": 1738720802,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39931301.jpeg",
+        "TITLE": "Ethereum Struggles as MANTRA Surges 60% \u2013 Traders Turn to Web3Bay\u2019s Trustless Shopping Platform\u2014 Presale Hits $1M!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/ethereum-struggles-as-mantra-surges-60-traders-turn-to-web3bays-trustless-shopping-platform-presale-hits-1m/",
+        "SOURCE_ID": 60,
+        "BODY": "The notable 60% rise in MANTRA, Ethereum\u2019s struggle at the crucial $3,000 mark, and Web3Bay\u2019s disruption in e-commerce are key developments influencing market sentiment during this period. MANTRA has sharply bounced back from a significant price point, doubling its value for all holders. A recent review of Ethereum prices suggests a potential fall to $2,913 if it slips below $3,023. Web3Bay stands out by reducing doubts entirely. It hands control over its holders with trustless smart contracts, eliminating intermediaries and ensuring openness. The platform\u2019s presale success, raising over $1 million with 280 million tokens sold, signals strong market adoption. Web3Bay isn\u2019t just attracting users; it\u2019s drawing them into a transformative future. Mantra Surges 60%: What\u2019s Next? The 60% increase in MANTRA demonstrates a strong recovery from an essential support level, securing 100% profits for all its holders. This achievement boosts investor confidence as MANTRA utilizes the latest technological innovations. Transaction activities on top exchanges like Binance ($746.8M) and OKX highlight vibrant market participation. With a positive market outlook and solid technological backing, MANTRA\u2019s rise seems to have strong market and technological support. Ethereum Price Analysis: The Battle for $3,000 Current Ethereum price analyses indicate significant stress, with a recent 6.8% drop pushing it near the crucial $3,000 threshold. The market has seen $850 million in liquidations, emphasizing a growing bearish view. Data on Ethereum derivatives points to caution, with a decline in open interest and a drop in the long-to-short ratio, signaling waning confidence. If Ethereum breaks below $3,023, it could test $2,913, though any rebound around this level could provide temporary relief. How Web3Bay Ensures Trustless, Profitable, and Fair E-Commerce Web3Bay is reshaping e-commerce with a safer, more effective, and cost-friendly platform powered by smart contracts. These contracts execute on their own, ensuring precision and fairness without the possibility of external tampering. By committing to relinquish ownership after distributing non-team tokens, Web3Bay guarantees a system free from central control, promoting transparency and fairness. At the core of Web3Bay\u2019s operational model are the 3BAY token holders, who play an active role in guiding the platform\u2019s decisions. They have a say in everything from fee structures to new feature integrations, making every important decision community-driven. Web3Bay is set to evolve into a Decentralized Autonomous Organization (DAO), enhancing its flexibility and maintaining its user-focused ethos. This transition is already garnering global interest. The presale for this web3 crypto has crossed the $1 million mark, with over 280 million tokens claimed. Investors getting in before the close of Stage 4 at a presale price of $0.004562625 per token have the prospect of a 4,200% gain upon launch, with a target price of $0.1959 per token. Final Say! The 60% surge in Mantra underscores the potential of robust technology and solid fundamentals, whereas Ethereum\u2019s price faces increasing uncertainty. With substantial trading on Binance alone, Mantra\u2019s climb reflects a solid foundation. Conversely, Ethereum risks falling to $2,913 without strong support at $3,023. While one shows stability, the other is uncertainty, yet Web3Bay provides a unique narrative. With an upcoming price increase at launch, early investors in this web3 crypto might realize a 4,200% return. However, with limited time left in presale Stage 4, timing is critical for those looking to invest. Join Web3Bay Presale Now: Presale: https://web3bay.io/buy Website: https://web3bay.io/ Twitter: https://x.com/web3bayofficial Instagram: https://www.instagram.com/web3bayofficial/ The post Ethereum Struggles as MANTRA Surges 60% \u2013 Traders Turn to Web3Bay\u2019s Trustless Shopping Platform\u2014 Presale Hits $1M! appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|Web3Bay",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738722183,
+        "UPDATED_ON": 1738722183,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39930195,
+        "GUID": "https://cointelegraph.com/news/crypto-stealing-malware-andriod-ios-app-kits-kaspersky",
+        "PUBLISHED_ON": 1738719541,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Crypto-stealing malware found in Android, iOS app-making kits: Kaspersky",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/crypto-stealing-malware-andriod-ios-app-kits-kaspersky?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Kaspersky Labs says a software development kit for Google and Apple phone apps contains malware that can scan pictures for crypto wallet recovery phrases.",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738719814,
+        "UPDATED_ON": 1738722677,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929897,
+        "GUID": "https://news.bitcoin.com/?p=702559&preview=true&preview_id=702559",
+        "PUBLISHED_ON": 1738719019,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/39929897.jpeg",
+        "TITLE": "Binance CEO\u2019s Advice: 3 Tips to Handle Crypto\u2019s Sudden Downturn",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/binance-ceos-advice-3-tips-to-handle-cryptos-sudden-downturn/",
+        "SOURCE_ID": 14,
+        "BODY": "Binance CEO has revealed three crucial survival tips for investors as the crypto market swings wildly\u2014insights that could make the difference between panic and profit. Massive Crypto Sell-Off? Binance CEO\u2019s 3 Survival Tips for Investors Binance CEO Richard Teng addressed investor concerns over recent market volatility in a Feb. 3 post on social media platform",
+        "KEYWORDS": "Featured|Binance|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738719153,
+        "UPDATED_ON": 1738719154,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929206,
+        "GUID": "https://en.coin-turk.com/?p=181712",
+        "PUBLISHED_ON": 1738717529,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/39929206.jpeg",
+        "TITLE": "Jeff Park Highlights Bitcoin\u2019s Prospects Amid U.S. Tariff Strategies",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/jeff-park-highlights-bitcoins-prospects-amid-u-s-tariff-strategies/",
+        "SOURCE_ID": 79,
+        "BODY": "Jeff Park believes tariffs could positively impact Bitcoin prices. The U.S. Continue Reading: Jeff Park Highlights Bitcoin\u2019s Prospects Amid U.S. Tariff Strategies The post Jeff Park Highlights Bitcoin\u2019s Prospects Amid U.S. Tariff Strategies appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738717556,
+        "UPDATED_ON": 1738717557,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497671,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929616,
+        "GUID": "https://thecoinrise.com/insider-secrets-what-you-need-to-know-about-dogecoin-xrp-and-wallitiq-wltq-in-2025/",
+        "PUBLISHED_ON": 1738717253,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39929616.jpeg",
+        "TITLE": "Insider Secrets: What You Need To Know About Dogecoin, XRP, And WallitIQ (WLTQ) In 2025",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/insider-secrets-what-you-need-to-know-about-dogecoin-xrp-and-wallitiq-wltq-in-2025/",
+        "SOURCE_ID": 60,
+        "BODY": "A new wave of opportunities is shaking up the crypto market, and investors who act fast stand to gain the most. As 2025 unfolds, Dogecoin and XRP (XRP) remain popular choices, but a new contender, WallitIQ (WLTQ) , is making waves with its AI-driven decentralized wallet and smart trading solutions. With WallitIQ\u2019s (WLTQ) presale already attracting major interest, the question is clear: Will Dogecoin and XRP (XRP) keep up, or is WLTQ the next big thing? Let\u2019s dive in and uncover what 2025 holds for these three altcoins and why WallitIQ (WLQT) could be your best bet right now. WallitIQ\u2019s (WLTQ) Promising Future: The Presale Surge And What It Means For 2025 The ongoing presale for WallitIQ (WLTQ) has been a success, with the presale rapidly gaining traction. Investors are flocking to secure the token before the price rises further. With the presale gaining momentum, the future looks promising, and the project is gearing up for a major leap in 2025. WallitIQ (WLTQ) presale is a clear indicator of the project\u2019s growing popularity and potential. With more people flocking to join, the presale continues to raise substantial funds, and with its ongoing pace, experts predict that WLTQ could see a substantial surge in value by 2025. As more investors jump on board, the presale success is just the beginning . This decentralized wallet is designed to improve the DeFi experience, making it easier for users to trade, invest, and participate in crypto markets. Features like exclusive airdrops, community rewards, AI chatbots, and performance tracking make the platform more than just a wallet; it\u2019s a fully integrated ecosystem designed for both crypto enthusiasts and serious investors. Furthermore, WallitIQ (WLTQ) is redefining the way people interact with digital assets through its AI-powered, decentralized crypto wallet. With its focus on security, speed, and user-friendly features, the platform includes an MVP of Crypto Wallet Management Mobile App offering faster and safer crypto transactions. Additionally, transaction security is guaranteed through a Solidproof audit, affirming the safety of its ecosystem. WallitIQ\u2019s (WLTQ) tokenomics are designed for long-term growth and sustainability. With a limited supply of WLTQ tokens, early investors have a prime opportunity to secure their stake in the ecosystem. As the presale nears completion, WLTQ is poised to launch on major exchanges and is already listed on CoinMarketCap at a price of $0.0420 , increasing its visibility in the crypto market . XRP\u2019s Path To New Heights In 2025 In 2024, XRP (XRP) broke its resistance and traded above $2, fueled by market optimism. Many experts predict a bullish 2025, with XRP (XRP) potentially reaching $5 or even $7 by mid-year. Key drivers of this growth include the resolution of Ripple\u2019s legal battle with the SEC, bringing clarity to investors. Additionally, Ripple\u2019s new RLUSD stablecoin is gaining momentum, and the potential approval of an XRP (XRP) ETF could attract institutional interest. With major players like Canary Capitals seeking approval, this could drive XRP (XRP) to new price heights, solidifying its position in the future of finance. Dogecoin\u2019s Future: Potential For Growth Or Decline By 2025 Dogecoin, initially created as a meme coin, has evolved into a widely recognized cryptocurrency. As of the time of writing, Dogecoin is trading at approximately $0.33 . Analysts have mixed predictions for its future; some anticipate that if social media hype and community support persist, Dogecoin could surpass $1. Conversely, a decline in interest might see it revert to around $0.10. However, not everyone is optimistic. Another big Dogecoin price prediction says the coin could crash down to $0.10 by 2025 if meme-driven momentum evaporates. Dogecoin fans shrug that off, claiming that a loyal community can push any dip back up, but some watchers say new tokens like WallitIQ (WLTQ) might lure investors away. What\u2019s Next For Crypto Investors? As we look ahead to 2025, the crypto landscape is full of potential , but only a few projects stand out from the crowd. While Dogecoin and XRP (XRP) may have had their moments, they\u2019re facing increasing competition from projects like WallitIQ (WLTQ), a game-changer in the world of decentralized finance. With its presale already generating massive excitement, WallitIQ (WLTQ) represents a promising investment opportunity, and this is the perfect time to get in early and secure your share of the tokens. Join the WallitIQ (WLTQ) presale and community: Join WallitIQ (WLTQ) Presale Join the WallitIQ (WLTQ) Community The post Insider Secrets: What You Need To Know About Dogecoin, XRP, And WallitIQ (WLTQ) In 2025 appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|WallitIQ",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738718460,
+        "UPDATED_ON": 1738718460,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929101,
+        "GUID": "https://ambcrypto.com/?p=464609",
+        "PUBLISHED_ON": 1738717223,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Onyxcoin: Up by 68% in 30 hours, altcoin\u2019s next step will be\u2026",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/onyxcoin-up-by-68-in-30-hours-altcoins-next-step-will-be/",
+        "SOURCE_ID": 32,
+        "BODY": "The H4 RSI was back above neutral 50, to show upward momentum. The OBV also began to trend higher to reflect increased buying volume.",
+        "KEYWORDS": "Altcoin|Analysis|HideCryptopanic|News|News 1|No Homepage|Social|Trading View",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738717330,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497670,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929067,
+        "GUID": "https://www.cryptonewsz.com/republicans-launch-joint-crypto-working-group/",
+        "PUBLISHED_ON": 1738717098,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+        "TITLE": "Republicans Launch Joint Crypto Working Group to Develop Legislation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptonewsz.com/republicans-launch-joint-crypto-working-group/",
+        "SOURCE_ID": 40,
+        "BODY": "Republican leaders in both the House and Senate have announced the formation of a joint working group dedicated\u2026",
+        "KEYWORDS": "Crypto Regulations",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738717236,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 40,
+            "SOURCE_KEY": "cryptonewsz",
+            "NAME": "CryptoNewsZ",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+            "URL": "https://www.cryptonewsz.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497644,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680683988
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928753,
+        "GUID": "https://www.cryptonewsz.com/chainlink-price-30-whale-activity-since-2023/",
+        "PUBLISHED_ON": 1738716509,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+        "TITLE": "Chainlink Price Targets $30 Rebound With Highest Whale Activity Since 2023",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptonewsz.com/chainlink-price-30-whale-activity-since-2023/",
+        "SOURCE_ID": 40,
+        "BODY": "LINK, the native cryptocurrency of the decentralized Oracle network Chainlink, records a 7.5% drop during Wednesday\u2019s market session.\u2026",
+        "KEYWORDS": "Price Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738716529,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 40,
+            "SOURCE_KEY": "cryptonewsz",
+            "NAME": "CryptoNewsZ",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+            "URL": "https://www.cryptonewsz.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497644,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680683988
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 31,
+                "NAME": "LINK",
+                "CATEGORY": "LINK"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929211,
+        "GUID": "https://coinedition.com/?p=587850",
+        "PUBLISHED_ON": 1738716300,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+        "TITLE": "Is XRP on the Verge of a Major Breakout Against Bitcoin?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinedition.com/is-xrp-on-the-verge-of-a-major-breakout-against-bitcoin/",
+        "SOURCE_ID": 7,
+        "BODY": "XRP had a huge boost last year It registered an increase of over 400% in a time span of 12 months Some analysts and traders are positive about XRP\u2019s future XRP shocked the crypto world last year as it experienced a remarkable surge, notably increasing its market value. Starting at approximately $0.52 in November 2024, XRP\u2019s price jumped to around $2.46 by early 2025, marking an increase of nearly 373%. It\u2019s currently sitting at $2.65, which means more than a 400% increase over one year. This gave rise to all kinds of speculation about whether XRP would achieve a big breakout against BTC. If we take a look at the monthly price chart (courtesy of CoinMarketCap), it\u2019s noticeable that XRP has been performing very well. However, this can always change when it comes to cryptocurrencies, though some experts and well-known traders have a positive stance regarding future developments. Expert Opinion: Bullish, but Cautious For instance, a few days ago, Peter Brandt said on X that even though he doesn\u2019t care about XRP, there is no other way right now to define the chart other than a bull flag. Of course, he did mention that the situation could \u2026 The post Is XRP on the Verge of a Major Breakout Against Bitcoin? appeared first on Coin Edition .",
+        "KEYWORDS": "Market News|News|Top Crypto News|Bitcoin|Ripple (XRP)|XRP News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738717565,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 7,
+            "SOURCE_KEY": "coinquora",
+            "NAME": "Coin Edition",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+            "URL": "https://coinedition.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497654,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673259737
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39929614,
+        "GUID": "https://thecoinrise.com/the-next-crypto-boom-xrp-solana-and-officialmagacoin-com-could-skyrocket-after-the-drop/",
+        "PUBLISHED_ON": 1738716010,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39929614.jpeg",
+        "TITLE": "The Next Crypto Boom? XRP, SOLANA, and OFFICIALMAGACOIN.COM Could Skyrocket After the Drop!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/the-next-crypto-boom-xrp-solana-and-officialmagacoin-com-could-skyrocket-after-the-drop/",
+        "SOURCE_ID": 60,
+        "BODY": "Could OFFICIALMAGACOIN.COM Be Crypto\u2019s Next Big Breakout? Bitcoin (BTC) has long been the benchmark for cryptocurrency investments, delivering consistent value and stability over the years. However, THE OFFICIALMAGACOIN is quickly stealing the spotlight, with analysts projecting a potential 50,000% breakout. This groundbreaking token has already proven its worth, raising $1 million in just minutes during its presale. With momentum building and investor interest surging, OFFICIALMAGACOIN.COM is positioning itself as the most promising crypto of 2025. What\u2019s Driving THE OFFICIALMAGACOIN\u2019s Momentum? Record-Breaking Presale Success The demand for THE OFFICIALMAGACOIN has been unprecedented, with $1 million raised in minutes. This strong presale performance demonstrates overwhelming investor confidence, rivaling early excitement around XRP and SOL. Exclusive Availability Unlike XRP and SOLANA, which are widely available on major exchanges, THE OFFICIALMAGACOIN is sold exclusively at OFFICIALMAGACOIN.COM . This exclusivity drives demand and ensures that early adopters stand to gain the most from its projected breakout. Growing Investor Confidence With predictions of a 50,000% return, THE OFFICIALMAGACOIN has become a magnet for investors seeking exponential growth. Its strong performance and limited supply are fueling speculation that it could redefine the crypto market. How It Compares to Market Leaders Ripple (XRP): Known for its dominance in cross-border payments, XRP offers steady growth but doesn\u2019t match the early-stage explosive potential of THE OFFICIALMAGACOIN . Solana (SOL): A leader in blockchain scalability, SOL excels in speed but can\u2019t rival the exclusivity and investor momentum driving this new token. Act Now Before It\u2019s Too Late With analysts closely watching OFFICIALMAGACOIN.COM , the token is proving to be a standout investment. Its record-breaking presale, exclusive availability, and massive growth potential make it a top choice for anyone looking to capitalize on crypto\u2019s next breakout. Secure your tokens today, exclusively at OFFICIALMAGACOIN.COM ! Website: officialmagacoin.com X/Twitter: https://x.com/officialMAGAx The post The Next Crypto Boom? XRP, SOLANA, and OFFICIALMAGACOIN.COM Could Skyrocket After the Drop! appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|OFFICIALMAGACOIN",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738718459,
+        "UPDATED_ON": 1738718459,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928363,
+        "GUID": "https://en.coinotag.com/breakingnews/secs-new-cryptocurrency-working-group-hester-peirce-leads-efforts-to-define-crypto-assets-and-classify-tokens/",
+        "PUBLISHED_ON": 1738715669,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "SEC\u2019s New Cryptocurrency Working Group: Hester Peirce Leads Efforts to Define Crypto Assets and Classify Tokens",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/secs-new-cryptocurrency-working-group-hester-peirce-leads-efforts-to-define-crypto-assets-and-classify-tokens/",
+        "SOURCE_ID": 77,
+        "BODY": "On February 5th, COINOTAG reported that the U.S. Securities and Exchange Commission (SEC) has established a dedicated cryptocurrency working group. This initiative, led by Hester Peirce, aims to clarify the",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715691,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928997,
+        "GUID": "https://www.cryptopolitan.com/?p=668676",
+        "PUBLISHED_ON": 1738715646,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/39928997.jpeg",
+        "TITLE": "Huobi sale marred by $30 million-dollar \u201chole,\u201d Justin Sun claims",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/huobi-sale-marred-justin-sun/",
+        "SOURCE_ID": 43,
+        "BODY": "HTX shareholder Justin Sun has claimed that there were irregularities in the sale of co-founder Li Lin\u2019s share of the cryptocurrency exchange. HTX was formerly known as Huobi. The disclosure came in the middle of a string of posts on X touting the Decentralized USD (USDD), a stablecoin backed by subsidiaries of Sun\u2019s Tron platform. In one of the posts, Sun says (translated from Chinese) that \u201ceven if Li Lin uses it, he can leave unscathed; USDD will give him every penny of the interest!\u201d In the post, Sun continues by saying Li \u201cconcealed due diligence materials, creating a $30 million hole internally.\u201d Furthermore: \u201cI discovered it, exposed it, and after being exposed, he [Li] tried to weasel out of it and didn\u2019t pay a cent.\u201d Sun ended up lending the company money to cover the loss. \u201cFortunately, I had money back then,\u201d he concluded. Sun has been posting heavily about USDD as Tron plans to issue a new version of USDD \u2014 USDD 2.0 \u2014 that will offer 20% APY on staking. Sun and Li\u2019s numerous issues This is not the first issue that has arisen with the October 2022 sale of Li\u2019s share in Huobi. In May 2023, Sun alleged that Li\u2019s brother Li Wei obtained a large quantity of Huobi\u2019s native HT token at no cost \u201cthrough improper means\u201d in a now-deleted X post. Sun promised to recover and destroy Li Wei\u2019s HT, despite also claiming that Lin Wei sold the token. In June 2023, Li Lin filed a suit against Huobi Global in Hong Kong, claiming that his X-Spot company owned the rights to the Huobi trademark, despite the sale of his shares. According to Bloomberg, Li Lin went on to co-found New Huo Technology Holdings digital asset service platform. Harvard has called him the 39th most generous philanthropist in China. Justin Sun stays busy with finance and art The U.S. Securities and Exchange Commission sued Sun in March 2023 for the sale of purported crypto securities. Sun has invested over $30 million in World Liberty Financial, a cryptocurrency venture backed by U.S. President Donald Trump and his family, where he already served as an adviser. Sun is probably best known to the public for his purchase for $6.2 million of a conceptual artwork that consisted of a banana taped to wall. He went on to eat the banana. Cryptopolitan Academy: FREE Web3 Resume Cheat Sheet - Download Now",
+        "KEYWORDS": "News|Justin Sun",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738717091,
+        "UPDATED_ON": 1738738380,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 152,
+                "NAME": "USDD",
+                "CATEGORY": "USDD"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928380,
+        "GUID": "https://cointelegraph.com/news/senator-hagerty-genius-stablecoin-bill",
+        "PUBLISHED_ON": 1738715596,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "US Senator Hagerty introduces \u2018GENIUS\u2019 stablecoin bill",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/senator-hagerty-genius-stablecoin-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Senator Bill Hagerty introduced the Guiding and Establishing National Innovation for US Stablecoins (GENIUS) Act, aiming to regulate US dollar-pegged crypto tokens.",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715772,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928313,
+        "GUID": "https://en.coinotag.com/sec-restructures-crypto-enforcement-while-u-s-government-explores-national-bitcoin-reserve-possibilities/",
+        "PUBLISHED_ON": 1738715477,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/39928313.jpeg",
+        "TITLE": "SEC Restructures Crypto Enforcement While U.S. Government Explores National Bitcoin Reserve Possibilities",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/sec-restructures-crypto-enforcement-while-u-s-government-explores-national-bitcoin-reserve-possibilities/",
+        "SOURCE_ID": 77,
+        "BODY": "The SEC\u2019s recent downsizing of its crypto enforcement unit signals a significant regulatory shift in the U.S. digital asset landscape. Additionally, the establishment of a new Crypto Task Force led",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715572,
+        "UPDATED_ON": 1738715573,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928275,
+        "GUID": "https://www.newsbtc.com/?p=690231",
+        "PUBLISHED_ON": 1738715441,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitcoin Looks Stronger Compared To Altcoins \u2013 Demand Remains Strong As Price Consolidates In A Range",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/bitcoin-looks-stronger-compared-to-altcoins-demand-remains-strong-as-price-consolidates-in-a-range/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin and the entire crypto market experienced a rollercoaster of volatility yesterday, plunging on fears of a U.S. trade war before staging a rapid recovery. The price dropped over 9% in just a few hours, hitting a low of $91,530, only to bounce back by more than 12% following reports that President Trump is negotiating with Mexico and Canada to lift tariffs. This shift in sentiment quickly fueled renewed optimism across the market. Related Reading: Solana Retraces TRUMP Meme Pump Gains \u2013 But Technicals Suggest A $300 Run Top analyst Daan shared a technical analysis on X, highlighting Bitcoin\u2019s resilience amid uncertainty. He noted that BTC still looks much stronger than anything else in the market, maintaining a solid uptrend when viewed from a broader perspective. Despite the aggressive sell-off, Bitcoin remains structurally sound, with strong demand levels preventing deeper corrections. With BTC trading back above key levels, investors are watching closely to see if the cryptocurrency can sustain this momentum and push toward all-time highs. The coming days will be crucial in determining whether Bitcoin can solidify its position as the dominant asset in the market or if further volatility will test its strength again. For now, Bitcoin appears to be leading the market recovery, proving its resilience once more. Bitcoin Holding Bullish Price Action Despite recent volatility and aggressive selling pressure, Bitcoin continues to show strength compared to altcoins, proving its dominance in the market. While many altcoins struggle to recover, BTC has rebounded quickly from its lows, reinforcing its position as the leading asset. Yesterday\u2019s price action further confirmed that Bitcoin is still in control, and the long-anticipated altseason may be delayed until altcoins can catch up with BTC\u2019s momentum. Top analyst Daan shared a technical analysis on X, highlighting Bitcoin\u2019s resilience. He noted that BTC is much stronger than anything else in the market and still looks perfectly fine when zooming out. According to Daan, Bitcoin\u2019s demand remains significantly higher than other assets, especially during times of uncertainty. This is evident in the recent market movement, where BTC recovered swiftly while most altcoins remained stagnant or continued to drop. Daan\u2019s analysis reveals that Bitcoin is currently trading within a defined range, with an all-time high (ATH) of $109K at the upper boundary and strong support at the $90K level. As long as BTC holds within this range, the potential for another breakout remains high. If bulls manage to push BTC above the ATH, a new bullish phase will begin, potentially leaving altcoins further behind. Related Reading: Ethereum Long-Term Bullish Structure At Risk \u2013 $2,700 Support Is Key for a $7K Target Another key factor driving Bitcoin\u2019s dominance is institutional interest. The recent data from major on-chain analytics platforms reveals that Bitcoin accumulation remains strong among whales, with large holders continuing to add BTC despite market uncertainty. Unlike previous market cycles, where retail investors drove price surges, this rally appears to be fueled by institutions and long-term holders, making it more sustainable. Testing Key Demand Levels Bitcoin is testing crucial liquidity below the $100K mark, currently trading at $99,400 and attempting to find a strong footing before its next move. Price action remains highly unpredictable and volatile, with investors closely watching key levels for signs of a potential breakout or further downside. For BTC to confirm short-term strength, it must reclaim the $100K mark and hold it as support. This level is a psychological and technical barrier that, once secured, could trigger renewed bullish momentum. If Bitcoin struggles to maintain this level, further consolidation below $100K could follow, delaying any breakout attempts. The $98K level is another crucial support zone. As long as BTC stays above this mark, a push back above $100K remains highly likely. Losing this level could lead to a deeper retracement, testing lower demand zones before another attempt to reclaim higher levels. Related Reading: Bitcoin Trades At Discount For The Past Month Signaling Selling Pressure \u2013 What This Means To fully regain bullish momentum, Bitcoin must reclaim the $103,600 mark, a key resistance level that has limited upward moves in recent days. A successful breakout above this level would set the stage for a massive rally toward all-time highs, opening the door for BTC to enter price discovery once again. Featured image from Dall-E, chart from TradingView",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin ATH|Bitcoin demand|Bitcoin Demand Zone|Bitcoin news|Bitcoin Range|Bitcoin strong|btc|BTCUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715550,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928273,
+        "GUID": "https://news.bitcoin.com/?p=702665&preview=true&preview_id=702665",
+        "PUBLISHED_ON": 1738715412,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/39928273.jpeg",
+        "TITLE": "Lawmakers Launch Powerful Crypto Working Group to Shape US Policy",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/lawmakers-launch-powerful-crypto-working-group-to-shape-us-policy/",
+        "SOURCE_ID": 14,
+        "BODY": "U.S. Senate and House lawmakers are uniting to cement America\u2019s dominance in digital assets, crafting a regulatory framework to drive innovation, expand financial access, and secure global leadership. US Senate and House Lawmakers Form Crypto Regulatory Group Lawmakers in Washington D.C. have established a bicameral working group to develop a regulatory framework for digital assets,",
+        "KEYWORDS": "Regulation|Congress|Cryptocurrency|United States US",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715548,
+        "UPDATED_ON": 1738715549,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928356,
+        "GUID": "https://thecoinrise.com/just-a-chill-guy-mooned-before-you-could-get-in-now-btfd-coin-is-gearing-up-for-its-own-legendary-run/",
+        "PUBLISHED_ON": 1738715408,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39928356.jpeg",
+        "TITLE": "Just a Chill Guy Mooned Before You Could Get In\u2014Now BTFD Coin Is Gearing Up for Its Own Legendary Run",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/just-a-chill-guy-mooned-before-you-could-get-in-now-btfd-coin-is-gearing-up-for-its-own-legendary-run/",
+        "SOURCE_ID": 60,
+        "BODY": "Meme coins have been an unstoppable force in crypto, with each cycle bringing new contenders that shake up the space. From Dogecoin\u2019s explosive rise to Shiba Inu\u2019s unforgettable bull run, meme coins have consistently turned small investments into life-changing gains. And most recently, Just a Chill Guy (CHILLGUY) proved once again that meme coin magic is very much alive, making early investors massive returns in record time. But here\u2019s the thing\u2014crypto never sleeps, and a new golden opportunity is already knocking. With its bulls-backed community, staking rewards, and Play-to-Earn (P2E) game already live, BTFD Coin (BTFD) isn\u2019t just another meme coin; it\u2019s shaping up to be a movement. If you missed CHILLGUY\u2019s rocket ride, don\u2019t let history repeat itself\u2014BTFD Coin is one of the best new meme coins to join in February 2025 , gearing up to be the next legendary meme coin to watch. BTFD Coin\u2019s Bulls Squad and Staking\u2014A Community-Backed Powerhouse BTFD Coin isn\u2019t just about memes and hype\u2014it\u2019s about community-driven growth, smart tokenomics, and explosive earning potential. While CHILLGUY had its run, BTFD\u2019s Bulls Squad is setting a new standard for meme coin engagement and rewards. The Bulls Squad is a referral program designed to bring early believers massive rewards. Think of it like this: you refer friends, they buy BTFD, and you earn free tokens. It\u2019s simple, it\u2019s lucrative, and it\u2019s already making waves. Imagine stacking up tokens just by bringing in more people to the movement\u2014it\u2019s like growing your own crypto empire before the token even lists! But that\u2019s not all. BTFD Coin also features a Play-to-Earn game that went live on January 1st, 2025, letting users battle, trade, and earn tokens while having fun. And if staking is more your style, BTFD offers a whopping 90% APY, making it one of the best new meme coins to join in February 2025, offering one of the best passive income opportunities in the meme coin market today. Now, let\u2019s talk numbers\u2014Stage 14 is here, and BTFD is currently sitting at just $0.00016 per token. But this price won\u2019t stick around for long. With over $5.93 million already raised, 69 billion tokens sold, and more than 10,200 bullish holders, the BTFD army is only getting stronger. How big could BTFD get? Let\u2019s do the math. Listing price is $0.0006 and the projected price after launch is $0.006. If you invest $10,000 at today\u2019s price of $0.00016, you\u2019d get 62.5 million BTFD tokens. When BTFD hits its predicted post-launch price of $0.006, that stash would be worth a massive $375,000! That\u2019s enough to wipe out debt, put a down payment on a house, or even buy a Tesla. But to catch this wave, you\u2019ve got to act fast. The price is set to increase with every stage, and with demand surging, the chance to grab BTFD at these low levels won\u2019t last. How to Buy BTFD Coin? Set up your bullish wallet \u2013 Get MetaMask or Trust Wallet and secure your keys. Load up with BNB or ETH \u2013 You\u2019ll need these to swap for $BTFD. Connect your wallet \u2013 Head to the presale page and get ready. Buy BTFD \u2013 Select your purchase amount and confirm. Receive your BTFD \u2013 Tokens will be claimable before listing. Stay updated \u2013 Staked rewards and game earnings will vest after launch. Just a Chill Guy, the Latest Meme Coin Success Story\u2014But That Ship Has Sailed There\u2019s no doubt that Just a Chill Guy (CHILLGUY) delivered a spectacular performance in the market. With its laid-back branding, massive community engagement, and a dedicated meme culture, CHILLGUY attracted thousands of investors who saw their portfolios skyrocket. At its peak, CHILLGUY delivered insane returns for those who got in early. But the key phrase there? Got in early. As with all meme coins, timing is everything, and for latecomers, the biggest profits have already been taken. This is why meme coin hunters are now setting their sights on BTFD Coin. The hype is building, the numbers are solid, and the Bulls Squad is turning early believers into crypto heavyweights. Final Thoughts If Just a Chill Guy taught us anything, it\u2019s that opportunities like these don\u2019t come often. Early-stage meme coins with a strong community, real utility, and explosive potential are where the biggest gains are made. BTFD Coin is one of the best new meme coins to join in February 2025, and it has all the ingredients for a massive breakout, but only those who move now will reap the rewards. So, what\u2019s it going to be? Are you gonna let another moonshot pass you by, or are you ready to lock in your spot before BTFD takes off? The presale won\u2019t last forever\u2014it\u2019s time to back the Bulls and make your move. Frequently Asked Questions (FAQs) Is BTFD Coin a good investment? Yes, BTFD Coin has a strong community, a live Play-to-Earn game, and a 90% APY staking system. With a presale price of $0.00016 and a listing price of $0.0006, early investors could see massive potential gains when it hits the market. What makes BTFD Coin different from Just a Chill Guy? While CHILLGUY had its moment, BTFD Coin offers more than just memes\u2014it\u2019s got staking, gaming, and the Bulls Squad referral program, giving investors multiple ways to earn beyond price appreciation. How much can I make by investing in BTFD Coin? At the current price of $0.00016, a $10,000 investment would give you 62.5 million BTFD tokens. If the coin reaches $0.006, that investment would be worth $375,000. Find Out More: Website: https://www.btfd.io/ X/Twitter: https://x.com/BTFD_COIN Telegram: https://t.me/btfd_coin The post Just a Chill Guy Mooned Before You Could Get In\u2014Now BTFD Coin Is Gearing Up for Its Own Legendary Run appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|BTFD",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715677,
+        "UPDATED_ON": 1738886928,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928244,
+        "GUID": "https://decrypt.co/?p=304451",
+        "PUBLISHED_ON": 1738715309,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/39928244.jpeg",
+        "TITLE": "XRP Ledger Temporarily Halts Block Production, Ripple CTO Cites Possible Network 'Drift'",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/304451/xrp-ledger-temporarily-halts-block-production-ripple-cto",
+        "SOURCE_ID": 44,
+        "BODY": "The cause of Tuesday's halt is under investigation, but early analysis points to a consensus issue where validations weren\u2019t published.",
+        "KEYWORDS": "|Technology",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738715448,
+        "UPDATED_ON": 1738716239,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 55,
+                "NAME": "WALLET",
+                "CATEGORY": "WALLET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927922,
+        "GUID": "https://coinpaper.com/7321/monthly-trading-volume-of-dex-exceeded-560-bln-half-of-the-turnover-came-from-solana",
+        "PUBLISHED_ON": 1738714727,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/93/default.png",
+        "TITLE": "Monthly Trading Volume of DEX Exceeded $560 bln. Half of the Turnover Came From Solana",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpaper.com/7321/monthly-trading-volume-of-dex-exceeded-560-bln-half-of-the-turnover-came-from-solana",
+        "SOURCE_ID": 93,
+        "BODY": "In January, total turnover on the DEX reached a record $564.56 billion. The leader is Solana ($258.74 billion or 45.83% of total ecosystem turnover). It is followed by: Ethereum - $86.107 billion; BNB Chain - $80.27 bln; Base - $52.785 billion; Arbitrum - $26.778 billion; Sui - $12.465 billion. In January, the share of Solana-based AMM exchange Raydium surpassed that of the once perennial segment leader, Uniswap. The growth in trading volume on the now largest DEX also coincided with the positive dynamics of the meme-coin market, one of the most popular asset classes on the platform. The total blocked value in the Solana ecosystem exceeds $10.8 billion, second only to Ethereum in the DeFi Llama ranking. The figure has grown more than fivefold over 2024. In January, the ratio of DEX turnover to total trading volume on the CEX exceeded the 20% threshold for the first time. Last month, the \u201cmeme-token factory\u201d Pump.fun on Solana celebrated its first anniversary, dramatically simplifying and cheapening the process of issuing digital assets. At the end of January, the daily volume of commissions on the platform amounted to a record $15.4 million. Recall that at the end of last month the trading turnover of Solana-exchange Meteora reached $37 bln. The indicator of the previous period - $990 mln.",
+        "KEYWORDS": "News|Blockchain",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714782,
+        "UPDATED_ON": 1738924056,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 93,
+            "SOURCE_KEY": "coinpaper",
+            "NAME": "Coinpaper",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/93/default.png",
+            "URL": "https://coinpaper.com/newsfeed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1646092800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1709283963,
+            "UPDATED_ON": 1709284009
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 71,
+                "NAME": "ARB",
+                "CATEGORY": "ARB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927907,
+        "GUID": "content_67a2a9bf0cbcbd05c5f87932",
+        "PUBLISHED_ON": 1738714688,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/94/39927907.jpeg",
+        "TITLE": "U.S. Crypto And Digital Assets Top David Sacks\u2019 First Press Conference",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.forbes.com/sites/digital-assets/2025/02/04/us-crypto-and-digital-assets-top-david-sacks-first-press-conference/",
+        "SOURCE_ID": 94,
+        "BODY": "Sacks first Press Conference focused on crypto, US Innovation, and Stablecoins. This AI and Crypto czar started the conversation that has been anticipated for some time.",
+        "KEYWORDS": "Forbes Digital Assets|/digital-assets|Forbes Digital Assets|/digital-assets|Innovation|/innovation|standard",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714695,
+        "UPDATED_ON": 1738714696,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 94,
+            "SOURCE_KEY": "forbes",
+            "NAME": "Forbes Digital Assets",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/94/default.png",
+            "URL": "https://feeds.forbes.com/?feedId=65e751905f3da70f9b117908",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": -1650326400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497672,
+            "CREATED_ON": 1709735346,
+            "UPDATED_ON": 1709735471
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928573,
+        "GUID": "https://www.cryptopolitan.com/?p=668671",
+        "PUBLISHED_ON": 1738714433,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/39928573.jpeg",
+        "TITLE": "White House Crypto Czar David Sacks holds \u201cdisappointing\u201d first press conference",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/white-house-crypto-czar-david-sacks-holds-disappointing-first-press-conference/",
+        "SOURCE_ID": 43,
+        "BODY": "David Sacks, the newly appointed White House Crypto Czar, walked into his highly anticipated press conference on Capitol Hill today and left many in the crypto community frustrated. His mission was to explain how President Trump\u2019s administration plans to push the US into crypto dominance after years of chaos under Gary Gensler\u2019s anti-crypto regime. Instead of providing the hard-hitting regulatory clearances everyone expected, Sacks played it safe with broad strokes, vague assurances, and a lot of talk about \u201cthe golden age of digital assets.\u201d Sacks opened with gratitude, thanking leaders from both the House and Senate, including Chairmen Tim Scott, French Hill, John Boozman, and GT Thompson, who were all standing right beside him as you can see in the video below. \u201cThe president set this as a week-one priority,\u201d Sacks said. \u201cWe\u2019re committed to ensuring American dominance in digital assets.\u201d Trump\u2019s crypto vision triggers regulatory shake-up Trump\u2019s executive order laid the groundwork for the Crypto Czar\u2019s mission, which is to craft a federal regulatory framework governing digital assets, particularly stablecoins. Sacks pointed to the working group established under the executive order, which includes big names like Treasury Secretary Scott Bessent, Commerce Secretary Lutnick, and incoming Attorney General Pam Bondi. The Securities and Exchange Commission (SEC), now led by crypto-friendly commissioner Mark Uyeda until Paul Atkins gets Senate-confirmed, has also created a dedicated crypto task force, which is led by \u2018Crypto Mom\u2019 Hester Peirce, as Cryptopolitan reported earlier. Sacks took a moment to vent about the damage done by the SEC\u2019s previous approach. \u201cI\u2019ve talked to many founders who told me their biggest problem is regulatory uncertainty,\u201d he said. \u201cThey were prosecuted without being told what they did wrong. Some were even debanked personally just for founding a crypto company.\u201d Sacks blamed this hostility for pushing innovation offshore, something he and the administration are desperate to reverse. The Crypto Czar also made it clear that he wholeheartedly believes all financial assets are going digital, whether regulators are ready or not. \u201cJust like every analog industry became digital, financial assets will follow,\u201d he said. \u201cWe don\u2019t want that innovation happening in other countries.\u201d To drive the point home, Sacks referenced FTX\u2019s collapse, which he said was proof of the dangers of offshore operations. \u201cThe biggest fraud in crypto history happened in the Bahamas,\u201d he reminded the room. \u201cKeeping innovation onshore means better consumer protection.\u201d Stablecoins come first as Congress warms up to crypto Sacks repeatedly pointed out the importance of stablecoins in the administration\u2019s strategy. He mentioned the bill introduced by Senator Bill Hagerty, which plans to create a regulatory framework for stablecoins that would maintain the US dollar\u2019s dominance as the global reserve currency, as Cryptopolitan reported yesterday. \u201cStablecoins could create trillions in demand for US Treasuries and potentially lower long-term interest rates,\u201d Sacks explained. French Hill, who is the Chair of the House Financial Services Committee, confirmed that stablecoins would be prioritized over other crypto issues. \u201cWe\u2019re moving fast on this,\u201d Hill said. \u201cBipartisan support between the House and Senate is already in place, and we\u2019ve learned from past efforts.\u201d He referenced last year\u2019s bipartisan success when 71 Democrats joined House Republicans to pass stablecoin legislation in the House, though it stalled in the Senate. Hill also praised Hester\u2019s involvement. \u201cHester brings a clear-headed approach to crypto regulation,\u201d he said. John Boozman, who is the Chairman of the Senate Agriculture Committee, explained why his committee, typically focused on farming, has a role in crypto regulation. \u201cThe CFTC oversees commodities, and some digital assets fall under that category,\u201d he said. Boozman promised that collaboration between the SEC and CFTC would prevent jurisdictional battles from delaying progress. \u201cWe\u2019ve worked separately before, but now we\u2019re coming together with purpose.\u201d AML laws under scrutiny; Bitcoin reserve under consideration Fred Peterson from Punchbowl News asked Sacks whether crypto-specific AML measures were on the table. Sacks responded cautiously. \u201cWe\u2019re open to discussions,\u201d he said, \u201cbut this isn\u2019t just about digital assets. Bad actors exist in all financial systems.\u201d One of the more intriguing moments came when Yahoo Finance\u2019s Jennifer Schwanberger asked about Trump\u2019s campaign trail promise to explore a Bitcoin reserve. Sacks confirmed that: \u201cThe president instructed us to look into it. We\u2019re still waiting for some key officials to be confirmed, but this is one of the first things we\u2019re reviewing.\u201d He clarified that while a Bitcoin reserve is being explored, a crypto sovereign wealth fund would require separate discussions. GT Thompson, who is Chair of the House Agriculture Committee, said Congress is in sync with the White House\u2019s goals, so any and all expectations of pto-crypto legislations are allowed. Cryptopolitan Academy: Are You Making These Web3 Resume Mistakes? - Find Out Here",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738716130,
+        "UPDATED_ON": 1738734823,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 149,
+                "NAME": "GT",
+                "CATEGORY": "GT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927704,
+        "GUID": "https://coinpaper.com/7320/tether-made-13-billion-in-net-profit",
+        "PUBLISHED_ON": 1738714114,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/93/default.png",
+        "TITLE": "Tether Made $13 Billion in Net Profit",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpaper.com/7320/tether-made-13-billion-in-net-profit",
+        "SOURCE_ID": 93,
+        "BODY": "Tether Hits $13 Billion Profits for 2024 And All-Time Highs in U.S. Treasury Holdings, USD\u20ae Circulation, and Reserve Buffer in Q4 2024 Attestation Read more: https://t.co/1CRfIK5XR0 \u2014 Tether (@Tether_to) January 31, 2025 Paolo Ardoino, the head of the firm, specified that $6 bln was earned in the last quarter alone. The company's direct and indirect investments in U.S. Treasuries reached a record high of $113 billion. For the fourth quarter of 2024, Tether issued $23 billion worth of USDT, increasing its total issuance to $45 billion by the end of the year - comparable to Circle's USDC capitalization. Excess Stablecoin reserves grew 36% year-over-year to over $7 billion. The report was audited by independent audit firm BDO. Colossal figure Electric Capital co-founder Avichal Garg suggested that Tether is the most profitable company per employee; the figure is $85.6 million. Tether is likely the most profitable company in the world per employee.Goldman Sachs \u2014 $288,172 profit per employeeMeta Platforms \u2014 $455,586 Apple \u2014 $571,341 NVIDIA \u2014 $1,006,757 Tether \u2014 $85,625,000 profit per employee It just looks silly when you graph it pic.twitter.com/a3qSbrxvIK \u2014 Avichal \u2014 Electric \u03df Capital (@avichal) January 31, 2025 By comparison: Goldman Sachs - $288,172; Meta Platforms - $455,586; Apple - $571,341; NVIDIA - $1,006,757. According to Ardoino, the company plans to launch new products in artificial intelligence, telecommunications, education and other areas. The company will continue to develop projects in such industries as renewable energy and bitcoin mining.",
+        "KEYWORDS": "News|Reports",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714226,
+        "UPDATED_ON": 1738916174,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 93,
+            "SOURCE_KEY": "coinpaper",
+            "NAME": "Coinpaper",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/93/default.png",
+            "URL": "https://coinpaper.com/newsfeed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1646092800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1709283963,
+            "UPDATED_ON": 1709284009
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927637,
+        "GUID": "https://en.coinotag.com/bitcoin-liquidation-event-raises-questions-about-market-stability-and-potential-recovery/",
+        "PUBLISHED_ON": 1738714049,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/39927637.jpeg",
+        "TITLE": "Bitcoin Liquidation Event Raises Questions About Market Stability and Potential Recovery",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/bitcoin-liquidation-event-raises-questions-about-market-stability-and-potential-recovery/",
+        "SOURCE_ID": 77,
+        "BODY": "Bitcoin\u2019s recent dramatic price drop has sent shockwaves through the cryptocurrency landscape, reviving memories of historic crashes. The swift liquidation of long positions highlights the risks associated with over-leveraging in",
+        "KEYWORDS": "Bitcoin|News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714085,
+        "UPDATED_ON": 1738714086,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927597,
+        "GUID": "https://en.coin-turk.com/?p=181709",
+        "PUBLISHED_ON": 1738713974,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/39927597.jpeg",
+        "TITLE": "Ark Invest Projects Bitcoin\u2019s Future Value and Market Trends",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/ark-invest-projects-bitcoins-future-value-and-market-trends/",
+        "SOURCE_ID": 79,
+        "BODY": "Ark Invest's report forecasts Bitcoin's price scenarios for 2030. 74 public companies currently hold Bitcoin in their portfolios. ETF developments signal positive trends in the crypto market. Continue Reading: Ark Invest Projects Bitcoin\u2019s Future Value and Market Trends The post Ark Invest Projects Bitcoin\u2019s Future Value and Market Trends appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738713987,
+        "UPDATED_ON": 1738713988,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497671,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39935742,
+        "GUID": "https://invezz.com/?p=2549575",
+        "PUBLISHED_ON": 1738713720,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+        "TITLE": "Top crypto predictions: Polkadot, IOTA, Stellar, Fartcoin",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://invezz.com/news/2025/02/05/top-crypto-predictions-polkadot-iota-stellar-fartcoin/",
+        "SOURCE_ID": 69,
+        "BODY": "Cryptocurrency prices remained under pressure on Wednesday as concerns about trade rose. Bitcoin moved below the important point at $100,000, while most altcoins were deep in the red. This performance may continue this week as risks remain. Let\u2019s look at some of the top cryptocurrencies like Polkadot (DOT), IOTA (IOTA), Stellar Lumens (XLM), and Fartcoin (FARTCOIN). Polkadot price prediction Polkadot, the popular layer-1 network, has been in a steady downward trend in the past few weeks even as it prepares for a major upgrade that will introduce Ethereum Virtual Machine (EVM) and other features. The weekly chart shows that the coin has dropped for five consecutive weeks. This retreat happened after it retested the key resistance point at $11.50, where it formed a double-top-like chart pattern. Polkadot has dropped below the 50-week moving average, and is nearing the important support level at $3.816. This support was crucial since it was its lowest level in 2022, 2023, and 2024. That is a sign that it has formed a triple-bottom pattern, a popular bullish reversal sign. Therefore, the Polkadot price forecast for now is neutral. A drop below the support at $3.817 will point to further downside, potentially to $2. On the positive side, this prolonged consolidation may be part of the accumulation phase of the Elliot Wave pattern. If this is correct, then the token may rebound to the 50% retracement level at $30, up by 500% from the current level. DOT chart by TradingView IOTA price forecast IOTA, like Polkadot, has also been in a steady downward trend in the past few days, moving from a high of $0.6361 to a low of $0.2298, its lowest swing since November 25. IOTA has dropped as investors prepare for the upcoming Rebased upgrade that will lead to major changes in the network. For example, Rebased will introduce a 10% staking yield and EVM and Move smart contracts. The IOTA price has retreated below the 50-day moving average and the resistance at $0.4188, the highest level in March 11. IOTA has formed a cup and handle pattern. There are two scenarios to watch. First, the coin may crash to the lower side of the horizontal channel, and second, it may rebound soon. A rebound will see it first retest the key point at $0/4188, followed by $0.6361, up by almost 200% from the current level. IOTA price chart by TradingView Stellar Lumens price prediction The weekly chart reveals that the XLM price peaked at $0.6415 in November last year and then crashed to a low of $0.2620, its lowest level in November. This crash was notable since it dropped below the lower side of the symmetrical triangle pattern that was part of the bullish pennant pattern. A bullish pennant is one of the most bullish signs in the market. Stellar has also crashed below the support at $0.4410, its highest level in 2021 and the upper side of the cup and handle pattern. On the positive side, Stellar is slowly forming a hammer candlestick pattern that may lead to a strong rebound soon. If this happens, the key price to watch will be at $0.6415, up by almost 90% from the current level. Stellar chart by TradingView Fartcoin price prediction Fartcoin, the popular Solana meme coin, has also crashed from its all-time high of $2.7373 earlier this year to the current $0.6600. It has dropped below the key support level at $1.3020, its highest swing in December last year. The coin has moved downwards below the 50-day moving average and is forming a small bearish pennant pattern, pointing to a strong bearish breakdown, potentially to the support at $0.1510. This price target is down by 77% below the current level. Fartcoin price chart by TradingView The post Top crypto predictions: Polkadot, IOTA, Stellar, Fartcoin appeared first on Invezz",
+        "KEYWORDS": "Crypto|Trading Ideas|IOTA|Polkadot|Stellar",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738732025,
+        "UPDATED_ON": 1738739363,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 69,
+            "SOURCE_KEY": "invezz",
+            "NAME": "Invezz",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+            "URL": "https://invezz.com/news/cryptocurrency/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497669,
+            "CREATED_ON": 1679069939,
+            "UPDATED_ON": 1679076581
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 21,
+                "NAME": "DOT",
+                "CATEGORY": "DOT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 166,
+                "NAME": "IOTA",
+                "CATEGORY": "IOTA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 56,
+                "NAME": "XLM",
+                "CATEGORY": "XLM"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928572,
+        "GUID": "https://www.cryptopolitan.com/?p=668674",
+        "PUBLISHED_ON": 1738713680,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/39928572.jpeg",
+        "TITLE": "Peter Thiel-backed crypto exchange Bullish eyes IPO",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/peter-thiel-backed-exchange-bullish-eyes-ipo/",
+        "SOURCE_ID": 43,
+        "BODY": "Bullish Global, a cryptocurrency exchange operator backed by billionaire Peter Thiel, is exploring an initial public offering (IPO) as soon as this year. The company has reportedly enlisted Jefferies Financial Group Inc. to assist with the potential listing. If the IPO happens, Bullish will go public among several cryptocurrency companies as hope rises that President Donald Trump will be friendly to crypto. Led by Chief Executive Officer Tom Farley, the exchange is growing internationally, with offices in the U.S., Hong Kong, Singapore, Gibraltar, and the Cayman Islands. Bullish pursues IPO as market conditions improve An IPO would see Bullish joining a growing number of companies in the sector moving ahead with plans to go public amid expectations that President Donald Trump will pursue a pro-crypto agenda. The firm once revealed its plans to go public in 2021 via an SPAC, only to shelve those plans. The new IPO discussions reflect the company\u2019s shift in approach as market conditions improve and the regulatory environment of cryptocurrencies becomes more defined. Bullish is a subsidiary of Block.one, a blockchain software company subsidiary whose backers include Thiel, Alan Howard, Louis Bacon, and Richard Li. Block.one, whose co-founder and CEO Brendan Blumer also serves as Bullish\u2019s chairman, launched the company in 2021 and capitalized Bullish with about $10 billion in digital assets and cash. Crypto firms set to reenter IPO market as regulatory landscape shifts Going public via an IPO was challenging for crypto firms under the Biden administration. The Securities and Exchange Commission, led by Chair Gary Gensler, was slow to review filings from companies like Circle, which initially pursued a public listing through a merger with a special purpose acquisition company. However, following the collapse of FTX and the resulting investor skepticism toward the crypto market, Circle abandoned its plans in December 2022. Over the past four years, big crypto firms haven\u2019t had much hope of going public, but all that\u2019s set to change in January. President-elect Donald Trump\u2019s promise to reverse course on President Joe Biden\u2019s digital asset crackdown is spurring hope that the initial public offering market could soon open to stablecoin provider Circle Internet Financial, trading platform Kraken, and other firms that have said they\u2019d like to go public. Recently, Circle refiled for a traditional IPO, and there\u2019s ample reason to think the stars will align for the firm and others like it to be successful this time. A representative of the firm said: Due to the nature of the registration process, we cannot comment. I can say that becoming a public company has always been a part of Circle\u2019s core strategy, underscoring our commitment to trust and transparency. Circle spokesman. The Bullish IPO discussions are ongoing, and details, including timing and valuation, remain subject to change. Additional banks may also be brought in to support the offering. The representatives of Bullish and Block.one have not yet responded to the requests for comment, and a spokesman for Jefferies has declined to comment. Bullish\u2019s IPO plans align with those of other crypto companies returning to the public markets. With more definitions of regulations and the positive shift in the investor\u2019s mindset, more companies are expected to go for the public market. Cryptopolitan Academy: How to Write a Web3 Resume That Lands Interviews - FREE Cheat Sheet",
+        "KEYWORDS": "News|Bullish",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738716130,
+        "UPDATED_ON": 1738734822,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927500,
+        "GUID": "https://u.today/dogecoin-doge-lands-on-crucial-support-us-dollar-index-dxy-signaling-bitcoin-surge-ethereum-eth",
+        "PUBLISHED_ON": 1738713660,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/39927500.jpeg",
+        "TITLE": "Dogecoin (DOGE) Lands on Crucial Support, US Dollar Index (DXY) Signaling Bitcoin Surge, Ethereum (ETH) Shows Worst Top-10 Performance",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/dogecoin-doge-lands-on-crucial-support-us-dollar-index-dxy-signaling-bitcoin-surge-ethereum-eth",
+        "SOURCE_ID": 64,
+        "BODY": "Market taking unexpected turn",
+        "KEYWORDS": "Ethereum|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738713828,
+        "UPDATED_ON": 1738713829,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497633,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927921,
+        "GUID": "https://thecoinrise.com/350-more-bdag-blockdags-biggest-offer-turns-up-the-heat-sol-price-analysis-hints-at-recovery-xrp-supply-debate-resurfaces/",
+        "PUBLISHED_ON": 1738713657,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39927921.jpeg",
+        "TITLE": "350% More BDAG? BlockDAG\u2019s Biggest Offer Turns Up the Heat! SOL Price Analysis Hints at Recovery & XRP Supply Debate Resurfaces",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/350-more-bdag-blockdags-biggest-offer-turns-up-the-heat-sol-price-analysis-hints-at-recovery-xrp-supply-debate-resurfaces/",
+        "SOURCE_ID": 60,
+        "BODY": "Solana, XRP, and BlockDAG are shaping up as strong contenders for the best crypto to buy now, each making headlines with key developments. The latest Solana (SOL) price analysis highlights its potential for recovery after briefly dipping below $195, with investors watching resistance levels to determine its next move. Meanwhile, discussions around XRP supply continue, sparking fresh debates about its total token limit. But BlockDAG (BDAG) is drawing all the attention with its biggest offer yet \u2014 the FINALCALL700 bonus. This offer is fueling its record-breaking presale, offering a massive 350% extra BDAG with every purchase. With $191.5 million already raised and demand surging, early buyers rush to lock in this limited-time opportunity before BDAG\u2019s price climbs. Solana Price Analysis: Can SOL Recover After Dropping Below $195? The recent Solana (SOL) price analysis indicates that the cryptocurrency recently dropped below $195 before making a swift recovery. This decline followed a rejection near $280, sparking concerns about short-term movement. Despite the pullback, analysts believe the asset still has room for upward momentum, provided key resistance levels are broken. The Relative Strength Index (RSI) suggests an oversold market, which could support a potential rally. For Solana to reach $500, it must first surpass resistance at $280 and $400, while maintaining support above $180 and $200. The Solana price analysis also highlights Bitcoin\u2019s influence, as broader market trends continue to impact its trajectory. XRP Supply Debate: Why 100 Billion Cap Is Permanent Discussions around the XRP supply have resurfaced, with some questioning whether Ripple holds the ability to create additional tokens beyond the 100 billion originally issued. However, XRPL validator Vet has clarified that the network\u2019s design prevents any increase in supply. The XRP Ledger includes an \u201cinvariant checker,\u201d a security feature that ensures no new tokens can be minted. Unlike Bitcoin, which once faced an accidental inflation bug, XRPL\u2019s structure makes such an issue highly unlikely. Additionally, XRP\u2019s supply is decreasing over time due to transaction fees that burn small amounts with each transaction, reinforcing the token\u2019s scarcity. FINALCALL700: 350% Bonus Drives BlockDAG\u2019s $191.5M Presale BlockDAG\u2019s presale is reaching new heights, and its latest offer, FINALCALL700, is making it even more appealing. For a limited time, every BDAG purchase comes with a 350% extra coin bonus, making this the most rewarding offer in BlockDAG\u2019s history. Traders looking to maximise their holdings before launch are moving quickly, as this bonus significantly increases their BDAG count. For example, a $1,000 BDAG purchase with FINALCALL700 results in $4,500 worth of BDAG, an opportunity rarely seen in early-stage crypto sales. The BDAG coin presale has already raised $191.5 million and sold over 18.3 billion coins, making it one of the largest in the market. BDAG\u2019s price has surged 2380% from $0.001 to $0.0248, fueling strong demand. The combination of its rapid growth and FINALCALL700 has many traders calling it the best crypto to buy now, as presale participation continues accelerating. The bonus isn\u2019t just an extra incentive\u2014it\u2019s actively driving momentum, pushing BlockDAG toward new milestones as interest skyrockets. But what does the future hold for BDAG holders once the presale ends? Analysts predict a $1 price right after launch, positioning BDAG as a strong long-term contender. The FINALCALL700 may be the best chance to stake up on BDAG coins before prices climb even higher, but it won\u2019t last forever. With demand accelerating, those still on the sidelines risk watching this opportunity slip away as BDAG moves toward its next phase. Final Thoughts: Where SOL, XRP & BDAG Stand Now? As the market continues to shift, each of these contenders presents a unique opportunity. The Solana (SOL) price analysis suggests a potential rebound, but breaking resistance levels will be key to its next rally. The XRP supply remains fixed at 100 billion, confirming its scarcity as discussions around its tokenomics settle. However, BlockDAG\u2019s momentum is on another level. With FINALCALL700 offering 350% extra BDAG, demand is high and the presale has skyrocketed past $191.5 million. Analysts predict BDAG will hit $1 post-launch, making this presale phase a rare entry point for those looking for the best crypto to buy in 2025 . Once the FINALCALL700 bonus disappears, so does the chance to secure extra BDAG coins at this affordable price. Presale: https://purchase.blockdag.network Website: https://blockdag.network Telegram: https://t.me/blockDAGnetworkOfficial Discord: https://discord.gg/Q7BxghMVyu The post 350% More BDAG? BlockDAG\u2019s Biggest Offer Turns Up the Heat! SOL Price Analysis Hints at Recovery & XRP Supply Debate Resurfaces appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|BlockDAG",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714780,
+        "UPDATED_ON": 1738886928,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927492,
+        "GUID": "https://ambcrypto.com/?p=464474",
+        "PUBLISHED_ON": 1738713627,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Bitcoin longs get wiped out \u2013 Is this the start of a major correction?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/bitcoin-longs-get-wiped-out-is-this-the-start-of-a-major-correction/",
+        "SOURCE_ID": 32,
+        "BODY": "The price drop has triggered massive liquidations, resetting the market and creating a volatile but stabilizing environment.",
+        "KEYWORDS": "Bitcoin|BTC Trading View|News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738713754,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497670,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39927919,
+        "GUID": "https://thecoinrise.com/the-highest-potential-crypto-of-2025-decoding-web3bays-6430-roi-potential/",
+        "PUBLISHED_ON": 1738713605,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/39927919.jpeg",
+        "TITLE": "The Highest Potential Crypto of 2025: Decoding Web3Bay\u2019s 6,430% ROI Potential!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/the-highest-potential-crypto-of-2025-decoding-web3bays-6430-roi-potential/",
+        "SOURCE_ID": 60,
+        "BODY": "When a new project enters the cryptocurrency arena, a well-structured launch is paramount. It\u2019s about building trust, establishing value, and setting the stage for long-term success. Web3Bay is taking a methodical, transparent approach with its 28-stage token presale, aiming to balance supply and demand while solidifying its position as the highest potential crypto. This strategic roadmap is not just about raising capital; it\u2019s about fostering sustainable growth and investor confidence. The current stage, Stage 4, illustrates this carefully planned progression. Web3Bay has already garnered significant interest, raising $1.07 and distributing 270 million tokens. At the current price of $0.004562625 per token, early adopters have the opportunity to participate at a favorable entry point. The projected ROI at launch is over 6,400%, a compelling figure that underscores the potential of this structured model. Strategic Token Allocation: Fueling Long-Term Value What distinguishes Web3Bay\u2019s presale is its emphasis on controlled token availability. Each stage brings a reduction in the number of tokens offered, creating a sense of scarcity that can contribute to price stability at launch. Early stages might release a greater volume of tokens, but subsequent stages gradually tighten the supply. This approach not only rewards early believers in the project\u2019s vision but also helps prevent market saturation. By the final stages, the limited availability is designed to maintain demand and support price integrity \u2013 qualities often associated with the highest potential crypto. This systematic approach stands in contrast to many \u201call-at-once\u201d token sales that can flood the market, often leading to volatile price swings. Web3Bay\u2019s stage-based strategy offers a clear, predictable structure. It ensures that the project enters the market with a balanced, sustainable ecosystem, avoiding a sudden influx of tokens that could create instability. This controlled release schedule positions Web3Bay as the highest potential crypto. A Foundation for Future Growth: More Than Just Fundraising Fundraising and token distribution are just the initial steps. Web3Bay\u2019s structured presale is part of a broader roadmap designed to achieve the project\u2019s long-term objectives. By carefully scaling funding through incremental price increases, Web3Bay can concentrate on sustainable development rather than relying solely on initial hype. This strategy provides the team with the resources needed to fulfill its promises while building confidence among investors and future users. Each stage builds upon the previous one, generating natural momentum. As the price gradually increases, it reflects the growing interest and trust in the project. The staged structure also provides opportunities for Web3Bay to regularly update its community, keeping them informed and engaged. By the time the project launches, it will have a solid foundation, a strong community base, and a price that more accurately reflects its market potential. This measured approach is a key factor in Web3Bay\u2019s potential as a highest potential crypto. Open Communication: Building Confidence and Trust Transparency is central to Web3Bay\u2019s presale strategy. By clearly outlining each stage and openly communicating pricing, token availability, and overall progress, Web3Bay is building a relationship of trust with its supporters. Potential investors can easily see where the project stands, what\u2019s coming next, and how their participation fits into the overall vision. The gradual token release and ongoing updates help prevent misinformation or confusion that can sometimes occur during rapid token sales. Instead of rushing the process, Web3Bay ensures its backers are well-informed, increasing confidence and reducing uncertainty. This commitment to transparency, combined with a well-structured presale, strengthens Web3Bay\u2019s standing as the highest potential crypto. A Path to Stability: Beyond the Initial Launch Web3Bay\u2019s 28-stage presale is more than just a fundraising mechanism; it\u2019s a carefully designed roadmap aimed at fostering long-term growth and market stability. The gradual reduction in token availability supports price integrity, the measured price increases build momentum and trust, and the ongoing transparency reinforces community confidence. With $970,000 already raised, 250 million tokens sold, and the price per token steadily increasing, Web3Bay\u2019s presale structure is demonstrating its effectiveness. Early participants are positioned for significant returns, and the project is on track to achieve a launch price that reflects genuine market interest rather than short-lived speculation. This structured, transparent approach to fundraising and token distribution not only supports a successful launch but also lays a strong foundation for continued success. With its clear vision and measured strategy, Web3Bay is positioning itself as the highest potential crypto , potentially benefiting both its early backers and the wider community. Join Web3Bay Presale Now: Presale: https://web3bay.io/buy Website: https://web3bay.io/ Twitter: https://x.com/web3bayofficial Instagram: https://www.instagram.com/web3bayofficial/ The post The Highest Potential Crypto of 2025: Decoding Web3Bay\u2019s 6,430% ROI Potential! appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|Web3Bay",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714779,
+        "UPDATED_ON": 1738886927,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 205,
+                "NAME": "TOKEN SALE",
+                "CATEGORY": "TOKEN SALE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 39928011,
+        "GUID": "https://coinedition.com/?p=587694",
+        "PUBLISHED_ON": 1738713600,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+        "TITLE": "Polkadot\u2019s Price Drop: A Temporary Setback or More?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinedition.com/polkadots-price-drop-a-temporary-setback-or-more/",
+        "SOURCE_ID": 7,
+        "BODY": "Polkadot (DOT) recently faced a sharp drop, creating uncertainty about its future. Key support levels are $4.55, $4.28, and $3.60, crucial for stability. Experts believe Polkadot may surge past $50, possibly revisiting its $55 high. Polkadot (DOT) has taken a hit, with its price dropping sharply and leaving many to wonder what\u2019s next. This isn\u2019t just a small dip\u2014it\u2019s a major setback for the cryptocurrency, causing some concern about its short-term future. Before this drop, Polkadot had been trading above $6, riding a wave of optimism, with its price rising over 12% amid hopes that a Polkadot exchange-traded fund (ETF) could soon launch in the United States. The excitement kicked off last week when digital asset manager 21Shares filed with the Securities & Exchange Commission to launch a Spot Polkadot ETF. Polkadot Price: Key Levels to Watch Polkadot is currently in a correction phase after reaching a high. The price is currently trading near the $4.80 level and is trying to break above the $5 target. DOT closed the previous session at $5.14 and key resistance levels are at $6.10 and $5.94. Related: Trump\u2019s Trade Policies Stir Crypto Turmo\u2026 The post Polkadot\u2019s Price Drop: A Temporary Setback or More? appeared first on Coin Edition .",
+        "KEYWORDS": "News|Price Analysis|Polkadot (DOT)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1738714928,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 7,
+            "SOURCE_KEY": "coinquora",
+            "NAME": "Coin Edition",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+            "URL": "https://coinedition.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497654,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673259737
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 21,
+                "NAME": "DOT",
+                "CATEGORY": "DOT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    }
+]

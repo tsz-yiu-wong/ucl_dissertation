@@ -1,0 +1,422 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 24615379,
+        "GUID": "https://www.cryptopolitan.com/?p=489210",
+        "PUBLISHED_ON": 1710980390,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/24615379.jpeg",
+        "TITLE": "U.S. Lawmakers edge closer to stablecoin legislation agreement",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/u-s-lawmakers-edge-closer-stablecoin-legislation-agreement/",
+        "SOURCE_ID": 43,
+        "BODY": "Representatives from both houses of the U.S. Congress have indicated progress toward the introduction of a stablecoin bill within the current legislative year. Rep. Patrick McHenry (R-N.C.) and Sen. Cynthia Lummis (R-Wyo.) provided updates on the status of this potential legislation during Coinbase\u2019s Update the System Summit in Washington. Despite uncertainties regarding the exact timing,",
+        "KEYWORDS": "Regulation News|Rep. Maxine Waters|Rep. Patrick McHenry|Sen. Chuck Schumer|Sen. Cynthia Lummis (R-Wyo.)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710980416,
+        "UPDATED_ON": 1710980417,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497557,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24615365,
+        "GUID": "https://en.coin-turk.com/?p=137980",
+        "PUBLISHED_ON": 1710980310,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/24615365.jpeg",
+        "TITLE": "Solana (SOL) Surpasses $190 as Crypto Market Turns Green",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/solana-sol-surpasses-190-as-crypto-market-turns-green/",
+        "SOURCE_ID": 79,
+        "BODY": "SOL Coin exceeds $190, aiming for $205 after a strong recovery. Investor confidence boosted by diminishing Fed fears until May. Continue Reading: Solana (SOL) Surpasses $190 as Crypto Market Turns Green",
+        "KEYWORDS": "Technical Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710980392,
+        "UPDATED_ON": 1710980393,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24615415,
+        "GUID": "https://news.bitcoin.com/?p=638996",
+        "PUBLISHED_ON": 1710980260,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/24615415.jpeg",
+        "TITLE": "Bitcoin Rallies Post-Fed Rate Announcement, Shorts Worth $151.69M Liquidated",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/bitcoin-rallies-post-fed-rate-announcement-shorts-worth-151-69m-liquidated/",
+        "SOURCE_ID": 14,
+        "BODY": "The valuation of bitcoin (BTC) tapped the $68,000 mark merely 17 hours following its dip to $60,760 per unit. Following the latest Federal Open Market Committee (FOMC) session, the entire crypto market has seen a 5.9% upturn, with bitcoin rising 6.8% versus the U.S. dollar. Crypto Market Liquidations Reach $444 Million as Long and Short",
+        "KEYWORDS": "Market Updates|Bitcoin|Bitcoin (BTC)|BTC Shorts|Crypto|Cryptocurrency|derivatives|markets and prices|spot exchanges",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710980506,
+        "UPDATED_ON": 1710980508,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497521,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24615414,
+        "GUID": "https://news.bitcoin.com/?p=638913&preview=true&preview_id=638913",
+        "PUBLISHED_ON": 1710980143,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/24615414.jpeg",
+        "TITLE": "Meme Coin Prices Slide Again But Dogecoin20 Has Raised $3.5m",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/meme-coin-prices-slide-again-but-dogecoin20-has-raised-3-5m/",
+        "SOURCE_ID": 14,
+        "BODY": "Meme coin mania has taken a backseat in recent days as the speculation that drove viral tokens to billions in market cap cools off. With the broader crypto market also in the red over the past week, the air has come out of many of these meme-themed projects. However, one presale project that continues to",
+        "KEYWORDS": "Sponsored",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710980506,
+        "UPDATED_ON": 1710980507,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497521,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24615030,
+        "GUID": "https://ambcrypto.com/?p=378016",
+        "PUBLISHED_ON": 1710979514,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "BlockDAG\u2019s 10,000x ROI potential surpasses Dogecoin price, outshining HBAR forecast",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/blockdags-10000x-roi-potential-surpasses-dogecoin-price-outshining-hbar-forecast/",
+        "SOURCE_ID": 32,
+        "BODY": "Dogecoin distinguishes itself with a limitless supply and HBAR approaches its market cautiously, BlockDAG Network",
+        "KEYWORDS": "Google News|HideCryptopanic|Press Release|SPN News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710979604,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 81,
+                "NAME": "HBAR",
+                "CATEGORY": "HBAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 62,
+                "NAME": "ZRX",
+                "CATEGORY": "ZRX"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24614986,
+        "GUID": "https://en.bitcoinsistemi.com/a16z-executive-speaks-about-secs-attack-against-ethereum-eth-cannot-be-a-security/",
+        "PUBLISHED_ON": 1710979447,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/81/24614986.jpeg",
+        "TITLE": "a16z Executive Speaks About SEC\u2019s Attack Against Ethereum: \u201cETH Cannot Be a Security\u201d",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.bitcoinsistemi.com/a16z-executive-speaks-about-secs-attack-against-ethereum-eth-cannot-be-a-security/",
+        "SOURCE_ID": 81,
+        "BODY": "Allegations that the SEC wants to classify Ethereum as a security are on the cryptocurrency agenda. Continue Reading: a16z Executive Speaks About SEC\u2019s Attack Against Ethereum: \u201cETH Cannot Be a Security\u201d",
+        "KEYWORDS": "Ethereum|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710979511,
+        "UPDATED_ON": 1710979512,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 81,
+            "SOURCE_KEY": "bitcoinsistemi",
+            "NAME": "BitcoinSistemi",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/81/default.png",
+            "URL": "https://en.bitcoinsistemi.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497531,
+            "CREATED_ON": 1692873798,
+            "UPDATED_ON": 1692873836
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24614904,
+        "GUID": "https://dailyhodl.com/?p=279852",
+        "PUBLISHED_ON": 1710979236,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Coinbase Adds Ethereum-Based \u2018De-Anonymizing\u2019 Altcoin Project to Listing Roadmap",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/03/20/coinbase-adds-ethereum-based-de-anonymizing-altcoin-project-to-listing-roadmap/",
+        "SOURCE_ID": 37,
+        "BODY": "Coinbase has added a controversial \u201cintel-to-earn\u201d altcoin project to its listing roadmap. On Monday, the top US crypto exchange placed Arkham (ARKM) on the path towards being tradeable on its platform in the future. Arkham is an intelligence exchange where buyers can place bounties on specific pieces of information. Information buyers will have exclusive access The post Coinbase Adds Ethereum-Based \u2018De-Anonymizing\u2019 Altcoin Project to Listing Roadmap appeared first on The Daily Hodl .",
+        "KEYWORDS": "Bitcoin|Arkham|ARKM|coinbase|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1710979330,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497519,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 199,
+                "NAME": "ARKM",
+                "CATEGORY": "ARKM"
+            }
+        ]
+    }
+]

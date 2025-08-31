@@ -1,0 +1,698 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 32740065,
+        "GUID": "https://www.cryptonewsz.com/sec-denies-hexs-richard-heart-to-dismiss-case/",
+        "PUBLISHED_ON": 1724375745,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+        "TITLE": "SEC Denies HEX\u2019s Richard Heart\u2019s Plea to Dismiss Case",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptonewsz.com/sec-denies-hexs-richard-heart-to-dismiss-case/",
+        "SOURCE_ID": 40,
+        "BODY": "The US SEC has denied HEX\u2019s founder Richard Heart\u2019s attempts to dismiss the case filed against him and\u2026",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724375812,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 40,
+            "SOURCE_KEY": "cryptonewsz",
+            "NAME": "CryptoNewsZ",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+            "URL": "https://www.cryptonewsz.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497778,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680683988
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32739603,
+        "GUID": "https://www.newsbtc.com/?p=637102",
+        "PUBLISHED_ON": 1724374833,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Aave Forms Sell Signal That Led To 27% Average Correction Last 4 Times",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/aave/aave-sell-signal-27-average-correction-4-times/",
+        "SOURCE_ID": 21,
+        "BODY": "An analyst has pointed out how Aave is currently forming a bearish pattern that led to significant drawdowns the last four times it occurred. Aave Is Showing A TD Sequential Sell Signal Right Now In a new post on X, analyst Ali Martinez has discussed about a Tom Demark (TD) Sequential signal that has taken shape in AAVE\u2019s 1-day price chart recently. The \u201cTD Sequential\u201d here refers to a popular technical analysis (TA) indicator that\u2019s generally used for locating probable points of reversal in any asset\u2019s price. This indicator has two phases: the setup and the countdown. In the first of these, candles of the same polarity (that is, whether red or green) are counted up to nine. When these nine candles are in, the asset may be considered to have reached a point of trend exhaustion. Related Reading: Bitcoin Investors Be Warned: Legendary MVRV Ratio About To Death Cross Naturally, if the candles leading up to the setup\u2019s completion had been green, then the TD Sequential would give a sell signal. Similarly, nine red candles would suggest a potential turnaround towards the upside. The second phase, the countdown, begins as soon as the setup is finished. This phase works much like the first one, except for the fact that candles are counted until thirteen here, not nine. Once these thirteen candles are also in, the price could be assumed to have arrived at another likely top or bottom. Aave has recently finished the first of these TD Sequential phases recently, as the chart shared by the analyst showcases. As is visible in the graph, Aave has finished a TD Sequential setup with nine green candles recently, meaning that the coin could have reached a potential top, at least from the perspective of the indicator. This TD Sequential signal has emerged for the cryptocurrency after its price has significantly outperformed the rest of the sector, showing a sharp rally of around 28% over the past week. In the chart, Martinez has also highlighted the previous four instances of the asset forming this signal. Clearly, the coin\u2019s price went on to register a drawdown following each of these. More specifically, AAVE saw a drop of 27% on average after these signals appeared. Given this past pattern, it\u2019s possible that Aave could end up seeing another similar decline this time as well. Related Reading: Bitcoin Resistance: Here Are The Challenges Ahead For BTC In a more positive development, Aave has seen a burst of activity on its network recently, as data from the market intelligence platform IntoTheBlock has indicated. It would appear that the price surge has attracted a large amount of attention to the asset as the total number of active addresses has reached its highest point in over a year. AAVE Price Following its impressive rally, Aave has broken beyond the $134 mark. Featured image from Dall-E, IntoTheBlock.com, charts from TradingView.com",
+        "KEYWORDS": "Aave|aave|AAVE Bearish|Aave Sell Signal|Aave TD Sequential|AAVEUSD",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724374907,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 2,
+                "NAME": "AAVE",
+                "CATEGORY": "AAVE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32741197,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=20387",
+        "PUBLISHED_ON": 1724374560,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Solana Memecoin Trump Loves Elon (TRUMPELO) to Skyrocket 15,000% Before Exchange Listing, While BONK and Dogecoin Plummet",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/solana-memecoin-trump-loves-elon-trumpelo-to-skyrocket-15000-before-exchange-listing-while-bonk-and-dogecoin-plummet/",
+        "SOURCE_ID": 95,
+        "BODY": "Trump Loves Elon could turn early investors into multi-millionaires, like Shiba Inu (SHIB) and Dogecoin (DOGE) did. Trump Loves Elon (TRUMPELO), a new Solana memecoin that was launched recently, is poised to explode over 15,000% in price in the coming days. This is because TRUMPELO is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and drive its price up. Currently, Trump Loves Elon can only be purchased via Solana decentralized exchanges, like Jup.ag and Raydium.io, and early",
+        "KEYWORDS": "Blockchain News|Crypto News Today",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724378118,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497753,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 113,
+                "NAME": "BONK",
+                "CATEGORY": "BONK"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32738778,
+        "GUID": "https://www.cryptopolitan.com/?p=572712",
+        "PUBLISHED_ON": 1724373110,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32738778.jpeg",
+        "TITLE": "Call of Duty adds The Crow bundle in its latest new update",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/call-of-duty-adds-the-crow-bundle-in-update/",
+        "SOURCE_ID": 43,
+        "BODY": "Call of Duty has added a new operator bundle based on The Crow starring Bill Skarsg\u00e5rd in Modern Warfare 3 and Warzone. The Tracer Pack is available in the game\u2019s shop with \u201cMono-Crowmatic\u201d and \u201cThe Crow\u201d skins. The movie is premiering on 23rd August, and the bundle came just a day after the start of",
+        "KEYWORDS": "Gaming|Call of Duty|Warzone",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724373164,
+        "UPDATED_ON": 1724373165,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32739121,
+        "GUID": "https://cryptonews.com/?p=275515",
+        "PUBLISHED_ON": 1724373089,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/32739121.jpeg",
+        "TITLE": "Top Crypto Gainers Today on DEXScreener \u2013 FWUG, SED, ZHOA",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/top-crypto-gainers-today-on-dexscreener-fwug-sed-zhoa.htm",
+        "SOURCE_ID": 52,
+        "BODY": "While it was a fairly tame/mixed day in major crypto markets, as traders await a key speech from Fed Chair Jerome Powell on the monetary policy outlook this Friday, micro-cap on-chain DEX markets were ablaze, with some top crypto gainers today notching huge exponential gains. The post Top Crypto Gainers Today on DEXScreener \u2013 FWUG, SED, ZHOA appeared first on Cryptonews .",
+        "KEYWORDS": "Industry Talk|Altcoins|Cryptocurrency|Trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724373852,
+        "UPDATED_ON": 1724373852,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32738751,
+        "GUID": "https://news.bitcoin.com/?p=667376&preview=true&preview_id=667376",
+        "PUBLISHED_ON": 1724373054,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/32738751.jpeg",
+        "TITLE": "Supreme Court Urged to Protect Crypto in Nvidia-Backed Legal Fight",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/supreme-court-urged-to-protect-crypto-in-nvidia-backed-legal-fight/",
+        "SOURCE_ID": 14,
+        "BODY": "The Digital Chamber filed an amicus brief on Tuesday in support of Nvidia Corp. It focuses on the implications of the Ninth Circuit\u2019s decision for the cryptocurrency industry. The brief argues that the Ninth Circuit\u2019s approach to pleading standards under the Private Securities Litigation Reform Act (PSLRA) could severely impact emerging technology sectors, especially cryptocurrency.",
+        "KEYWORDS": "News Bytes|Crypto|crypto litigation|Cryptocurrency|digital chamber|News Bytes - 2|Nvidia|PSLRA|securities fraud|Supreme Court",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724373135,
+        "UPDATED_ON": 1724373135,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32738309,
+        "GUID": "https://en.coinotag.com/spacexs-polaris-dawn-mission-a-historic-spacewalk-to-advance-human-exploration-and-starlink-technology/",
+        "PUBLISHED_ON": 1724372187,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "SpaceX\u2019s Polaris Dawn Mission: A Historic Spacewalk to Advance Human Exploration and Starlink Technology",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/spacexs-polaris-dawn-mission-a-historic-spacewalk-to-advance-human-exploration-and-starlink-technology/",
+        "SOURCE_ID": 77,
+        "BODY": "SpaceX is on the brink of a groundbreaking mission, marking a historic milestone in commercial space exploration. The upcoming Polaris Dawn mission represents a significant leap in understanding the human The post SpaceX\u2019s Polaris Dawn Mission: A Historic Spacewalk to Advance Human Exploration and Starlink Technology appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724372190,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32738249,
+        "GUID": "https://decrypt.co/?p=246064",
+        "PUBLISHED_ON": 1724371985,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/32738249.jpeg",
+        "TITLE": "SpaceX Preps for Historic Spacewalk with Polaris Dawn Mission",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/246064/spacex-spacewalk-polaris-dawn",
+        "SOURCE_ID": 44,
+        "BODY": "The SpaceX mission will test new laser communication technology and feature the first commercial spacewalk.",
+        "KEYWORDS": "Space",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724372073,
+        "UPDATED_ON": 1724372074,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32738217,
+        "GUID": "https://en.coinotag.com/u-s-sec-targets-richard-heart-over-1b-fraud-allegations-in-hex-pulsechain-and-pulse-x-case/",
+        "PUBLISHED_ON": 1724371904,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/32738217.jpeg",
+        "TITLE": "U.S. SEC Targets Richard Heart Over $1B Fraud Allegations in Hex, PulseChain, and Pulse X Case",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/u-s-sec-targets-richard-heart-over-1b-fraud-allegations-in-hex-pulsechain-and-pulse-x-case/",
+        "SOURCE_ID": 77,
+        "BODY": "The ongoing legal battle between the U.S. SEC and Richard Heart is capturing significant attention in the cryptocurrency community. Heart\u2019s alleged misuse of funds raises critical questions about regulatory compliance The post U.S. SEC Targets Richard Heart Over $1B Fraud Allegations in Hex, PulseChain, and Pulse X Case appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724372001,
+        "UPDATED_ON": 1724372002,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32737891,
+        "GUID": "https://www.newsbtc.com/?p=637255",
+        "PUBLISHED_ON": 1724371245,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/32737891.jpeg",
+        "TITLE": "Ethereum Analyst: Bulls Must Hold $2,500, Spot ETF To Catalyze Demand",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/ethereum/ethereum-analyst-bulls-must-hold-2500-spot-etf-to-catalyze-demand/",
+        "SOURCE_ID": 21,
+        "BODY": "Ethereum, similar to most altcoins, is under significant selling pressure, struggling to shake off the weakness of early August. Even though there were flashes of strength after the climactic sell-off on August 5, prices are still below $2,800. The only positive for now, at least looking at the daily chart, is the impressive bulls\u2019 resilience. Despite the wave of lower lows, buyers have soaked in the deluge of selling pressure, holding prices above the $2,500 mark. The bearish formation, nonetheless, remains, but one analyst thinks the rejection of lower prices below $2,500 is critical. Ethereum Bulls Must Keep Prices Above $2,500 In a post on X, the analyst said that bulls must hold Ethereum above $2,500 for the uptrend to remain. The round number, looking at price evolution in the daily chart, marks the base of the bull flag. Related Reading: XRP Price Poised for Steady Rise: Can It Maintain Its Uptrend? In the past few trading days since the spike on August 8, Ethereum has been trending below the $2,700 and $2,800 resistance zones. At the same time, support remains clearly at $2,500. As price action consolidates, a bull flag has formed, signaling strength. According to the analyst, if buyers keep $2,500 as their anchor, Ethereum is set to fly, reaching $3,150 in the next session. The recovery is welcomed, considering that the sell-off of August 1 through 5 was a bearish breakout formation. This sell-off breached the critical support zones of April to July 2024. Impact Of Spot ETFs and Ecosystem Growth The leg up, the analyst added, would likely be driven by inflow into spot Ethereum ETFs. Since approving spot ETFs in July, institutions have been keen to find exposure. Taking to X, one ETF analyst notes that inflows now exceed $2 billion, excluding the outflows from Grayscale\u2019s ETHE. During this period, BlackRock\u2019s iShares Ethereum ETF has been driving demand. Beyond the inflow from spot Ethereum ETFs, Vitalik Buterin thinks there has been positive progress that may prop up prices. Among these is the drop in gas fees in the mainnet and via layer-2 solutions like Base. Related Reading: September 10: A Bitcoin Game Changer, Says Hedge Fund Founder Moreover, the co-founder noted that decentralization efforts by Arbitrum and Optimism is massive. Arbitrum and Optimism recently announced their fault-proofs. However, Optimism reverted to a centralized fault-proof system after an audit report, allowing flaws to be fixed. Feature image from DALLE, chart from TradingView",
+        "KEYWORDS": "Ethereum|ETH|ethereum|ethereum price|ethereum trading|ETHUSDT|Spot Ethereum ETFs|Vitalik Buterin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724371325,
+        "UPDATED_ON": 1724371325,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 71,
+                "NAME": "ARB",
+                "CATEGORY": "ARB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32737886,
+        "GUID": "https://dailyhodl.com/?p=299466",
+        "PUBLISHED_ON": 1724371239,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Binance Announces Support for New Dog-Themed Memecoin From Telegram Ecosystem",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/08/22/binance-announces-support-for-new-dog-themed-memecoin-from-telegram-ecosystem/",
+        "SOURCE_ID": 37,
+        "BODY": "Top global crypto exchange Binance is rolling out support for a new memecoin that was created out of the messaging platform Telegram community. In a new announcement, Binance says it is listing Dogs (DOGS), a memecoin on the layer-1 blockchain The Open Network (TON). Binance will first list DOGS on August 23rd in the Binance The post Binance Announces Support for New Dog-Themed Memecoin From Telegram Ecosystem appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|Binance|dogs|memecoins|new listing|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724371323,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497737,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 98,
+                "NAME": "TON",
+                "CATEGORY": "TON"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32737838,
+        "GUID": "https://bitcoinist.com/?p=316770",
+        "PUBLISHED_ON": 1724371207,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/32737838.jpeg",
+        "TITLE": "FTX Secures Over 95% Of Creditor Support for Reorganization\u2014Will It Be Enough to Turn the Tide?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/ftx-secures-over-95-creditor-support-reorganization/",
+        "SOURCE_ID": 13,
+        "BODY": "FTX, a once-celebrated cryptocurrency exchange that eventually went bankrupt, announced\u00a0in a recent press release that its amended reorganization plan has received \u201cstrong\u201d preliminary support from its creditors. In the release, the company and its affiliated debtors stated that the reorganization plan, which was filed with the United States Bankruptcy Court for the District Court of",
+        "KEYWORDS": "Crypto News|BTCUSDT|crypto|Crypto bankruptcy|crypto exchange|Crypto Market|FTX|FTX exchange",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1724371219,
+        "UPDATED_ON": 1724371219,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    }
+]

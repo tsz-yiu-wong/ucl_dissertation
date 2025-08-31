@@ -1,0 +1,644 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 23493833,
+        "GUID": "https://ambcrypto.com/?p=370715",
+        "PUBLISHED_ON": 1708223443,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Wallet moves 3M MATIC tokens to exchange \u2013 What\u2019s brewing?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/polygon-wallet-moves-3m-matic-tokens-to-exchange-whats-brewing/",
+        "SOURCE_ID": 32,
+        "BODY": "The recent move from a wallet that deposited Polygon has sparked discussions around a pending MATIC sell-off.",
+        "KEYWORDS": "Altcoin|News|News 1|Polygon|Social|Trading View",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708223482,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 38,
+                "NAME": "MATIC",
+                "CATEGORY": "MATIC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23493820,
+        "GUID": "https://news.bitcoin.com/?p=633779&preview=true&preview_id=633779",
+        "PUBLISHED_ON": 1708223403,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/23493820.jpeg",
+        "TITLE": "Robert Kiyosaki Expects Bitcoin to Take off \u2014 Foresees Gold Crashing Below $1,200",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/robert-kiyosaki-expects-bitcoin-to-take-off-foresees-gold-crashing-below-1200/",
+        "SOURCE_ID": 14,
+        "BODY": "Rich Dad Poor Dad author Robert Kiyosaki has predicted that bitcoin and silver will take off while gold will crash below $1,200. He urges investors to prepare for the \u201cbiggest crash in history\u201d which he forecasted in his book years ago. Emphasizing that the Federal Reserve is \u201cdestroying\u201d the U.S. economy, he advised: \u201cRather than",
+        "KEYWORDS": "Markets and Prices|Crypto|crypto celebrities|Cryptocurrency|Economy|Rich Dad Poor Dad|robert kiyosaki|robert kiyosaki bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708223473,
+        "UPDATED_ON": 1708223474,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23493114,
+        "GUID": "https://bitcoinworld.co.in/?p=66228",
+        "PUBLISHED_ON": 1708221956,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Crypto Poses No Threat To The Stability Of US Dollar: US Fed Reserve Governor",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/crypto-poses-no-threat-to-the-stability-of-us-dollar-us-fed-reserve-governor/",
+        "SOURCE_ID": 82,
+        "BODY": "The US Federal Reserve maintains that crypto poses no threat to the stability of the US dollar. This comes amid Bitcoin\u2019s recent surge to nearly two-year highs, with crypto insiders The post Crypto Poses No Threat To The Stability Of US Dollar: US Fed Reserve Governor appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|Crypto|Governor|No Threat|Poses|stability|US Dollar|US Fed Reserve",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708222047,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23492822,
+        "GUID": "https://bitcoinworld.co.in/?p=66212",
+        "PUBLISHED_ON": 1708221408,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Major US Banks Want The US SEC To Change Crypto Rules So They Can Handle Bitcoin ETFs",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/major-us-banks-want-the-us-sec-to-change-crypto-rules-so-they-can-handle-bitcoin-etfs/",
+        "SOURCE_ID": 82,
+        "BODY": "Major US banks want the SEC to change rules for crypto so they can handle Bitcoin ETFs. They say current rules make it costly for them to offer crypto services. The post Major US Banks Want The US SEC To Change Crypto Rules So They Can Handle Bitcoin ETFs appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|Bitcoin ETFs|Change|crypto rules|Handle|Major US Banks|US SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708221475,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23492633,
+        "GUID": "https://bitcoinworld.co.in/?p=66211",
+        "PUBLISHED_ON": 1708221040,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Popular Youtuber, KSI, Accused Of Pump-And-Dump Schemes, Crypto Market Manipulation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/popular-youtuber-ksi-accused-of-pump-and-dump-schemes-crypto-market-manipulation/",
+        "SOURCE_ID": 82,
+        "BODY": "A popular YouTuber, Olajide Olayinka Williams Olatunji, professionally known as KSICRYPTO on X platform, has been accused of causing a manipulation in the crypto market via his pump-and-dumb schemes. On The post Popular Youtuber, KSI, Accused Of Pump-And-Dump Schemes, Crypto Market Manipulation appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|Accused|Crypto Market Manipulation|KSI|KSICRYPTO|Olajide Olayinka Williams Olatunji|Popular Youtuber|Pump and dump|Schemes",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708221090,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23492113,
+        "GUID": "https://bitcoinworld.co.in/?p=66214",
+        "PUBLISHED_ON": 1708220026,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Coinbase Named As \u2018Custodian In 5 Of 8 Ethereum ETF Applications\u2019 As Revenue Jumped 45%",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/coinbase-named-as-custodian-in-5-of-8-ethereum-etf-applications-as-revenue-jumped-45/",
+        "SOURCE_ID": 82,
+        "BODY": "Brian Armstrong, Coinbase Global Inc CEO, recently announced that the firm has been named as a custodian in 5 of 8 Ethereum ETF applications. Coinbase Global Inc CEO, Brian Armstrong, The post Coinbase Named As \u2018Custodian In 5 Of 8 Ethereum ETF Applications\u2019 As Revenue Jumped 45% appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708220034,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23491340,
+        "GUID": "https://en.coin-turk.com/?p=131264",
+        "PUBLISHED_ON": 1708218136,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/23491340.jpeg",
+        "TITLE": "Cardano\u2019s Price Surge Continues Despite Market Pullback",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/cardanos-price-surge-continues-despite-market-pullback/",
+        "SOURCE_ID": 79,
+        "BODY": "Cardano's price increase persists, hinting at sustained momentum. Demand for ADA remains high despite a recent market downturn. Continue Reading: Cardano\u2019s Price Surge Continues Despite Market Pullback",
+        "KEYWORDS": "Cardano (ADA)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708218232,
+        "UPDATED_ON": 1708218233,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23491350,
+        "GUID": "https://www.cryptopolitan.com/?p=466875",
+        "PUBLISHED_ON": 1708218000,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/23491350.jpeg",
+        "TITLE": "New Cryptocurrency Showcases Potential Comparable to Ethereum (ETH) as ETH Reaches $2,800 Milestone",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/new-cryptocurrency-showcases-potential-comparable-to-ethereum-eth-as-eth-reaches-2800-milestone/",
+        "SOURCE_ID": 43,
+        "BODY": "In the ever-evolving world of digital currencies, a new cryptocurrency is making headlines, drawing parallels to the success of Ethereum (ETH) as it reaches the significant $2,800 milestone. This emerging token, poised to make a substantial impact in the decentralized finance (DeFi) sector, combines innovative technology and a strong community-driven approach, mirroring aspects that have",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708218248,
+        "UPDATED_ON": 1708218249,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23490372,
+        "GUID": "https://coinpedia.org/?p=270891",
+        "PUBLISHED_ON": 1708216200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Top Altcoins To Watch Next Week: Binance Coin (BNB), XRP, And Solana (SOL) Prices Set For Renewed Gains",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/top-altcoins-to-watch-next-week-binance-coin-bnb-xrp-and-solana-sol-prices-set-for-renewed-gains/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Top Altcoins To Watch Next Week: Binance Coin (BNB), XRP, And Solana (SOL) Prices Set For Renewed Gains appeared first on Coinpedia Fintech News Prices of altcoins find it challenging to capture market interest as Bitcoin\u2019s movement experiences a halt around the significant $52,000 level. Nevertheless, Bitcoin\u2019s market dominance continues its upward trajectory, contrasted by a downturn in altcoins. Yet, leading altcoins are drawing focus due to strong purchasing activity, triggering hopes for a bullish week ahead for Binance \u2026",
+        "KEYWORDS": "Price Analysis|Altcoins|Binance|Bitcoin|Cryptocurrency|Ripple (XRP)|Solana (SOL)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708216257,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497748,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23489958,
+        "GUID": "https://www.cryptopolitan.com/?p=467348",
+        "PUBLISHED_ON": 1708215168,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/23489958.jpeg",
+        "TITLE": "OpenAI\u2019s valuation skyrockets to $80 billion with new deal",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/openai-valuation-skyrockets-to-80b/",
+        "SOURCE_ID": 43,
+        "BODY": "OpenAI has seen its valuation escalate to a staggering $80 billion, as the New York Times reported on February 17. This leap comes after the company\u2019s latest transaction, a tender offer led by Thrive Capital. This strategic move is designed to raise additional funds while simultaneously offering OpenAI employees a chance to liquidate their shares,",
+        "KEYWORDS": "Industry News|News|AI|blockchain|OpenAI|Sam Altman",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708215267,
+        "UPDATED_ON": 1708215267,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497774,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 23489660,
+        "GUID": "https://en.coin-turk.com/?p=131261",
+        "PUBLISHED_ON": 1708214520,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/23489660.jpeg",
+        "TITLE": "Insights on the Rising Influence of Cryptocurrencies and the US Market",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/insights-on-the-rising-influence-of-cryptocurrencies-and-the-us-market/",
+        "SOURCE_ID": 79,
+        "BODY": "Bloomberg Analyst Mike McGlone shares striking views on Bitcoin and Tether. Stablecoins like Tether become a decisive force in the crypto market. Continue Reading: Insights on the Rising Influence of Cryptocurrencies and the US Market",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1708214601,
+        "UPDATED_ON": 1708214602,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    }
+]

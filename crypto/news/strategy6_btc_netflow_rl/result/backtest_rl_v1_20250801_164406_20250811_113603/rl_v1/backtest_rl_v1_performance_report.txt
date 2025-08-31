@@ -1,0 +1,22 @@
+--- Backtest Rl V1 Performance Report ---
+Test Period: 2024-10-01 to 2025-07-31
+Parameters: {
+  "initial_capital": 10000,
+  "lookback_window": 30,
+  "transaction_cost": 0.001,
+  "stop_loss_pct": 0.05,
+  "take_profit_pct": 0.1,
+  "gamma": 0.99,
+  "learning_rate": 0.0001,
+  "batch_size": 64,
+  "epsilon_decay": 0.995
+}
+
+Total Return: 73.10%
+Annualized Return: 93.25%
+Sharpe Ratio: 2.093
+Max Drawdown: 31.63%
+Win Rate: 70.45%
+Avg Trade Profit: 1.58%
+Num Trades: 89
+Final Value: 17310.127

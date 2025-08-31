@@ -1,0 +1,620 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 29706347,
+        "GUID": "https://news.bitcoin.com/?p=655436&preview=true&preview_id=655436",
+        "PUBLISHED_ON": 1718843512,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/29706347.jpeg",
+        "TITLE": "IMF: CBDCs Can Boost Financial Inclusion and Payment Efficiency in Middle East",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/imf-cbdcs-can-boost-financial-inclusion-and-payment-efficiency-in-middle-east/",
+        "SOURCE_ID": 14,
+        "BODY": "The International Monetary Fund (IMF) says 19 countries in the Middle East and Central Asia, including Bahrain, Georgia, Saudi Arabia, and the UAE, are in the advanced \u201cproof-of concept\u201d stage for central bank digital currencies (CBDCs). \u201cWe support policymakers evaluating the need to issue a CBDC and help them craft strong policies and regulatory frameworks",
+        "KEYWORDS": "Finance|CBDCs|central asia|central bank digital currencies|IMF|Middle East",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718843591,
+        "UPDATED_ON": 1718843592,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29706535,
+        "GUID": "https://u.today/ethereum-eth-to-start-gaining-some-strength-is-xrp-finally-in-uptrend-shiba-inu-shib-may-still-hit",
+        "PUBLISHED_ON": 1718843400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/29706535.jpeg",
+        "TITLE": "Ethereum (ETH) To Start Gaining Some Strength, Is XRP Finally In Uptrend? Shiba Inu (SHIB) May Still Hit $0.00002: Here's How",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/ethereum-eth-to-start-gaining-some-strength-is-xrp-finally-in-uptrend-shiba-inu-shib-may-still-hit",
+        "SOURCE_ID": 64,
+        "BODY": "Market slowly recovering after most recent hit",
+        "KEYWORDS": "XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718843961,
+        "UPDATED_ON": 1718843962,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497850,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29706245,
+        "GUID": "https://en.coinotag.com/ethereum-wallets-surge-amid-bitcoin-decline-indicates-market-shift-santiment-report/",
+        "PUBLISHED_ON": 1718843364,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/29706245.jpeg",
+        "TITLE": "Ethereum Wallets Surge Amid Bitcoin Decline, Indicates Market Shift: Santiment Report",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/ethereum-wallets-surge-amid-bitcoin-decline-indicates-market-shift-santiment-report/",
+        "SOURCE_ID": 77,
+        "BODY": "The number of Ethereum (ETH) holders is steadily increasing, despite the cryptocurrency\u2019s recent price decline. Contrastingly, Bitcoin (BTC) wallets have been decreasing in number since mid-March. According to Santiment, Ethereum wallets continue to grow while Bitcoin experiences a notable drop. Ethereum\u2019s wallet growth persists amidst a downturn, while declining social media mentions for XRP, Dogecoin,",
+        "KEYWORDS": "News|BTC|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718843395,
+        "UPDATED_ON": 1718843395,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705798,
+        "GUID": "https://en.coinotag.com/maker-mkr-surges-8-93-in-24-hours-amidst-strong-bullish-momentum/",
+        "PUBLISHED_ON": 1718842523,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/29705798.jpeg",
+        "TITLE": "Maker (MKR) Surges 8.93% in 24 Hours Amidst Strong Bullish Momentum",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/maker-mkr-surges-8-93-in-24-hours-amidst-strong-bullish-momentum/",
+        "SOURCE_ID": 77,
+        "BODY": "Maker (MKR) shows significant gains amidst ongoing bullish trends. Key technical indicators and market sentiment point towards potential for further growth. Recent data highlights a notable surge in MKR\u2019s trading performance and investor interest. Explore the latest developments in the cryptocurrency market with a deep dive into Maker\u2019s impressive upward momentum and what it means",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718842530,
+        "UPDATED_ON": 1718842531,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 40,
+                "NAME": "MKR",
+                "CATEGORY": "MKR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705797,
+        "GUID": "https://en.coinotag.com/ethereum-mvrv-and-etfs-ignite-bullish-momentum-amid-altcoin-outflows/",
+        "PUBLISHED_ON": 1718842437,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/29705797.jpeg",
+        "TITLE": "Ethereum MVRV and ETFs Ignite Bullish Momentum Amid Altcoin Outflows",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/ethereum-mvrv-and-etfs-ignite-bullish-momentum-amid-altcoin-outflows/",
+        "SOURCE_ID": 77,
+        "BODY": "Ethereum ETFs and MVRV index have captured the attention of market bulls following a week of altcoin outflows. Ethereum\u2019s MVRV has the potential to lead the next altcoin rally. A noteworthy trigger is the anticipated spot Ethereum ETF listing in the United States. Stay ahead of the curve with our expert analysis on Ethereum ETFs",
+        "KEYWORDS": "News|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718842530,
+        "UPDATED_ON": 1718842530,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705545,
+        "GUID": "https://en.coinotag.com/whales-accumulate-crv-tokens-as-curve-finance-recovers-from-price-dip/",
+        "PUBLISHED_ON": 1718841964,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/29705545.jpeg",
+        "TITLE": "Whales Accumulate CRV Tokens as Curve Finance Recovers From Price Dip",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/whales-accumulate-crv-tokens-as-curve-finance-recovers-from-price-dip/",
+        "SOURCE_ID": 77,
+        "BODY": "Curve Finance\u2019s CRV token experienced a sharp 30% drop in price recently, catching the attention of the crypto community. Despite the downturn, whale investors seized the opportunity to purchase substantial amounts of CRV at lower prices. This price movement has led to discussions among market analysts about the future of CRV, with some predicting a",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718842040,
+        "UPDATED_ON": 1718842040,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 18,
+                "NAME": "CRV",
+                "CATEGORY": "CRV"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29706847,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=16676",
+        "PUBLISHED_ON": 1718841780,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "CISA Warns of Rising Impersonation Scams Amid $4.6 Billion Crypto Fraud Surge",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/cisa-warns-of-rising-impersonation-scams-amid-4-6-billion-crypto-fraud-surge/",
+        "SOURCE_ID": 95,
+        "BODY": "On June 12, the Cybersecurity and Infrastructure Security Agency (CISA) issued an alert about a rise in impersonation scams often involving the names and titles of government employees. The alert emphasized that CISA staff will never request money wiring, \u201ccash, cryptocurrency, or use gift cards.\u201d \u201cIf you suspect you are a target of an impersonation scammer claiming to be a CISA employee, do not pay the caller; take note of the phone number calling you; hang up immediately, [and] validate the contact by calling CISA.\u201d In response to written questions from Cointelegraph, Phil Larratt, Chainalysis\u2019 director of investigations, highlighted that",
+        "KEYWORDS": "Blockchain News|Crypto News Today|Crypto Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718844550,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497885,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705388,
+        "GUID": "https://en.coinotag.com/kraken-loses-3m-in-digital-assets-due-to-security-flaw-exploitation-launches-criminal-investigation/",
+        "PUBLISHED_ON": 1718841738,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "Kraken Loses $3M in Digital Assets Due to Security Flaw Exploitation, Launches Criminal Investigation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/kraken-loses-3m-in-digital-assets-due-to-security-flaw-exploitation-launches-criminal-investigation/",
+        "SOURCE_ID": 77,
+        "BODY": "Kraken, a well-known cryptocurrency exchange, recently identified a significant security vulnerability. The loophole allowed a research team to illicitly appropriate $3 million in digital assets. The incident has sparked a criminal investigation and raised concerns over security protocols. Kraken faces a $3 million security breach as researchers exploit a critical bug, prompting a criminal investigation.",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718841744,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705387,
+        "GUID": "https://en.coinotag.com/defi-technologies-stock-surges-amid-controversial-promotional-campaign-and-market-manipulation-allegations/",
+        "PUBLISHED_ON": 1718841651,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/29705387.jpeg",
+        "TITLE": "DeFi Technologies Stock Surges Amid Controversial Promotional Campaign and Market Manipulation Allegations",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/defi-technologies-stock-surges-amid-controversial-promotional-campaign-and-market-manipulation-allegations/",
+        "SOURCE_ID": 77,
+        "BODY": "This week, one of the leading crypto stocks faced a significant downturn after an analysis questioned the legitimacy of its recent rise. DeFi Technologies (DEFI), a prominent Toronto-based crypto fund provider, was at the center of the controversy. The stock saw rapid price fluctuations, leading to heated discussions in the crypto community about its valuation",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718841744,
+        "UPDATED_ON": 1718841744,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29705328,
+        "GUID": "https://bitcoinist.com/?p=306355",
+        "PUBLISHED_ON": 1718841612,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/29705328.jpeg",
+        "TITLE": "Kraken Exposes $3 Million Exploit By Research Team, Launches Criminal Investigation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/kraken-exposes-3-million-exploit/",
+        "SOURCE_ID": 13,
+        "BODY": "Cryptocurrency exchange Kraken recently revealed that it had fallen victim to a critical security flaw, resulting in the appropriation of $3 million worth of digital assets by a research team. The incident unfolded after the exchange received a bug report through its bug bounty program on June 9 from a self-described security researcher who claimed",
+        "KEYWORDS": "Crypto News|crypto|crypto exploit|crypto news|Cryptocurrency|digital currency|Kraken|Kraken crypto exchange|Kraken Exchange|Kraken news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1718841640,
+        "UPDATED_ON": 1718841640,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497854,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    }
+]

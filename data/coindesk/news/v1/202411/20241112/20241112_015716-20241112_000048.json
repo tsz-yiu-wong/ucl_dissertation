@@ -1,0 +1,1172 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 36147501,
+        "GUID": "https://coinpedia.org/?p=378541",
+        "PUBLISHED_ON": 1731376636,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Bitcoin Nears $90,000: Analyst Says $100K Hype Could Trigger a Dip Back to $75K",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/bitcoin-nears-90000-analyst-says-100k-hype-could-trigger-a-dip-back-to-75k/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Bitcoin Nears $90,000: Analyst Says $100K Hype Could Trigger a Dip Back to $75K appeared first on Coinpedia Fintech News Bitcoin\u2019s price has seen volatility and rapid gains, especially following notable political events. For instance, the night Donald Trump secured his victory in the 2024 election, Bitcoin surged to an all-time high of $75,000. Since then, it has continued to climb, reaching a peak of $88,000\u2014marking a massive rally in the cryptocurrency market. A Contrarian \u2026",
+        "KEYWORDS": "News|Bitcoin|Cryptocurrency|Price Analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731376747,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497638,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36147512,
+        "GUID": "https://decrypt.co/?p=291211",
+        "PUBLISHED_ON": 1731376603,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/36147512.jpeg",
+        "TITLE": "Bitcoin Options Trading Surges to Yearly High as Investors Eye Greater Gains",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/291211/bitcoin-options-trading-surges-to-yearly-high-as-investors-eye-greater-gains",
+        "SOURCE_ID": 44,
+        "BODY": "Investors are pouring funds into Bitcoin options contracts following pro-crypto U.S. candidate Donald Trump's re-election.",
+        "KEYWORDS": "|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731376751,
+        "UPDATED_ON": 1731376751,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36146271,
+        "GUID": "https://news.bitcoin.com/?p=684012&preview=true&preview_id=684012",
+        "PUBLISHED_ON": 1731375002,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/36146271.jpeg",
+        "TITLE": "FOMO Unleashed: Expert Reveals How Far Bitcoin\u2019s Rally Could Go",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/fomo-unleashed-expert-reveals-how-far-bitcoins-rally-could-go/",
+        "SOURCE_ID": 14,
+        "BODY": "Bitcoin\u2019s new all-time high has ignited fear of missing out (FOMO) among investors, driving speculation on how high it could soar before any realities dampen the momentum. Bitcoin\u2019s Unstoppable Climb Ignites FOMO Across Global Markets Bitcoin has reached a new all-time high, spurred by investor enthusiasm and a wave of \u201cfear of missing out\u201d (FOMO)",
+        "KEYWORDS": "Markets and Prices|Bitcoin|FOMO",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731375126,
+        "UPDATED_ON": 1731375127,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36145836,
+        "GUID": "https://en.coinotag.com/lens-unveils-decentralized-social-media-features-amid-call-for-alternatives-to-centralized-platforms/",
+        "PUBLISHED_ON": 1731374438,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36145836.jpeg",
+        "TITLE": "Lens Unveils Decentralized Social Media Features Amid Call for Alternatives to Centralized Platforms",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/lens-unveils-decentralized-social-media-features-amid-call-for-alternatives-to-centralized-platforms/",
+        "SOURCE_ID": 77,
+        "BODY": "Lens is positioning itself as a significant alternative to traditional social media platforms, addressing their inherent issues such as data privacy and user control. This innovative blockchain platform enables users",
+        "KEYWORDS": "News|Aave",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731374496,
+        "UPDATED_ON": 1731374496,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36145304,
+        "GUID": "https://en.coin-turk.com/?p=173267",
+        "PUBLISHED_ON": 1731373692,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/36145304.jpeg",
+        "TITLE": "Peter Schiff Critiques Donald Trump\u2019s Bitcoin Reserve Proposal",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/peter-schiff-critiques-donald-trumps-bitcoin-reserve-proposal/",
+        "SOURCE_ID": 79,
+        "BODY": "Peter Schiff opposes Trump's Bitcoin reserve plan, warning of economic risks. Concerns arise over a potential cycle of BTC price volatility and government responses. Continue Reading: Peter Schiff Critiques Donald Trump\u2019s Bitcoin Reserve Proposal The post Peter Schiff Critiques Donald Trump\u2019s Bitcoin Reserve Proposal appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731373755,
+        "UPDATED_ON": 1731373756,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42415541,
+        "GUID": "V83uyxCwmh6ufrmZyOJuoB",
+        "PUBLISHED_ON": 1731373200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/9308f599f966cfafa038bfd44fbfb182006b6aba-1441x940.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Decentralized Social Media Firm Lens Eyes Massive Scale-Up",
+        "SUBTITLE": "Version 3 of Lens introduces flagship features like verifiable information feeds and curated content groups.",
+        "AUTHORS": "Ian Allison",
+        "URL": "https://coindesk.com/business/2024/11/12/decentralized-social-media-firm-lens-eyes-massive-scale-up",
+        "SOURCE_ID": 5,
+        "BODY": "Lens is attempting to reach scale by addressing the drawbacks of social media platforms managed by big centralized companies like Facebook and Elon Musk's X (formerly Twitter).\n\nThe latest version introduces application building blocks that allow users to create decentralized newspapers with thousands of contributors.\n\nGiven the power large social media firms wield these days, not to mention worries around AI-driven bias, the time is ripe for decentralized alternatives like Lens to jump into the spotlight. Lens, a blockchain-based approach to information sharing, released its latest version which strengthens the platform\u2019s endlessly customizable and collaborative potential.\n\nLens, which was founded in 2022 by the creators of decentralized finance (DeFi) giant Aave, released its version 3 on Monday, having already empowered some 550,000 users by granting them complete ownership of their social identity, the data they create, the connections they make and the audiences they communicate with.\n\nLens is one of several blockchain-oriented, or \u201cWeb3,\u201d startups attempting to reach scale by addressing what are seen as the drawbacks of social-media platforms managed by big centralized companies such as Facebook and Elon Musk's X (formerly Twitter).\n\nX owner Musk\u2019s now close alignment with the incipient government of Donald Trump could make this a good time to court a proportion of Americans with social media alternatives such as Lens.\n\nLens founder Stani Kulechov said he expects to see \u201csome increased activity, for sure\u201d in the wake of the U.S. election. \u201cBut the true spikes will come on the application layer as we see more and more applications being built on this technology,\u201d Kulechov said in an interview.\n\nLens employs DeFi\u2019s concept of composability, the use of Lego-like building blocks to add features and plug into other applications within the blockchain space.\n\nWith the latest version, Lens introduces a couple of flagship features in the form of information feeds and curated content groups. The way feeds can be developed within Lens, means users have the ability to create what are essentially decentralized autonomous organizations (DAOs), Kulechov said, that could range from newsletters to entire newspapers with thousands of contributors.\n\nThe platform\u2019s foundational on-chain identity and verification flexibility means a rising tide of AI-driven bias can be kept in check.\n\n\u201cThe election showed that people consume algorithms that are pretty much pushed at them and there's very little user choice. Whether it's with feeds or some other type of solution, users should be able to choose their algorithm, and be able to shop around and change it knowingly,\u201d Kulechov said.\n\n\n",
+        "KEYWORDS": "Lens Protocol|Social Media",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743003512,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36144981,
+        "GUID": "content_67321ad8dede4e250cf2eb50",
+        "PUBLISHED_ON": 1731373200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/94/36144981.jpeg",
+        "TITLE": "AI Meets Decentralization: How Blockchain Is Democratizing AI",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.forbes.com/sites/digital-assets/2024/11/11/ai-meets-decentralization-how-blockchain-is-democratizing-ai/",
+        "SOURCE_ID": 94,
+        "BODY": "The convergence of artificial intelligence (AI) and blockchain technologies represents a groundbreaking shift in how AI is developed, accessed, and monetized.",
+        "KEYWORDS": "Forbes Digital Assets|/digital-assets|Forbes Digital Assets|/digital-assets|standard",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731373329,
+        "UPDATED_ON": 1733489949,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 94,
+            "SOURCE_KEY": "forbes",
+            "NAME": "Forbes Digital Assets",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/94/default.png",
+            "URL": "https://feeds.forbes.com/?feedId=65e751905f3da70f9b117908",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": -1650326400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497532,
+            "CREATED_ON": 1709735346,
+            "UPDATED_ON": 1709735471
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36144701,
+        "GUID": "https://decrypt.co/?p=291193",
+        "PUBLISHED_ON": 1731372799,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/36144701.jpeg",
+        "TITLE": "OpenAI's Next-Gen Model Hits Performance Wall: Report",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/291193/openais-next-gen-model-hits-performance-wall-report",
+        "SOURCE_ID": 44,
+        "BODY": "OpenAI's Latest Model Exposes Limitations in Traditional Scaling Approach, Prompting Split into Specialized AI Tracks.",
+        "KEYWORDS": "Artificial Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731372968,
+        "UPDATED_ON": 1731372969,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36144496,
+        "GUID": "https://en.coinotag.com/breakingnews/tether-treasury-mints-2-billion-usdt-on-ethereum-in-coordinated-on-chain-exchange-move/",
+        "PUBLISHED_ON": 1731372657,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36144496.jpeg",
+        "TITLE": "Tether Treasury Mints 2 Billion USDT on Ethereum in Coordinated On-Chain Exchange Move",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/tether-treasury-mints-2-billion-usdt-on-ethereum-in-coordinated-on-chain-exchange-move/",
+        "SOURCE_ID": 77,
+        "BODY": "On November 12th, COINOTAG News reported significant movement within the cryptocurrency market, as Whale Alert highlighted a critical transaction involving Tether. At approximately 1:07 AM Beijing time, Tether\u2019s treasury issued",
+        "KEYWORDS": "ETH|USDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731372671,
+        "UPDATED_ON": 1731389856,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36143425,
+        "GUID": "https://en.coinotag.com/gigas-market-cap-falls-amid-malware-claims-and-suspicion-of-market-manipulation/",
+        "PUBLISHED_ON": 1731371187,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36143425.jpeg",
+        "TITLE": "GIGA\u2019s Market Cap Falls Amid Malware Claims and Suspicion of Market Manipulation",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/gigas-market-cap-falls-amid-malware-claims-and-suspicion-of-market-manipulation/",
+        "SOURCE_ID": 77,
+        "BODY": "The cryptocurrency market was recently rocked by a startling sell-off of Gigachad (GIGA) tokens, resulting in a dramatic market cap drop. Despite a recovery that has seen GIGA\u2019s market cap",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731371252,
+        "UPDATED_ON": 1731389428,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36143264,
+        "GUID": "https://www.cryptonewsz.com/bitcoin-btc-nears-2t-market-cap-ath-89000/",
+        "PUBLISHED_ON": 1731370975,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+        "TITLE": "Bitcoin(BTC) Nears $2 Trillion Market Cap After a New All-Time High of $89,467",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptonewsz.com/bitcoin-btc-nears-2t-market-cap-ath-89000/",
+        "SOURCE_ID": 40,
+        "BODY": "In the early hours of today, Bitcoin(BTC), briefly crossed the new all-time high of $89,467, and is now\u2026",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731371013,
+        "UPDATED_ON": 1731437954,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 40,
+            "SOURCE_KEY": "cryptonewsz",
+            "NAME": "CryptoNewsZ",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonewsz.png",
+            "URL": "https://www.cryptonewsz.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497644,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680683988
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36143137,
+        "GUID": "https://seekingalpha.com/article/4736166-fbtc-my-preferred-vessel-for-the-ride-to-100k-plus-bitcoin?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "PUBLISHED_ON": 1731370745,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/50/36143137.jpeg",
+        "TITLE": "FBTC: My Preferred Vessel For The Ride To $100k+ Bitcoin",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://seekingalpha.com/article/4736166-fbtc-my-preferred-vessel-for-the-ride-to-100k-plus-bitcoin?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "SOURCE_ID": 50,
+        "BODY": "Summary Following the election of President Trump, investors have piled nearly $2 billion into crypto products in just 1 week, with over 90% going to BTC. Public company holdings of BTC are up 34% year to date, with MicroStrategy making up the overwhelming majority of that increase. Popular cycle top indicators like MVRV Ratio, Puell Multiple, and the Stock-to-Flow Model show considerable room to run still if history is any guide. As of article submission, Bitcoin ( BTC-USD ) has printed a fresh all time high of $87,000 per coin. Having rallied nearly 30% in a matter of just a few days, a $100,000 per coin Bitcoin price seems as though it's only a 'matter of when' rather than a 'matter of if' at this point in time: BTC Weekly Chart, 11/11/24 (TrendSpider) The chart setup for BTC looks terrific for bulls. In recent pieces for Seeking Alpha, I've covered Bitcoin from a variety of different angles; including on-chain metrics, seasonality, technical conditions, and election impact: BITO: Buying The 'Breakout Shakeout' BITW: The 'Trump Trade' At A Discount From low to high, BTC has added $20k per coin in just 7 days . Given the absolute surge in the price of the coin since my last two Bitcoin-related articles, I wanted to add some additional coverage for readers to consider. In this piece, we'll explore recent capital flows, possible cycle top indicators to be mindful of, and a reiteration of why I personally like the Fidelity Wise Origin Bitcoin Fund ETF ( FBTC ) as my preferred ETF for long term allocations. Capital Flows and Corporate Holdings During the monstrous BTC rally earlier this year that took Bitcoin on a 90% ride between late-January and mid-March, the aggregated on-chain holdings of the US-based spot products increased from 635k BTC to roughly 830k BTC before holdings growth stalled out for several months. US Spot ETF Holdings (TheBlock) We again see on-chain holdings in these funds starting to quickly rise once again. As of November 10th, these funds hold 1.05 million BTC on behalf of investors; indicating a sharp 10% increase in supply held through spot ETFs since the end of September. Per data from CoinShares, the week ended November 8th was the 5th consecutive week of positive inflow for crypto-related investment products globally. From a raw figure standpoint, the crypto market has seen nearly $2 billion of net inflow since the election of President Trump on November 5th. There has been a staggering $1.8 billion of investment demand for BTC alone in a single week: Asset Flows (CoinShares) Year to date, net flows for Bitcoin through traditional investment products have now surpassed $29 billion. ETFs and other investment funds aren't the only buyers. We've seen public and private companies execute corporate treasury management strategies that include Bitcoin in recent years. Interestingly, the year to date holdings data is a bit more mixed: BTC Holdings 12/31/23 11/10/24 YTD Private Companies 479,361 410,401 -14.4% Public Companies 272,103 363,629 33.6% Public & Private Combined 751,464 774,030 3.0% Source: Bitcoin Treasuries While public companies have grown BTC holdings by 33.6% year to date, private companies have actually been net sellers of BTC since the end of 2023. In fact, when we strip out the BTC holdings of MicroStrategy ( MSTR ) from the rest of the public company holdings, we see a far less enthusiastic story for even the public companies: BTC Holdings 12/31/23 11/10/24 YTD Public Companies 272,103 363,629 33.6% MicroStrategy 189,150 279,420 47.7% Public minus MSTR 82,953 84,209 1.5% Source: Bitcoin Treasuries Taking out MicroStrategy's BTC holdings from total public holdings results in just a 1.5% year to date increase in BTC held via public companies. This is certainly a trend that I suspect long term Bitcoiners will want to keep an eye on going forward, as it likely conflicts with the notion that we're seeing more adoption of Bitcoin as a corporate treasury strategy. Cycle Indicators In my October article covering the iShares Bitcoin Trust ( IBIT ), I shared several cycle indicators that, I felt, were worth considering such as HODLer balance and realized HODLer price. In this update, I'd like to share a few additional metrics that, I think, can be helpful for assessing when a cycle peak may be in. First, the MVRV Ratio: MVRV Ratio (IntoTheBlock) This is the market value to realized value, or the average purchase cost of each coin. During past cycle peaks, we've seen the MVRV ratio approach or even eclipse the 400% level. The ratio hit 435% in December 2017 and 373% in 2021. As of November 10th, the MVRV checks in at 239%. Even if we assume a law of diminishing returns and project just a 300% MVRV ratio top for this cycle, the ratio would be projecting a $135k per coin BTC price at current realized price levels. How does this compare with other models? Puell Multiple (Bitcoin Magazine PRO) The chart above is showing Bitcoin's Puell Multiple in orange. This figure takes the dollar-denominated revenue that is being earned by Bitcoin miners and compares it with statistical averages. The higher the multiple, the more extreme the price dislocation from norms. At Bitcoin's 2017 peak, the Puell Multiple eclipsed 6. Prior to peaking in 2021, the multiple nearly took out 4. As of November 10th, the Puell Multiple was slightly above 1. Again assuming diminishing returns over time, even if the multiple gets to just 2 again, it would be implying a BTC value closer to $174k per coin. Stock-To-Flow (Bitcoin Magazine PRO) I am not personally a fan of the stock-to-flow model for Bitcoin, but I'd rather show it and comment than ignore it when talking about cycle top price possibilities because I know there are many who do follow it. The biggest reason I don't generally care for this model is because the coin has been well behind the model for most of the last 3 years. If BTC were to \"catch up\" with the stock-to-flow model, it would imply a price today of $135k BTC and a price of $420k by May. I flat out don't believe that we'll see Bitcoin at $420k anytime soon, and certainly not in the next 6 to 7 months. Fidelity Wise Origin Bitcoin Fund Data by YCharts Buying Bitcoin through the ETF products is going to lead to long term under-performance due to the expense ratio. Compared with other funds like IBIT, FBTC is competitive, judging by the very similar total return since fund inception. But there is one critical difference between these funds that I think tilts the scale in favor of FBTC. I've written previously about the specific reasons why I like FBTC versus other spot Bitcoin ETFs in the past. To reiterate, the biggest reason; the Fidelity Wise Origin Bitcoin ETF does not use Coinbase ( COIN ) as the fund's custodian. I have no issue with Coinbase. I've used it in the past as a customer. As a retail trader, COIN's fees are quite a bit more than I'd want them to be when compared with the spot ETFs. Even in a standard brokerage account, the 25 bps charged by the fund is far cheaper than what a retail trader would generally pay to buy Bitcoin from Coinbase and self-custody the asset. I've done that math in a prior article , and it still checks out. Monthly Exchange Volume (TheBlock) In my view, the relative value offered by the spot ETFs is a big reason why active addresses have been in decline and monthly exchange volume remains well off highs. My longer-term suspicion is that Coinbase will raise custody fees on ETF managers. Since Fidelity self-custodies the Bitcoin held via FBTC, this long-term Coinbase fee risk is diminished. Thus, my spot ETF preference for long-term Bitcoin allocation is FBTC. Thesis Risks The major risk to the FBTC long thesis would be if the price of Bitcoin doesn't continue to rise with global liquidity. There are theoretical scenarios where the price of BTC falls even as global liquidity rises - such was the case for most of the summer during 2024. Prior to the approval of spot ETFs, Bitcoin has historically benefited from a parabolic phase when there has been clear signs of FOMO from retail traders and investors. I don't know that we can conclusively say we have that: Bitcoin purchase interest (Google Trends) Google Trends Search interest for \"how to buy bitcoin\" hasn't sniffed extremes that we've seen in the past. Though, we can observe a noticeable move higher at the beginning of November. There is perhaps credence to the notion that retail traders already know how to buy Bitcoin, since there were Super Bowl advertisements for cryptocurrency exchanges during the last cycle and spot ETFs exist. But a more fundamental risk is the lack of on-chain active addresses recently would be indicative of a network that is not really functioning as originally intended. Furthermore, a manufactured supply crunch through HODLing an asset isn't necessarily a great reason to be bullish, in my view. Investor Takeaways Despite my skepticism about $420k BTC, or even $200k BTC for that matter, I do think the market is going to take the Bitcoin price to six figures and possibly as high as $135-140k. Where the coin goes from there is anybody's guess. I still think there are a lot of reasons to be cautious about blindly HODLing any coin or token, and BTC is no different. Actual users of Bitcoin have been in decline and scalability continues to be a concern, judging by things like Lightning Network channels. Bitcoin is supposed to be a network for 'the people' not a speculative asset for Wall Street. But we have to trade the reality we have, not the reality we might want. Narratives can be very powerful and few narratives have had the same stickiness as Bitcoin's 'digital gold' narrative over the last decade. There will be a time to be bearish BTC, but we're not there yet.",
+        "KEYWORDS": "FBTC|BTC-USD",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731370823,
+        "UPDATED_ON": 1731370823,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 50,
+            "SOURCE_KEY": "seekingalpha",
+            "NAME": "Seeking Alpha",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/seekingalpha.png",
+            "URL": "https://seekingalpha.com/feeds/cryptocompare/cryptos",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497539,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673257636
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36143073,
+        "GUID": "https://en.coinotag.com/shiba-inus-recovery-path-examining-potential-for-250-price-increase-amid-market-conditions/",
+        "PUBLISHED_ON": 1731370668,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "Shiba Inu\u2019s Recovery Path: Examining Potential for 250% Price Increase Amid Market Conditions",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/shiba-inus-recovery-path-examining-potential-for-250-price-increase-amid-market-conditions/",
+        "SOURCE_ID": 77,
+        "BODY": "Shiba Inu\u2019s journey to reclaim its all-time high is fraught with challenges, necessitating a remarkable 250% increase amidst a revitalized altcoin market. Recent analysis shows SHIB\u2019s bullish performance breaking significant",
+        "KEYWORDS": "Analysis|Ethereum|News|ETH|SHIB|SOL",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731370719,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142619,
+        "GUID": "https://en.coin-turk.com/?p=173264",
+        "PUBLISHED_ON": 1731370084,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/36142619.jpeg",
+        "TITLE": "Gary Gensler Prepares to Resign as SEC Chair Before Trump\u2019s Inauguration",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/gary-gensler-prepares-to-resign-as-sec-chair-before-trumps-inauguration/",
+        "SOURCE_ID": 79,
+        "BODY": "Gensler's resignation signals potential shifts in SEC cryptocurrency policies. Hester Peirce is a potential candidate for the SEC chair position. Continue Reading: Gary Gensler Prepares to Resign as SEC Chair Before Trump\u2019s Inauguration The post Gary Gensler Prepares to Resign as SEC Chair Before Trump\u2019s Inauguration appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Cryptocurrency Law",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731370147,
+        "UPDATED_ON": 1731370147,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142587,
+        "GUID": "https://bitcoinworld.co.in/?p=98159",
+        "PUBLISHED_ON": 1731369998,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Deutsche Telekom Joins Forces with Meta Pool to Pioneer Decentralized AI on NEAR Protocol",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/deutsche-telekom-joins-forces-with-meta-pool-to-pioneer-decentralized-ai-on-near-protocol/",
+        "SOURCE_ID": 82,
+        "BODY": "Mendoza, Argentina, 12th November 2024, Chainwire",
+        "KEYWORDS": "Press Release|BLOCKCHAIN|Crypto|DeFi.|DePin|liquid staking|Staking|Web3",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731370066,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36143583,
+        "GUID": "172430",
+        "PUBLISHED_ON": 1731369750,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/68/36143583.jpeg",
+        "TITLE": "Deutsche Telekom Joins Forces with Meta Pool to Pioneer Decentralized AI on NEAR Protocol",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://chainwire.org/2024/11/12/deutsche-telekom-joins-forces-with-meta-pool-to-pioneer-decentralized-ai-on-near-protocol/",
+        "SOURCE_ID": 68,
+        "BODY": "Mendoza, Argentina, November 12th, 2024, Chainwire",
+        "KEYWORDS": "Newsroom",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731371459,
+        "UPDATED_ON": 1732131512,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 68,
+            "SOURCE_KEY": "chainwire",
+            "NAME": "Chainwire",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/68/default.png",
+            "URL": "https://app.chainwire.org/rss/website/Oif0bAWbBAgFRL39I0bICogg9ck3LMWYRw3iieNW",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497534,
+            "CREATED_ON": 1673520685,
+            "UPDATED_ON": 1673520719
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142337,
+        "GUID": "https://cryptodaily.co.uk/2024/11/deutsche-telekom-joins-forces-with-meta-pool-to-pioneer-decentralized-ai-on-near-protocol",
+        "PUBLISHED_ON": 1731369738,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/75/36142337.jpeg",
+        "TITLE": "Deutsche Telekom Joins Forces with Meta Pool to Pioneer Decentralized AI on NEAR Protocol",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptodaily.co.uk/2024/11/deutsche-telekom-joins-forces-with-meta-pool-to-pioneer-decentralized-ai-on-near-protocol",
+        "SOURCE_ID": 75,
+        "BODY": "Deutsche Telekom Joins Forces with Meta Pool to Pioneer Decentralized AI on NEAR Protocol",
+        "KEYWORDS": "More News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731369744,
+        "UPDATED_ON": 1731935208,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 75,
+            "SOURCE_KEY": "cryptodaily",
+            "NAME": "Crypto Daily",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/75/default.png",
+            "URL": "https://cryptodaily.co.uk/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497545,
+            "CREATED_ON": 1685543991,
+            "UPDATED_ON": 1685544026
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142299,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=24587",
+        "PUBLISHED_ON": 1731369672,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Deutsche Telekom Joins Forces with Meta Pool to Pioneer Decentralized AI on NEAR Protocol",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/deutsche-telekom-joins-forces-with-meta-pool-to-pioneer-decentralized-ai-on-near-protocol/",
+        "SOURCE_ID": 95,
+        "BODY": "Mendoza, Argentina, 12th November 2024, Chainwire",
+        "KEYWORDS": "Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731369726,
+        "UPDATED_ON": 1731416776,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497535,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142759,
+        "GUID": "https://u.today/shiba-inu-shib-250-needed-to-reach-ath-will-ethereum-eth-hold-above-3000-solana-sol-might-enter",
+        "PUBLISHED_ON": 1731369660,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/36142759.jpeg",
+        "TITLE": "Shiba Inu (SHIB): 250% Is Needed to Reach ATH, Will Ethereum (ETH) Hold Above $3,000? Solana (SOL) Might Enter Price Correction",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/shiba-inu-shib-250-needed-to-reach-ath-will-ethereum-eth-hold-above-3000-solana-sol-might-enter",
+        "SOURCE_ID": 64,
+        "BODY": "Market moving forward but may face correction in foreseeable future",
+        "KEYWORDS": "Solana",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731370357,
+        "UPDATED_ON": 1731370358,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497633,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36142264,
+        "GUID": "https://www.newsbtc.com/?p=652588",
+        "PUBLISHED_ON": 1731369648,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Solana Market Cap Surpasses $100 Billion, Setting Up SOL For Potential ATH Rally",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/solana/solana-market-cap-surpasses-100-billion-setting-up-sol-for-potential-ath-rally/",
+        "SOURCE_ID": 21,
+        "BODY": "Solana (SOL) recently saw its market cap surge past $100 billion, setting the stage for a potential all-time high (ATH) rally for its native SOL token. Solana Reclaims $100 Billion Market Cap, Is SOL ATH Imminent? Solana, currently the cryptocurrency with the fourth-largest market cap, recently joined the ranks of Bitcoin (BTC), Ethereum (ETH), and Tether (USDT) by surpassing the $100 billion mark in market valuation. Related Reading: Solana Breaks Above Key Resistance \u2013 Top Analyst Sets $300 Target At the time of writing, Solana\u2019s native token SOL is trading at $216.43, marking impressive weekly gains of 32.6%. In comparison, Bitcoin has gained 19.6% and Ethereum 29.7% over the same period. To recall, SOL\u2019s current ATH of $259.96 was recorded in November 2021, at the peak of the crypto bull market, buoyed by monetary easing as a measure to tackle the coronavirus pandemic. However, this upward momentum changed sharply for SOL at the height of the FTX crisis, with its price plummeting to a low of $8.68 in November 2022. SOL\u2019s current market price thus reflects an almost 40x increase from these lows. Despite this substantial recovery, analysts believe there is still more room for SOL to rally, potentially setting a new ATH in its current price surge. Providing commentary on SOL\u2019s recent price action, Julien Bittel, Head of Macro Research at Global Macro Investor, shared his analysis, saying that the SOL/BTC trading pair has broken out of an 8-month sideways consolidation channel, potentially moving toward the \u201cbanana zone\u201d in Q4 2024. For the uninitiated, the \u201cbanana zone\u201d in trading terms refers to a phase where the underlying asset may witness an explosive, parabolic price appreciation, leading to extraordinary gains in a short period. This breakout has positioned SOL for either an inverse head-and-shoulders pattern on the daily chart or a cup-and-handle pattern on the weekly chart, both incredibly bullish patterns for the altcoin. Another crypto trader, Bob Loukas, shared his outlook on X, stating that he wouldn\u2019t be surprised to see SOL reaching a new ATH \u201cwithin 14 days.\u201d Loukas hinted that SOL could \u201cget silly\u201d in 2025, suggesting the potential for abnormal gains shortly. Overall Sentiment Bullish On SOL As BTC continues establishing new ATHs beyond $80,000, the wider crypto market appears to follow the leading asset\u2019s price momentum. Related Reading: Solana \u2018Must Break Descending Resistance\u2019 To Regain Bullish Momentum \u2013 Analyst Among major altcoins, SOL has piqued the interest of several crypto analysts due to its potential to \u201cflip\u201d Ethereum\u2019s market cap and become the leading smart contract platform. In related news, Solana\u2019s decentralized finance (DeFi) ecosystem\u2019s total-value-locked (TVL) rose to $5.7 billion during Q3 2024, signifying a 26% quarter-over-quarter (QoQ) growth. Some analysts are wary of SOL\u2019s current price action, suggesting that the token might be headed for a sharp correction before further upside movement. BTC trades at $82,251 at press time, up 3.5% in the past 24 hours. Featured image from Unsplash, Charts from X.com and TradingView.com",
+        "KEYWORDS": "Solana|altcoin|bitcoin|btc|BTCUSDT|cryptocurrency|digital asset|ETH|ethereum|Sol|SOLUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731369706,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    }
+]

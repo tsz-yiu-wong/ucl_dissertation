@@ -1,0 +1,1562 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 32468283,
+        "GUID": "https://news.bitcoin.com/?p=666280&preview=true&preview_id=666280",
+        "PUBLISHED_ON": 1723775408,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/32468283.jpeg",
+        "TITLE": "Pierre Poilievre Backs Bill to Ban Central Bank Digital Currency in Canada",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/pierre-poilievre-backs-bill-to-ban-central-bank-digital-currency-in-canada/",
+        "SOURCE_ID": 14,
+        "BODY": "Pierre Poilievre, leader of Canada\u2019s Conservative Party, backs a bill that seeks to ban central bank digital currency (CBDC) in Canada. He argues that a CBDC would give the government excessive control over finances, threatening privacy and economic freedom. \u201cIt\u2019s time to put an end to creating a central bank digital currency in Canada,\u201d he",
+        "KEYWORDS": "Regulation|Bank of Canada|Bill C-400|Canada|CBDC|central bank digital currency|Conservative Party|Economic Freedom|government control|inflation|Justin Trudeau|Pierre Poilievre",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723775511,
+        "UPDATED_ON": 1723775512,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42390603,
+        "GUID": "CpI5Y2Su0uMQDo69bd4365",
+        "PUBLISHED_ON": 1723775400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/6d785a801f3182d1498c18e8411524f543f61c23-5482x3084.jpg?w=300&h=300&fit=crop",
+        "TITLE": "What's Next in SEC v. Ripple?",
+        "SUBTITLE": "While the SEC case against Ripple was decided solidly in Ripple\u2019s favor, the takeaways for the rest of the industry are limited. ",
+        "AUTHORS": "Nikhilesh De",
+        "URL": "https://coindesk.com/opinion/2024/08/16/whats-next-in-sec-v-ripple",
+        "SOURCE_ID": 5,
+        "BODY": "Last week, a federal judge ruled that Ripple should pay $125 million after finding last year that the company had violated federal securities laws with its direct sales of XRP to institutional clients. It's a fraction of the $2 billion that the SEC sought, and \u2013 for now anyway \u2013 ends the long-running case that began around Christmas 2020.\n\nYou\u2019re reading State of Crypto, a CoinDesk newsletter looking at the intersection of cryptocurrency and government. Click here to sign up for future editions.\n\nClosed case\n\nThe narrative\n\nSEC v. Ripple is nearly four years old. Now it's over. Maybe.\n\nWhy it matters\n\nThe case was among the first major protracted ones between the U.S. Securities and Exchange Commission and a crypto industry player. Previous SEC cases against companies like Kik and Telegram ended relatively quickly. Ripple fought, and the results will be dissected as the industry looks at the SEC's ongoing cases against exchanges and other crypto companies.\n\nBreaking it down\n\nTo quickly recap: The SEC sued Ripple in late December 2020, alleging Ripple sold XRP in violation of securities laws. The suit worked its way through the Southern District of New York court until July 2023, when Judge Analisa Torres ruled that while Ripple had violated federal securities laws in how it sold XRP directly to institutional clients, the company hadn't violated any laws through its selling XRP to exchanges which then made the token available to retail clients. The SEC unsuccessfully tried to file for an interlocutory appeal on portions of this decision, and in October it dropped charges against CEO Brad Garlinghouse and Chairman Chris Larsen. Last week, the judge ruled that Ripple should pay $125 million in fines and imposed an injunction against breaking the law in the future.\n\nWhile it might seem it's the kind of ruling that lets both the SEC and Ripple claim a win \u2013 $125 million is well over the $10 million Ripple argued it should pay, and is a small fraction of the nearly $2 billion the SEC sought, counting both last week's penalties and last year's ruling on secondary transactions, Ripple is the clear winner.\n\nIn fact, an SEC spokesperson did claim victory, saying the ruling contained \"significant civil monetary policies totaling more than 12 times the amount Ripple suggested was appropriate.\"\n\n\"As the Court found, the fact that Ripple has shown a \u2018willingness to push the boundaries of the [Court\u2019s summary judgment] Order evinces a likelihood that it will eventually (if it has not already) cross the line,'\" the statement said. \"The Court also addressed \u2018the egregiousness of Ripple\u2019s conduct\u2019 and noted that \u2018there is no question that the recurrent, highly lucrative violation of Section 5 is a serious offense.\u2019 As court after court has stated, the securities laws apply when firms offer and sell investment contracts, regardless of the technology or labels that they use.\"\n\nThe SEC did not say in its statement if it would appeal the July 2023 ruling.\n\nStuart Alderoty, Ripple's chief legal officer, said the ruling not only signals the end of the case, but \"because the judge continued to reject the SEC's overreach.\"\n\n\"[The judge] reminded the SEC, there were no allegations of fraud, there were no allegations of market manipulation, no misappropriation of funds, there were no victims,\" he said.\n\nPatrick Daugherty, who heads Foley and Lardner's digital assets practice, told CoinDesk via email that while both parties lost motions they may want to appeal, the ruling on secondary trades \u2013 which favored Ripple \u2013 is perhaps the most significant.\n\n\"It's a key loss for the SEC because it takes the wind out of the SEC's sails in other cases where tokens are trading on exchanges, especially if they've been trading there for years,\" Daugherty said.\n\nAnother attorney, who asked not to be named, said they could see the SEC appealing that specific portion of the July 2023 ruling, calling it a \"significant loss\" for the regulator.\n\nAbout the penalties\n\nThe penalties themselves are fairly straightforward. The $125 million is something Ripple can easily cover, Alderoty said. Both he and the attorney speaking on background noted that the judge did not find any of the institutional investors had been specifically harmed.\n\n\"[Judge Torres] found those parties got exactly what they bargained for, so one kind of has to ask why did the SEC put Ripple to the task of having to defend the suit at a cost of over $150 million?\" Alderoty asked.\n\nThat may lead to a bad precedent for the SEC, the other attorney said, because it may become more difficult for the regulator to argue for large judgements tied to registration violations in an effort to deter potential future violations.\n\nThe injunction the judge imposed is also unlikely to be a big deal. Alderoty called it an \"obey the law injunction,\" tied to the violation found in selling XRP to institutional investors.\n\nFoley and Lardner's Daugherty said there's \"no real guidance\" in the injunction, which is a procedural one courts often impose. In this case, while the judge said Ripple's On-Demand Liquidity service may come close to the line of violating federal laws, she didn't rule that Ripple had violated the law with it or whether ODL needed to be exempt from registration.\n\n\"Ripple Labs needs to avoid selling XRP the one way that the court held to be unlawful: as an institutional placement that did not comply with the requirements for an SEC registration exemption,\" he said. \"This means that Ripple Labs can continue to sell XRP in ways that do comply, either because the offerings are off-shore or because private placement norms are satisfied.\"\n\nAppeal?\n\nIf the SEC does choose to appeal \u2013 or, for that matter, if Ripple decides to appeal its (less significant) loss in the institutional sales portion \u2013 it'll have 60 days from the ruling's publication to file a notice.\n\nIt would be more difficult for the SEC to try and appeal any of the remedies ruling (the ruling that contained the $125 million fine).\n\nAlderoty, the Ripple legal chief, said he wouldn't advise an appeal if he was working with the SEC.\n\n\"I think the finality of the judgment, hopefully people won't be distracted by if the SEC is going to appeal, what happens if they appeal,\" he said. \"... even if they do appeal, I would just tell everyone 'take a deep breath.'\"\n\nThe attorney CoinDesk spoke to said they would put money on the SEC appealing anyway, given the ruling on secondary transactions is \"bad precedent\" for the regulator. And while the SEC has taken a few high-profile losses in court, it's also had a number of equally high-profile wins, like the LBRY case.\n\n\"I think there's an interesting perception where you talk to people and they're like, 'oh, the SEC is just taking one loss after the other,' and that's not necessarily true, because there have been wins in there too,\" they said. \"But I do think \u2013 their strategy of 'everything is a security' \u2026 we're seeing major holes in that strategy that clearly doesn't seem sustainable.\"\n\nShould the SEC appeal, Ripple's Alderoty said the regulator would have a long road, given how rarely appeals courts overturn district court judges.\n\nWhile this case so far has been a major win for Ripple, less clear is if it's also providing clarity for the crypto industry at large.\n\nChristopher LaVigne, a partner at Withers, said the way court decisions have been coming out piecemeal are not providing real clarity for the industry the way companies have asked for.\n\nThe decisions that have come out from the courts so far haven't effectively moved the needle, he said.\n\nRegulators are telling companies to obey the law, companies say they are obeying the law, and a court may rule in either direction.\n\n\"Where does that actually get you?\" he asked. \"That's pretty much the status quo.\"\n\nStories you may have missed\n\nDo Kwon\u2019s Extradition from Montenegro Postponed Yet Again: Another day, another court overruling a previous court's decision on where to extradite Terra's Do Kwon. Protos has a handy timeline showing this is the 20th decision, with no clear end in sight (and with a nod to some allegations around Montenegro's prime minister).\n\nKamala Harris Pulls Well Ahead of Trump on Polymarket: Polymarket's users gave Vice President Kamala Harris a 51% shot at winning the presidency as of Monday, compared to former President Donald Trump's 46%.\n\nIRS Shares New Crypto Tax Form, Invites Industry Input: The IRS published its new 1099-DA form, following an announcement that the new form incorporated public feedback and that the IRS had finalized some of the regulations around crypto tax reporting.\n\nGambaryan Family Says Binance Executive Is Being Denied Access to Lawyers, Health Is Deteriorating: Binance's Tigran Gambaryan is still languishing in a Nigerian prison, while the courts are off for the summer. His health continues to deteriorate, his family says.\n\nCrypto-Friendly Bank Ordered by Fed to Limit Risks From Digital Asset Clients: The U.S. Federal Reserve said Customers Bank had not kept up with its know-your-customer/anti-money laundering obligations in an enforcement action that the bank settled last week.\n\nThis week\n\nThis week\n\nIt's quiet. Too quiet.\n\nNext week I'll be at the SALT Wyoming Symposium, alongside my colleague Helene Braun. Say hi if you're around.\n\nElsewhere:\n\n(The Washington Post) Former Overstock CEO Patrick Byrne just lost his lawyer, Stefanie Lambert, after a federal judge ruled that both he and Lambert had published confidential documents after being warned not to. Byrne faces a defamation lawsuit from Dominion Voting Systems tied to his claims that Dominion rigged the 2020 election for President Joe Biden.\n\n(The Seattle Times) Flight attendants on Alaska Air 1282 recounted what happened from their perspective after the aft door plug on the Boeing 737 MAX 9 blew out at the start of this year in National Transportation Safety Board records.\n\n(Wired) An Iranian hacking group targeted both presidential campaigns this year, Google's threat analysis team reported. This report comes just as the Trump campaign announced it had been hacked, which the campaign blamed on Iran.\n\nIf you\u2019ve got thoughts or questions on what I should discuss next week or any other feedback you\u2019d like to share, feel free to email me at nik@coindesk.com or find me on Twitter @nikhileshde.\n\nYou can also join the group conversation on Telegram.\n\nSee ya\u2019ll next week!",
+        "KEYWORDS": "Newsletters|State of Crypto|Regulations|SEC|Ripple",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1742999724,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467733,
+        "GUID": "https://en.coinotag.com/cardano-ada-faces-critical-0-3449-resistance-level-amid-market-uncertainty/",
+        "PUBLISHED_ON": 1723774014,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/32467733.jpeg",
+        "TITLE": "Cardano (ADA) Faces Critical $0.3449 Resistance Level Amid Market Uncertainty",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/cardano-ada-faces-critical-0-3449-resistance-level-amid-market-uncertainty/",
+        "SOURCE_ID": 77,
+        "BODY": "Cardano (ADA) has transformed a previous support level into a significant resistance barrier, reflecting wider market challenges. Amidst the uncertainty within the market, selective data points highlight divergent investor activity. The post Cardano (ADA) Faces Critical $0.3449 Resistance Level Amid Market Uncertainty appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "News|ADA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723774092,
+        "UPDATED_ON": 1723774093,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467574,
+        "GUID": "https://bitcoinist.com/?p=315376",
+        "PUBLISHED_ON": 1723773654,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/32467574.jpeg",
+        "TITLE": "New Project: Son Of Donald Trump Says He\u2019s \u2018Fallen In Love With Crypto\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/son-of-donald-trump-says-he-fell-in-love-with-crypto/",
+        "SOURCE_ID": 13,
+        "BODY": "According to reports, the Trump Organization\u2014the holding company of former US President Donald Trump\u2019s business ventures\u2014would be moving on to present a new cryptocurrency initiative. In an interview, Eric Trump, the son of the ex-president and executive vice president of the organization, revealed that the new venture would deal with \u201cdigital real estate\u201d and one",
+        "KEYWORDS": "Bitcoin|Crypto News|bitcoin|crypto|Donald Trump|Eric Trump|Trump|Trump Organization|us election",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723773784,
+        "UPDATED_ON": 1723773784,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497637,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467614,
+        "GUID": "https://ambcrypto.com/?p=414877",
+        "PUBLISHED_ON": 1723773609,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Cardano\u2019s next steps \u2013 Seller, holders, and how both can affect ADA\u2019s price",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/cardanos-next-steps-seller-holders-and-how-both-can-affect-adas-price/",
+        "SOURCE_ID": 32,
+        "BODY": "Mixed signals on Cardano's charts, but the market trend remains somewhat clear.",
+        "KEYWORDS": "Altcoin|Cardano|News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723773812,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497670,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467329,
+        "GUID": "https://cointelegraph.com/news/zachxbt-claims-21-north-korea-crypto-devs-making-500k-month",
+        "PUBLISHED_ON": 1723772993,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "ZachXBT claims 21 North Korea crypto devs are making $500K a month",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/zachxbt-claims-21-north-korea-crypto-devs-making-500k-month?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Onchain sleuth ZachXBT claims to have found a network of North Korean developers who have been working on dozens of crypto projects.",
+        "KEYWORDS": "ZachXBT crypto investigation|cybercrime|DPRK crypto theft|Crypto project security|Fake identities crypto devs|North Korean IT workers|Crypto laundering.",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723773199,
+        "UPDATED_ON": 1723825740,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467231,
+        "GUID": "https://decrypt.co/?p=245025",
+        "PUBLISHED_ON": 1723772776,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/32467231.jpeg",
+        "TITLE": "Deepfake AI \u2018Undress\u2019 Porn Sites Sued in California Court",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/245025/deepfake-ai-undress-porn-sites-sued-in-california-court",
+        "SOURCE_ID": 44,
+        "BODY": "The San Francisco City Attorney is going after 18 websites and apps for facilitating \u201csexual abuse.\u201d",
+        "KEYWORDS": "Artificial Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723772916,
+        "UPDATED_ON": 1723772916,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32467210,
+        "GUID": "https://cointelegraph.com/news/imf-crypto-miner-ai-electricity-tax-carbon-emissions",
+        "PUBLISHED_ON": 1723772648,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "IMF execs float raising crypto mining electricity prices by 85%",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/imf-crypto-miner-ai-electricity-tax-carbon-emissions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "A tax on the energy used by crypto miners could cut emissions by 100 million tons a year, equal to Belgium\u2019s emissions, say two IMF executives.",
+        "KEYWORDS": "tax|taxes|crypto mining|imf|policy|energy consumption|climate change|carbon emissions|carbon tax",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723772906,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32466805,
+        "GUID": "https://www.newsbtc.com/?p=635822",
+        "PUBLISHED_ON": 1723771853,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "XRP Price Prediction: Analyst Says God Candle Will Send Price To $57",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/xrp/xrp-price-prediction-57/",
+        "SOURCE_ID": 21,
+        "BODY": "Crypto analyst Amonyx has laid an ultra bullish price prediction for the XRP price, predicting that the crypto token could reach double digits at some point. This comes amid XRP\u2019s continued underperformance despite the conclusion of the case between Ripple and the US Securities and Exchange Commission (SEC). Massive God Candle To Send XRP Price To $57 Crypto analyst Amonyx mentioned in an X (formerly Twitter) post that a massive God candle was loading, which would send XRP\u2019s price to $57. Based on the chart that the analyst shared, the crypto token will rise to this price level sometime next year, possibly at the peak of this market cycle. Related Reading: Crypto Analyst Reveals What Could Drive The Bitcoin Price To $48,000 The analyst failed to provide insights into what could cause XRP to reach such an ambitious price target. However, a more recent X post from the analysts suggests that the analyst believes that the potential launch of a Spot XRP ETF could allow the crypto token to reach such unprecedented heights. A Spot XRP ETF is a catalyst that other crypto analysts, like Common Sense Crypto, have also alluded to explain why XRP\u2019s price could even reach three digits. An XRP ETF will undoubtedly cause new money to flow into the XRP ecosystem, leading to a price surge. However, it remains uncertain that such a fund can push XRP to such lofty heights. The likelihood of a Spot XRP ETF launching looks higher following the recent conclusion of the case between Ripple and the SEC. However, members of the XRP community will likely be cautious about getting their hopes too high about the launch of such a fund and the impact it could have on XRP\u2019s price, especially having seen how the crypto token has performed since the lawsuit ended. The conclusion of the case between Ripple and the SEC was projected to be a catalyst that could send XRP to as high as $1 in the short term. However, XRP has shown no signs of reaching that price mark anytime soon, as it failed to break above the $0.6 resistance even after Judge Analisa Torres\u2019 recent ruling. XRP\u2019s Bullish Breakout Will Send Price To $263 Crypto analyst Javon Marks has offered a more bullish price prediction for XRP, stating that a bullish breakout could send the crypto token to $263 based on the Full Logarithmic Follow-Through indicator. Related Reading: Private Investors Kicked Out Of Top Bitcoin Holder List, Here Are The Stats The analyst added that this bullish breakout is more than possible, noting that XRP is nearing the converging point of a near \u201c7-year consolidation/pattern development.\u201d He added that the crypto token has also displayed multiple bullish signals, suggesting that this bullish breakout could happen at some point. At the time of writing, XRP is trading at around $0.56, down over 2% in the last 24 hours, according to data from CoinMarketCap. Featured image created with Dall.E, chart from Tradingview.com",
+        "KEYWORDS": "XRP|Ripple|ripple news|xrp|xrp news|XRP Price|XRPUSD|xrpusdt",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723771911,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32468040,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=20100",
+        "PUBLISHED_ON": 1723771620,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Pepe the Wizard Solana Memecoin Will Rally Over 19,000% Before Exchange Listings, As SHIB and Dogecoin Lag",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/pepe-the-wizard-solana-memecoin-will-rally-over-19000-before-exchange-listings-as-shib-and-dogecoin-lag/",
+        "SOURCE_ID": 95,
+        "BODY": "Pepe the Wizard could turn early investors into multi-millionaires, like Shiba Inu (SHIB) and Dogecoin (DOGE) did. Pepe the Wizard (PEPEWIZZ), a new Solana memecoin that was launched recently, is poised to explode over 19,000% in price in the coming days. This is because PEPEWIZZ is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and drive its price up. Currently, Pepe the Wizard can only be purchased via Solana decentralized exchanges, like Jup.ag and Raydium.io, and early",
+        "KEYWORDS": "Blockchain News|Crypto News Today",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723774833,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497668,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32466914,
+        "GUID": "https://www.bloomberg.com/news/articles/2024-08-16/binance-restarts-india-business-after-getting-local-registration",
+        "PUBLISHED_ON": 1723771336,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/103/32466914.jpeg",
+        "TITLE": "Binance Restarts India Business After Getting Local Registration",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.bloomberg.com/news/articles/2024-08-16/binance-restarts-india-business-after-getting-local-registration",
+        "SOURCE_ID": 103,
+        "BODY": "Binance and other global crypto exchanges have begun restarting operations in India, which banished them late last year for not having registered with authorities.",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723772097,
+        "UPDATED_ON": 1723772097,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 103,
+            "SOURCE_KEY": "bloomberg_crypto_",
+            "NAME": "Bloomberg (Crypto)",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/103/default.png",
+            "URL": "https://feeds.bloomberg.com/crypto/news.rss?ageHours=10000000",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1365724800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497675,
+            "CREATED_ON": 1721308309,
+            "UPDATED_ON": 1721308597
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32466307,
+        "GUID": "https://en.coinotag.com/xrp-price-analysis-bearish-trends-signal-potential-bounce-from-0-46-0-5-range/",
+        "PUBLISHED_ON": 1723770594,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/32466307.jpeg",
+        "TITLE": "XRP Price Analysis: Bearish Trends Signal Potential Bounce from $0.46-$0.5 Range",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/xrp-price-analysis-bearish-trends-signal-potential-bounce-from-0-46-0-5-range/",
+        "SOURCE_ID": 77,
+        "BODY": "Ripple (XRP) recently struggled to reclaim its $0.585 support zone, indicating potential further declines. Following Bitcoin\u2019s descent below the $60,000 mark, the broader altcoin market, including XRP, has faced downward The post XRP Price Analysis: Bearish Trends Signal Potential Bounce from $0.46-$0.5 Range appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "Analysis|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723770656,
+        "UPDATED_ON": 1723770656,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32466080,
+        "GUID": "https://cryptodaily.co.uk/2024/08/pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth",
+        "PUBLISHED_ON": 1723770025,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/75/32466080.jpeg",
+        "TITLE": "Pichi Finance Launches PCH Token on Gate.io and MEXC, Boosts Ecosystem Growth",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptodaily.co.uk/2024/08/pichi-finance-launches-pch-token-on-gateio-and-mexc-boosts-ecosystem-growth",
+        "SOURCE_ID": 75,
+        "BODY": "Pichi Finance Launches PCH Token on Gate.io and MEXC, Boosts Ecosystem Growth",
+        "KEYWORDS": "More News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723770081,
+        "UPDATED_ON": 1724763841,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 75,
+            "SOURCE_KEY": "cryptodaily",
+            "NAME": "Crypto Daily",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/75/default.png",
+            "URL": "https://cryptodaily.co.uk/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1685543991,
+            "UPDATED_ON": 1685544026
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32466068,
+        "GUID": "https://ambcrypto.com/?p=414613",
+        "PUBLISHED_ON": 1723770023,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "XRP sets bearish tone: Should you short at THIS level?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/xrp-sets-bearish-tone-should-you-short-at-this-level/",
+        "SOURCE_ID": 32,
+        "BODY": "The drop below the mid-range level to $0.585 meant that XRP's sentiment was bearish once again.",
+        "KEYWORDS": "Altcoin|Analysis|HideCryptopanic|News|News 1|No Homepage|Ripple|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723770070,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497670,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465978,
+        "GUID": "https://decrypt.co/?p=244984",
+        "PUBLISHED_ON": 1723769711,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/32465978.jpeg",
+        "TITLE": "Can Grok-2 Beat ChatGPT and Claude in Writing and Coding?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/244984/grok-2-ai-chatbot-comparison-gpt-claude",
+        "SOURCE_ID": 44,
+        "BODY": "In our latest chatbot challenge, we put the latest Grok release from AI to the test against leading LLMs from OpenAI and Anthropic.",
+        "KEYWORDS": "Artificial Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723769898,
+        "UPDATED_ON": 1723769899,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465390,
+        "GUID": "https://en.coinotag.com/solana-sol-defends-crucial-support-as-defi-activity-surges-and-tvl-climbs-by-1-billion/",
+        "PUBLISHED_ON": 1723768436,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/32465390.jpeg",
+        "TITLE": "Solana (SOL) Defends Crucial Support as DeFi Activity Surges and TVL Climbs by $1 Billion",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/solana-sol-defends-crucial-support-as-defi-activity-surges-and-tvl-climbs-by-1-billion/",
+        "SOURCE_ID": 77,
+        "BODY": "The cryptocurrency market demonstrated notable volatility on 15 August, impacting Solana (SOL) among other altcoins. Solana\u2019s DeFi activities surged, marking a significant increase in Total Value Locked (TVL) since early The post Solana (SOL) Defends Crucial Support as DeFi Activity Surges and TVL Climbs by $1 Billion appeared first on COINOTAG NEWS .",
+        "KEYWORDS": "News|SOL",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723768465,
+        "UPDATED_ON": 1723768466,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465357,
+        "GUID": "https://www.cryptopolitan.com/?p=569027",
+        "PUBLISHED_ON": 1723768321,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32465357.jpeg",
+        "TITLE": "US reporter busted for creating fake quotes and stories using AI",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/us-reporter-busted-for-ai-fake-quotes/",
+        "SOURCE_ID": 43,
+        "BODY": "An American news reporter is in trouble for using AI to generate fake quotes in recent stories. Wyoming-based Aaron Pelczar, who is new to the journalism trade, published several suspiciously structured stories, prompting industry seniors to scrutinize the news articles. The matter came to light following an analysis of stories published by Cody Enterprise, where",
+        "KEYWORDS": "AI|ChatGPT|Cody Enterprise|Powell Tribune|US",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723768347,
+        "UPDATED_ON": 1723793827,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465315,
+        "GUID": "https://news.bitcoin.com/?p=666263&preview=true&preview_id=666263",
+        "PUBLISHED_ON": 1723768225,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/32465315.jpeg",
+        "TITLE": "Senate Majority Leader: Bipartisan Crypto Legislation Could Pass in 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/senate-majority-leader-bipartisan-crypto-legislation-could-pass-in-2024/",
+        "SOURCE_ID": 14,
+        "BODY": "Senate Majority Leader Chuck Schumer is optimistic about passing bipartisan crypto legislation by year\u2019s end, stressing the importance of collaboration to keep the U.S. at the forefront of innovation. At the \u201cCrypto4Harris\u201d event supporting Vice President Kamala Harris\u2019 campaign, Schumer emphasized the inevitability of cryptocurrency and the need for well-crafted legislation. Schumer Optimistic About Bipartisan",
+        "KEYWORDS": "Regulation|Bipartisan|campaign|Chuck Schumer|Congress|Crypto|Cryptocurrency|Debbie Stabenow|Digital Assets|Innovation|Kamala Harris|Kristen Gillibrand|Legislation|Majority Leader|Senate",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723768315,
+        "UPDATED_ON": 1723768316,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465551,
+        "GUID": "https://u.today/xrp-on-verge-whats-happening-solana-sol-on-major-support-shiba-inus-shib-anemic-performance",
+        "PUBLISHED_ON": 1723768200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/32465551.jpeg",
+        "TITLE": "XRP Is On Verge: What's Happening? Solana (SOL) On Major Support, Shiba Inu (SHIB) Anemic Performance Continues",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/xrp-on-verge-whats-happening-solana-sol-on-major-support-shiba-inus-shib-anemic-performance",
+        "SOURCE_ID": 64,
+        "BODY": "Market seeing substantial drop in activity and volume, which is not best sign for us",
+        "KEYWORDS": "XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723768886,
+        "UPDATED_ON": 1723768887,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497633,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465157,
+        "GUID": "https://www.cryptopolitan.com/?p=569060",
+        "PUBLISHED_ON": 1723767893,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32465157.jpeg",
+        "TITLE": "Sony reveals August PlayStation Plus Extra and Premium game lineup",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/sony-reveals-august-playstation-plus-lineup/",
+        "SOURCE_ID": 43,
+        "BODY": "Sony announced the August 2024 PlayStation Plus Extra and Premium game lineup. The lineup includes fifteen games that will be released on August 20. The catalog is centered around TimeSpillters and Sword Art online franchises.",
+        "KEYWORDS": "Gaming|PlayStation 4|PlayStation 5|Sony|The Witcher|Timesplitters|Ubisoft",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723767899,
+        "UPDATED_ON": 1723767900,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465124,
+        "GUID": "https://www.cryptopolitan.com/?p=569036",
+        "PUBLISHED_ON": 1723767686,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32465124.jpeg",
+        "TITLE": "NBA 2K25 unveils WNBA Angel Reese and Caitlin Clark models",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/nba-2k25-unveils-wnba-models/",
+        "SOURCE_ID": 43,
+        "BODY": "NBA 2K shared the first glimpse of the anticipated basketball game,NBA 2K25, which is scheduled for official launch on September 6. The hints introduced images of Chicago Sky\u2019s rookie Angel Reese and Indiana Fever\u2019s rookie Caitlin Clark, who will debut as playable characters in the game.",
+        "KEYWORDS": "Gaming|FIBA|NBA 2K25|Olympics|WNBA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723767779,
+        "UPDATED_ON": 1723767780,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32464920,
+        "GUID": "https://www.cryptopolitan.com/?p=569005",
+        "PUBLISHED_ON": 1723767267,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32464920.jpeg",
+        "TITLE": "NEAR\u2019s Stablecoin Market Cap Soars 717% over the last 6 months",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/nears-stablecoin-market-cap-soars-717/",
+        "SOURCE_ID": 43,
+        "BODY": "NEAR\u2019s stablecoin market cap ended Q2 2024 at over $56 million, up 164% QoQ and 717% over six months. USDC drove this increase.",
+        "KEYWORDS": "News|NEAR|USDC|USDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723767327,
+        "UPDATED_ON": 1723767327,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 89,
+                "NAME": "NEAR",
+                "CATEGORY": "NEAR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 100,
+                "NAME": "USDC",
+                "CATEGORY": "USDC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32464768,
+        "GUID": "https://www.cryptopolitan.com/?p=569033",
+        "PUBLISHED_ON": 1723766823,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/32464768.jpeg",
+        "TITLE": "Google expands AI Overviews to six new countries",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/google-expands-ai-overviews-to-six-countries/",
+        "SOURCE_ID": 43,
+        "BODY": "Google\u2019s parent company, Alphabet, announced on Thursday that it is expanding its AI-generated summaries feature, known as AI Overviews, to six additional countries. This follows a disastrous campaign earlier this year where the feature was subjected to a lot of criticism owing to the fact that it was inaccurate. Google recently introduced the AI Overviews,",
+        "KEYWORDS": "AI|Google",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723766919,
+        "UPDATED_ON": 1723766919,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32465063,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=20096",
+        "PUBLISHED_ON": 1723766460,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Solana Memecoin Trump Loves Elon Will Rally 19,000% Before Exchange Listing, as SHIB and DOGE Lag",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/solana-memecoin-trump-loves-elon-will-rally-19000-before-exchange-listing-as-shib-and-doge-lag/",
+        "SOURCE_ID": 95,
+        "BODY": "Trump Loves Elon could turn early investors into multi-millionaires, like Shiba Inu (SHIB) and Dogecoin (DOGE) did. Trump Loves Elon (TRUMPELO), a new Solana memecoin that was launched recently, is poised to explode over 17,000% in price in the coming days. This is because TRUMPELO is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and drive its price up. Currently, Trump Loves Elon can only be purchased via Solana decentralized exchanges, like Jup.ag and Raydium.io, and early",
+        "KEYWORDS": "Blockchain News|Crypto News Today",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723767637,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497668,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32464598,
+        "GUID": "https://dailyhodl.com/?p=298750",
+        "PUBLISHED_ON": 1723766452,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Crypto Analyst Says \u2018Mother of All Squeezes\u2019 Incoming for Altcoin That\u2019s Currently Outperforming Bitcoin",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/08/15/crypto-analyst-says-mother-of-all-squeezes-incoming-for-altcoin-thats-currently-outperforming-bitcoin/",
+        "SOURCE_ID": 37,
+        "BODY": "One decentralized exchange (DEX) altcoin is on the verge of the \u201cmother of all squeezes,\u201d according to a popular crypto analyst. The pseudonymous trader known as The Crypto Dog tells his 810,100 followers on the social media platform X that he\u2019s bullish on the native token of GMX, a DEX that operates on the Arbitrum The post Crypto Analyst Says \u2018Mother of All Squeezes\u2019 Incoming for Altcoin That\u2019s Currently Outperforming Bitcoin appeared first on The Daily Hodl .",
+        "KEYWORDS": "Bitcoin|BTC|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723766597,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 71,
+                "NAME": "ARB",
+                "CATEGORY": "ARB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 32464600,
+        "GUID": "https://www.newsbtc.com/?p=635812",
+        "PUBLISHED_ON": 1723766445,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Crucial Bullish Signal For Bitcoin Flashes For First Time Since 2023, Analyst Forecasts Major Rally",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/crucial-bullish-signal-for-bitcoin-flashes-for-first-time-since-2023-analyst-forecasts-major-rally/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin (BTC) is showing strong signs of an imminent price surge, according to top market analysts, who point to a confluence of bullish factors in the cryptocurrency\u2019s favor. However, after hitting a 6-month low of $49,000 on August 5, BTC has hovered between $58,000 and $60,500 for the past week. However, the dip below all-time highs of $73,7000 reached in March of this year may be short-lived, as evidence mounts that the market\u2019s largest digital asset is poised for a major breakout. 2-3X Bitcoin Rally Ahead? Technical analyst Jamie Coutts highlighted the \u201cfirst bullish regime signal\u201d for his \u201ccomposite global liquidity momentum model\u201d since November 2023, which could lead to massive gains ahead for the largest cryptocurrency on the market. In a recent social media post on X (formerly Twitter), Coutts noted that during the previous bullish signal, Bitcoin rose 75% from November 2023 to April 2024 before the trend reversed, and BTC fell 25% from its all-time highs earlier this month. Related Reading: Tron Price Outshines Bitcoin: Can TRX Keep Momentum and Rise? According to Coutts, driving the Bullish signal is a surge in global liquidity, with the Bank of Japan and People\u2019s Bank of China adding $400 billion and $97 billion to their balance sheets over the past month. Coupled with a sharp decline in the US dollar, Coutts believes this coordinated central bank action, likely with the Federal Reserve\u2019s (Fed) consent, is laying the groundwork for Bitcoin\u2019s next leg up. \u201cFor BTC to meet this target, the DXY must be well below 101, prompted by ongoing central bank injections. This would push global M2 well over $120T this cycle,\u201d Coutts projected, estimating Bitcoin could rally 2-3x from current levels. Comparing previous market cycles such as 2017, when BTC rallied 19x and 6x to 2020, Coutts claims that he estimates another 2-3 times increase, which would more than double the current high of $73,7000, positioning the Bitcoin price with an eye on the $177,000 mark. Growing \u2018HODL\u2019 Trend Adding to the Bullish sentiment, crypto analyst Ali Martinez has observed that Bitcoin investors shift from distribution to accumulation. Over the past three months, nearly 300,000 BTC have been added to long-term holdings, a sign of growing conviction among HODLers. Currently, the largest cryptocurrency on the market is trading at $59,330, up just 0.6% in the last 24 hours, after hitting a low of $57,700 early Thursday. Related Reading: Solana At A Crux: Will SOL Crash To $120 Accelerated By These Factors? What remains to be seen is whether macroeconomic conditions will fuel another push higher for overall crypto market prices and whether BTC bulls can capitalize on this development, attempt to break above higher resistance levels, and retest BTC\u2019s main obstacle at $70,000. Featured image from DALL-E, chart from TradingView.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin chart|Bitcoin news|bitcoin price|btc|btc price|btcusd|BTCUSDT|crypto|crypto news|cryptocurrency",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1723766600,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            }
+        ]
+    }
+]

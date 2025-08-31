@@ -1,0 +1,326 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 35263388,
+        "GUID": "https://news.bitcoin.com/?p=680894&preview=true&preview_id=680894",
+        "PUBLISHED_ON": 1730161859,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/35263388.jpeg",
+        "TITLE": "Blackrock to Vote on Microsoft\u2019s Bitcoin Move \u2014 BTC Treasury Strategy in Focus",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/blackrock-to-vote-on-microsofts-bitcoin-move-btc-treasury-strategy-in-focus/",
+        "SOURCE_ID": 14,
+        "BODY": "Blackrock\u2019s significant stake in Microsoft could sway the tech giant\u2019s potential decision on adding bitcoin to its corporate reserves, signaling a shift in mainstream crypto adoption. Blackrock\u2019s Stake Fuels Speculation Over Microsoft\u2019s Bitcoin Future Speculation emerged last week around Microsoft\u2019s upcoming Dec. 10 shareholder meeting, following a U.S. Securities and Exchange Commission (SEC) filing that",
+        "KEYWORDS": "Featured|Bitcoin|Blackrock|BTC|Microsoft|Treasury",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1730161943,
+        "UPDATED_ON": 1730161943,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 35262580,
+        "GUID": "https://dailyhodl.com/?p=307077",
+        "PUBLISHED_ON": 1730160022,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Whales Abruptly Load Up on Ethereum As Crypto Markets Flash Signs of Imminent Bounce: Santiment",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/10/28/whales-abruptly-load-up-on-ethereum-as-crypto-markets-flash-signs-of-imminent-bounce-santiment/",
+        "SOURCE_ID": 37,
+        "BODY": "Market intelligence firm Santiment reports that deep-pocketed crypto investors are accumulating Ethereum (ETH) and that a bounce for digital asset markets could be near. In a new post on the social media platform X, Santiment says that the activity level of ETH whales has spiked to a six-week high, an encouraging sign that the top The post Whales Abruptly Load Up on Ethereum As Crypto Markets Flash Signs of Imminent Bounce: Santiment appeared first on The Daily Hodl .",
+        "KEYWORDS": "Ethereum|Trading|Crypto|crypto whales|ETH|FUD|News|Santiment|trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1730160101,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 35262611,
+        "GUID": "https://ambcrypto.com/?p=437525",
+        "PUBLISHED_ON": 1730160020,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Solana whales scoop up $35M in SOL: What\u2019s behind their move?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/solana-whales-scoop-up-35m-in-sol-whats-behind-their-move/",
+        "SOURCE_ID": 32,
+        "BODY": "Whales purchased 202,400 SOL worth $35 million from centralized exchanges (CEXs), including Binance and Kraken.",
+        "KEYWORDS": "Altcoin|News|News 1|Social|Solana|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1730160124,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 35263424,
+        "GUID": "https://timestabloid.com/?p=48584",
+        "PUBLISHED_ON": 1730160019,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "PropiChain\u2019s Token Presale Turns Heads in Real Estate with its NFT and Crypto AI Features, Here\u2019s What We Know",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/propichains-token-presale-turns-heads-in-real-estate-with-its-nft/",
+        "SOURCE_ID": 67,
+        "BODY": "Everybody wishes to own properties worldwide, but financial, legal, and geographical constraints, among other things, significantly discourage this. With the emergence of PropiChain\u2019s token presale, the real estate scene is on the verge of landmark change. This real-world asset NFT marketplace promises to break common barriers, give everyone equal access, and assist investors in the The post PropiChain\u2019s Token Presale Turns Heads in Real Estate with its NFT and Crypto AI Features, Here\u2019s What We Know appeared first on Times Tabloid .",
+        "KEYWORDS": "Finance",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1730161963,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497646,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 35262586,
+        "GUID": "https://www.newsbtc.com/?p=650252",
+        "PUBLISHED_ON": 1730160003,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "\u201cTime To Get Ready For Another Bull Run,\u201d Bitcoin Analyst Says\u2014 Here\u2019s Why",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/ready-another-bull-run-bitcoin-analyst-heres-why/",
+        "SOURCE_ID": 21,
+        "BODY": "An analyst has explained why it could be the time to get ready for a new Bitcoin bull run, based on the pattern developing in this on-chain metric. Bitcoin US To The Rest Reserve Ratio Has Seen A Reversal Recently In a CryptoQuant Quicktake post, an analyst discussed the recent trend in the BTC US to The Rest Reserve Ratio. This indicator tells us, as its name suggests, the ratio between the total Bitcoin reserves of the US-based centralized platforms and that of the global ones. Platforms here refer to not just the exchanges, but also other entities like banks and funds. When the value of this metric is rising, it means the asset is currently moving from offshore platforms to American ones. Such a trend can be a sign of demand from the US-based investors. On the other hand, the indicator going down suggests the foreign platforms have higher demand for BTC right now as the American exchanges are losing dominance to them. Related Reading: Bitcoin Bull Run Not Over Yet? This Ratio Has Just Seen A Golden Cross Now, here is a chart that shows the trend in the 100-day Exponential Moving Average (EMA) of the Bitcoin US to The Reserve Ratio over the past year and a half: As displayed in the above graph, the 100-day EMA Bitcoin US to The Rest Reserve Ratio had been declining earlier in the year, but during the past couple of months, its value has bottomed out and shown a reversal to the upside. This would mean that a transfer of BTC is now occurring from global platforms to the US-based ones. In the chart, the quant has marked the last instance of the indicator displaying this trend. It would appear that the previous turnaround in the metric had occurred in the last quarter of 2023 and had accompanied a BTC rally that would eventually take the asset to a new all-time high (ATH). The sharpest part of this increase in the indicator had come in the first quarter of 2024. The reason behind this acceleration had been the introduction of the spot exchange-traded funds (ETFs) in the US, which had quickly gained popularity among the investors. Related Reading: Dogecoin Surges 16%, But Here\u2019s What DOGE \u2018Risk Indicator\u2019 Says About Rally From the graph, it\u2019s also visible, though, that a while after the price had reached the ATH, the metric had topped out and witnessed a reversal in direction. Thus, the spot ETFs couldn\u2019t keep up the same level of interest. The analyst notes that BTC\u2019s sustained consolidation this year can be traced back to this decrease in the reserve of the US-based platforms. Since the indicator has once again shown a turnaround recently, it\u2019s possible that Bitcoin could see the return of bullish momentum, if the previous pattern is to go by. BTC Price Following a 2% jump during the last 24 hours, Bitcoin has returned back to the $68,700 level. Featured image from Dall-E, CryptoQuant.com, chart from TradingView.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|bitcoin bull run|Bitcoin Bullish|bitcoin exchanges|Bitcoin US Exchanges|btc|BTCUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1730160103,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            }
+        ]
+    }
+]

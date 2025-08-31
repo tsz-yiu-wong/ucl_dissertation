@@ -1,0 +1,1364 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 44350338,
+        "GUID": "https://en.coinotag.com/bitcoin-surpasses-103000-amid-growing-optimism-for-rate-cuts-and-institutional-demand/",
+        "PUBLISHED_ON": 1746752213,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44350338.jpeg",
+        "TITLE": "Bitcoin Surpasses $103,000 Amid Growing Optimism for Rate Cuts and Institutional Demand",
+        "SUBTITLE": null,
+        "AUTHORS": "Marisol Navaro",
+        "URL": "https://en.coinotag.com/bitcoin-surpasses-103000-amid-growing-optimism-for-rate-cuts-and-institutional-demand/",
+        "SOURCE_ID": 77,
+        "BODY": "Bitcoin has surged past $103,000 amid growing optimism about potential Federal Reserve interest rate cuts and signs of institutional interest. As markets reacted positively to easing trade tensions, Bitcoin\u2019s upward",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746752253,
+        "UPDATED_ON": 1746752254,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44350235,
+        "GUID": "https://decrypt.co/?p=318680",
+        "PUBLISHED_ON": 1746752000,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/44350235.jpeg",
+        "TITLE": "Why is Bitcoin's Price Rising Today?",
+        "SUBTITLE": null,
+        "AUTHORS": "Sebastian Sinclair",
+        "URL": "https://decrypt.co/318680/why-bitcoins-price-rising-today",
+        "SOURCE_ID": 44,
+        "BODY": "Bitcoin surged past $103,000 as traders bet on Fed rate cuts, welcomed signs of institutional inflows, and reacted to easing trade tensions.",
+        "KEYWORDS": "|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746752108,
+        "UPDATED_ON": 1746752109,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497529,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44350202,
+        "GUID": "https://en.coinotag.com/breakingnews/ancient-btc-whale-transfers-1079-btc-to-gemini-after-7489-profit-surge-post-100k-break/",
+        "PUBLISHED_ON": 1746751886,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44350202.jpeg",
+        "TITLE": "Ancient BTC Whale Transfers 1,079 BTC to Gemini After 7489% Profit Surge Post $100K Break",
+        "SUBTITLE": null,
+        "AUTHORS": "Sheila Belson",
+        "URL": "https://en.coinotag.com/breakingnews/ancient-btc-whale-transfers-1079-btc-to-gemini-after-7489-profit-surge-post-100k-break/",
+        "SOURCE_ID": 77,
+        "BODY": "On May 9th, COINOTAG reported significant movements in the **Bitcoin** market, spotlighting an ancient whale address that has recently transferred a substantial amount of **BTC**. According to insights from on-chain",
+        "KEYWORDS": "BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746752033,
+        "UPDATED_ON": 1746752034,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44350139,
+        "GUID": "https://bitcoinworld.co.in/?p=158685",
+        "PUBLISHED_ON": 1746751835,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Revolutionary Superstate Platform Brings US Blockchain Stocks to Solana",
+        "SUBTITLE": null,
+        "AUTHORS": "Editorial Team",
+        "URL": "https://bitcoinworld.co.in/superstate-launches-blockchain-stocks/",
+        "SOURCE_ID": 82,
+        "BODY": "Get ready for a potential shift in how we think about traditional finance and digital assets! A major development is unfolding that could bridge the gap between Wall Street and the blockchain world. Superstate, the innovative company founded by Compound founder Robert Leshner, is making waves with its new platform designed to allow trading of U.S. SEC-registered stocks directly on the blockchain. This is a significant step towards integrating traditional financial instruments with the efficiency and transparency of distributed ledger technology, specifically starting with the high-performance Solana network. What is Superstate\u2019s \u201cOpening Bell\u201d Platform? Superstate\u2019s new initiative is called \u201cOpening Bell,\u201d a fitting name that evokes the start of the trading day. The core idea behind this platform is straightforward yet powerful: enable companies to issue their public shares not just on traditional stock exchanges, but also as digital assets directly on a blockchain. This means that the ownership and transfer of these blockchain stocks could potentially be managed on-chain, offering new possibilities for accessibility and efficiency. Here are some key aspects of the Opening Bell platform: Direct On-Chain Issuance: Companies can issue their shares as digital tokens. SEC-Registered Securities: Focus is on shares already registered with the U.S. Securities and Exchange Commission, aiming for regulatory compliance. Initial Blockchain: Launching first on the Solana blockchain, known for its speed and low transaction costs. Target Audience: Designed for both retail and institutional investors. This move represents a significant expansion for Superstate, which initially focused on tokenizing traditional investment funds. By moving into programmable equities, they are tackling a much larger and potentially more impactful market segment. The Vision of Robert Leshner and Superstate The driving force behind Superstate is Robert Leshner , a well-known figure in the DeFi space as the founder of Compound Protocol. His vision for Superstate appears to be centered around bringing the benefits of blockchain technology \u2013 such as efficiency, transparency, and programmability \u2013 to traditional financial assets. Tokenizing funds was a logical first step, but moving to public company shares is a bold leap that could redefine how securities are issued, owned, and traded. Leshner and Superstate believe that putting shares on the blockchain can unlock new capabilities: Potentially faster settlement times compared to traditional T+2 cycles. Increased transparency of ownership records. The ability to program compliance rules directly into the digital asset. Greater accessibility for a wider range of investors globally. This aligns with a broader trend in the financial world exploring the potential of tokenization for various asset classes, from real estate to fine art and now, public equities. Why Solana for Tokenized Equities? Superstate\u2019s choice to start with Solana for its Opening Bell platform is noteworthy. Solana is a high-performance blockchain known for its speed and scalability, capable of handling a large volume of transactions quickly and cheaply. These characteristics are crucial for a trading platform that aims to handle potentially millions of securities transactions. Using Solana could offer several advantages for trading tokenized equities : Speed: Transactions can settle in seconds, far faster than traditional systems. Cost: Transaction fees (gas fees) on Solana are typically very low, making frequent trading more economical. Scalability: The network is designed to handle high throughput, essential for market activity. Developer Ecosystem: Solana has a growing ecosystem of developers building financial applications. While other blockchains are also exploring asset tokenization, Solana\u2019s technical architecture makes it a compelling choice for a high-frequency application like a stock trading platform. Who is the First Company to Join? The first company slated to utilize Superstate\u2019s Opening Bell platform is Canadian firm SOL Strategies. This partnership is set to be a real-world test case for trading SEC-registered shares on the blockchain. Key details about this first step: Company: SOL Strategies (a Canadian firm). Asset: Their public shares. Target Blockchain: Solana. Timeline: Expected to begin trading this summer. Crucial Hurdle: This is all pending regulatory approval, highlighting the ongoing need for clear guidelines in this emerging space. The success of this initial launch with SOL Strategies will be closely watched as it could pave the way for other companies to consider issuing their shares on the blockchain. What Are Tokenized Equities and Why Do They Matter? Tokenized equities are essentially digital representations of traditional stock shares on a blockchain. Each token represents ownership of a specific share in a company. This process of tokenization transforms the traditional stock certificate or electronic record into a programmable digital asset. The significance lies in the potential benefits they could bring: Increased Liquidity: Potentially easier to trade globally, 24/7. Fractional Ownership: Easier to buy and sell fractions of expensive shares. Programmability: Corporate actions (like dividends or voting rights) could potentially be automated using smart contracts. Reduced Costs: Streamlining intermediaries could lower transaction costs. Enhanced Transparency: Ownership history is recorded on an immutable ledger. While challenges remain, particularly around regulation, compliance, and integration with existing financial infrastructure, the promise of tokenized equities is substantial for modernizing capital markets. Challenges and the Path Forward Launching a platform for trading SEC-registered securities on a blockchain is not without its hurdles. The primary challenge mentioned in the announcement is regulatory approval. Navigating the complex landscape of securities regulation while utilizing novel blockchain technology requires careful consideration and collaboration with regulatory bodies like the SEC. Other potential challenges include: Ensuring robust security measures for digital assets. Developing infrastructure for clearing and settlement in a blockchain environment. Educating investors and market participants about this new paradigm. Achieving widespread adoption among companies and investors. Superstate\u2019s approach of starting with SEC-registered shares suggests a focus on working within existing regulatory frameworks, which is a crucial step towards broader acceptance and adoption. Concluding Thoughts: A Glimpse into the Future? Superstate\u2019s launch of Opening Bell marks a significant milestone in the convergence of traditional finance and blockchain technology. By enabling the issuance and trading of U.S. SEC-registered public shares on networks like Solana, Robert Leshner and his team are pushing the boundaries of what\u2019s possible with tokenized equities . While regulatory approval and market adoption will be key factors determining its ultimate success, this initiative offers a compelling glimpse into a future where traditional assets are seamlessly integrated with the efficiency, transparency, and programmability of the blockchain. The potential implications for capital markets, from increased accessibility to potentially lower costs, are vast and worth watching closely as the first trades commence this summer. To learn more about the latest crypto market trends, explore our article on key developments shaping blockchain adoption and institutional interest.",
+        "KEYWORDS": "Crypto News|BLOCKCHAIN|Solana|Stocks|superstate|Tokenization",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751915,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497564,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44350048,
+        "GUID": "https://www.cryptopolitan.com/?p=723529",
+        "PUBLISHED_ON": 1746751683,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/44350048.jpeg",
+        "TITLE": "Coinbase Q1 revenue falls 10%, misses estimates amid a slump in trading activity",
+        "SUBTITLE": null,
+        "AUTHORS": "Nellius Irene",
+        "URL": "https://www.cryptopolitan.com/coinbase-q1-revenue-falls-10/",
+        "SOURCE_ID": 43,
+        "BODY": "Coinbase, the largest publicly traded cryptocurrency exchange in the U.S., reported a 10% drop in first-quarter revenue, missing Wall Street expectations. The company blamed the dip on reduced trading activity despite a broad recovery in the crypto market. The total revenue in the quarter was about $2.03 billion, below analysts\u2019 estimated $2.2 billion, a 10% decline from the previous quarter . The price of Bitcoin climbed to nearly $100,000 during the quarter, but the rally did not prompt enough user activity to lift trading revenue. As a result, transaction revenue declined, settling at $1.26 billion below the estimated $1.33 billion. Historically, this core segment was the company\u2019s bread and butter\u2014it underperformed as retail investors remained cautious and institutional activity slowed. However, Coinbase managed to rack up points in its stablecoin sector , with revenue rising 32% Q/Q and the average USDC balance across its products jumping 49% Q/Q to $12 billion. Total revenue rose to $2.03 billion from $1.64 billion a year earlier. That still missed analysts\u2019 expectations of $2.1 billion, according to data compiled by LSEG. The company earned an adjusted net income of $526.6 million, or $1.94 per share, for the three months ended March 31, compared with $679.2 million, or $2.53 per share, a year earlier. Higher expenses drive down Coinbase earnings The earnings report also disclosed that operating expenses spiked\u200251% year-over-year to $1.3 billion. The spike was fueled mainly by increased marketing expenses and write-downs related to crypto assets held for operational use. The higher outlays weighed heavily on profits. Coinbase recorded an adjusted net income of $526.6 million, or $1.94 a share, well below $679.2 million, or $2.53 a share, in the same quarter last year. The company said that macroeconomic uncertainty and reduced trading demand were among the factors that had affected user engagement. However, market watchers also attributed broader risk-off sentiment to U.S. policy uncertainty, which likely kept retail and institutional investors on the sidelines. Shares of Coinbase dropped about 3% in after-hours trading after the report. Coinbase expands into Derivatives with $2.9B Deribit buyout In a series of ambitious moves intended to diversify itself and hold on to more of the growth in cryptocurrency-related derivatives trading, Coinbase also said that it had signed an agreement to acquire Deribit, one of the world\u2019s largest cryptocurrency options exchanges, for $2.9 billion. The deal, made up of $700 million in cash and 11 million shares of Coinbase stock, is a major foray into the crypto options universe. Deribit, which is headquartered in Dubai, saw more than $1 trillion in derivatives trading volume on its platform last year. This acquisition aims to position Coinbase as a global crypto derivatives market leader, which is increasingly becoming a key growth area for digital asset platforms. The chief executive of Coinbase, Brian Armstrong, said the shift was part of the company\u2019s yearning to develop, over the long term, into a one-stop financial hub for the crypto economy. The purchase of Deribit is expected to close later this year, pending regulatory approvals. The deal comes amid U.S. President Donald Trump\u2019s vocal support for digital assets and his promise to make America the global hub for cryptocurrency. Riding a wave of regulatory optimism, several crypto firms are actively striking major deals to expand their reach. Just last month, Ripple acquired multi-asset prime broker Hidden Road for $1.25 billion\u2014one of the largest acquisitions in the company\u2019s history. Cryptopolitan Academy: Want to grow your money in 2025? Learn how to do it with DeFi in our upcoming webclass. Save Your Spot",
+        "KEYWORDS": "News|Coinbase",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751782,
+        "UPDATED_ON": 1746780950,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497557,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349961,
+        "GUID": "https://en.coinotag.com/sec-commissioner-questions-ripple-settlements-impact-on-regulatory-credibility-and-investor-protections/",
+        "PUBLISHED_ON": 1746751626,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44349961.jpeg",
+        "TITLE": "SEC Commissioner Questions Ripple Settlement\u2019s Impact on Regulatory Credibility and Investor Protections",
+        "SUBTITLE": null,
+        "AUTHORS": "Jocelyn Blake",
+        "URL": "https://en.coinotag.com/sec-commissioner-questions-ripple-settlements-impact-on-regulatory-credibility-and-investor-protections/",
+        "SOURCE_ID": 77,
+        "BODY": "The ongoing legal battle between the SEC and Ripple has taken a significant turn as a potential settlement looms on the horizon, raising questions about regulatory integrity and investor protection.",
+        "KEYWORDS": "News|SAGA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751650,
+        "UPDATED_ON": 1746751651,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349931,
+        "GUID": "https://en.coinotag.com/breakingnews/celsius-founder-alex-mashinsky-sentenced-to-12-years-for-crypto-fraud-linked-to-cel-token-manipulation/",
+        "PUBLISHED_ON": 1746751558,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44349931.jpeg",
+        "TITLE": "Celsius Founder Alex Mashinsky Sentenced to 12 Years for Crypto Fraud Linked to CEL Token Manipulation",
+        "SUBTITLE": null,
+        "AUTHORS": "Sheila Belson",
+        "URL": "https://en.coinotag.com/breakingnews/celsius-founder-alex-mashinsky-sentenced-to-12-years-for-crypto-fraud-linked-to-cel-token-manipulation/",
+        "SOURCE_ID": 77,
+        "BODY": "In a landmark case for the cryptocurrency industry, Alex Mashinsky, the founder of Celsius, faces a 12-year prison sentence due to his involvement in significant crypto fraud. As reported by",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751572,
+        "UPDATED_ON": 1746751573,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44350003,
+        "GUID": "https://cointelegraph.com/news/sec-commissioner-slams-proposed-settlement-ripple",
+        "PUBLISHED_ON": 1746751478,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "SEC\u2019s Crenshaw slams Ripple settlement, warns of \u2018regulatory vacuum\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": "Cointelegraph by Stephen Katte",
+        "URL": "https://cointelegraph.com/news/sec-commissioner-slams-proposed-settlement-ripple?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "A crypto-skeptical commissioner at the US Securities and Exchange Commission has blasted her agency over its settlement letter that could finally end the Ripple legal saga. The SEC and Ripple filed a joint settlement letter in a New York court asking for the August 2024 injunction against Ripple to be dissolved and $75 million of the $125 million in civil penalties held in escrow to be returned to the crypto firm, according to a May 8 statement from the SEC. SEC Commissioner Caroline Crenshaw blasted the pending deal in a May 8 statement, saying it would damage the regulators\u2019 ability to keep crypto firms in line and undermine the court\u2019s ruling. Source: James Filan \u201cThis settlement, alongside the programmatic disassembly of the SEC\u2019s crypto enforcement program, does a tremendous disservice to the investing public and undermines the court\u2019s role in interpreting our securities laws,\u201d she said. \u201cIn the meantime, the settlement joins a line of dismissals that collectively erode the credibility of our lawyers in court who are being asked to take legal positions today contrary to the ones taken just months ago.\u201d Under the Trump administration, the SEC has slowly been walking back its hardline stance toward crypto firms forged under former SEC Chair Gary Gensler\u2019s reign, dismissing a growing number of enforcement actions against crypto firms. At the same time, Crenshaw argues that if Judge Torres accepts the settlement, it would erase \u201cthe investor protections we already won\u201d and leave a \u201cregulatory vacuum,\u201d until the crypto task force hammers out a regulatory framework. \u201cThe settlement is not in the best interests of the investors and markets that our agency is tasked with serving and protecting. It creates more questions than answers.\u201d In August last year, a Judge ordered Ripple to pay $125 million in penalties after ruling the firm\u2019s XRP ( XRP ) token was covered by securities laws when sold to institutional investors. What\u2019s next for the Ripple case? It\u2019s not over yet While the SEC and Ripple have agreed to a settlement, it\u2019s still not a done deal, according to ex-federal prosecutor James Filan, because there are several steps before the long-running legal saga can conclude. For a start, Judge Torres needs to provide an indicative ruling if she agrees to the settlement letter, Filan said in a May 8 analysis on X. Source: James Filan If Torres provides an indicative ruling, the SEC and Ripple will ask the Second Circuit Court of Appeals for a limited remand back to Judge Torres, which, if granted, will result in another motion being filed for the agreed settlement, according to Filan. Related: Bitnomial drops SEC lawsuit ahead of XRP futures launch in the US \u201cAfter the injunction is dissolved and the funds distributed, the SEC and Ripple will ask the Court of Appeals to dismiss the SEC\u2019s appeal and Ripple\u2019s cross-appeal. Then it will be over,\u201d he said. The SEC initially launched legal action against Ripple Labs in December 2020 , accusing the firm of illegally selling its token as an unregistered security. Magazine: SEC\u2019s U-turn on crypto leaves key questions unanswered",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751750,
+        "UPDATED_ON": 1746752427,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349762,
+        "GUID": "https://bitcoinworld.co.in/?p=158684",
+        "PUBLISHED_ON": 1746751237,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Amazon Unveils Powerful AI Tool to Boost Seller Product Listings",
+        "SUBTITLE": null,
+        "AUTHORS": "Editorial Team",
+        "URL": "https://bitcoinworld.co.in/amazon-ai-tool-listings/",
+        "SOURCE_ID": 82,
+        "BODY": "In the fast-evolving digital economy, where efficiency and online presence are key, artificial intelligence continues to play a transformative role. While much attention is given to AI in finance or trading, its impact on foundational digital commerce is equally significant. Amazon, a giant in the e-commerce space, is leveraging AI to make life easier for its millions of sellers , a move that streamlines online business operations relevant to anyone navigating the digital marketplace. What is the New Amazon AI Tool? Amazon recently announced the release of a new Amazon AI tool specifically designed to help its vast network of third-party sellers . This tool, named \u201cEnhance My Listing,\u201d utilizes generative AI technology to improve the quality and completeness of product listings on the platform. For sellers managing hundreds or even thousands of items, keeping product information accurate and up-to-date can be a time-consuming and complex process. Enhance My Listing aims to automate parts of this task by: Automatically suggesting improvements to product titles and descriptions. Identifying and suggesting missing attributes or details. Tailoring suggestions based on observed seasonal trends and customer engagement patterns. The tool draws its capabilities from Amazon\u2019s own Bedrock service, which provides access to various generative AI models. By analyzing data from customer interactions on the platform, the AI generates insights to make relevant and potentially impactful suggestions. How Does Enhance My Listing Benefit Sellers? The primary benefit of this new Amazon AI tool is increased efficiency. Sellers can review the AI-generated suggestions and choose to accept, reject, or modify them before updating their product information in Amazon\u2019s catalog. This significantly reduces the manual effort required to maintain high-quality product pages. Improved product listings are crucial for visibility and sales on Amazon. Complete and accurate information helps customers make informed purchasing decisions, potentially leading to higher conversion rates and fewer returns. By leveraging generative AI , Amazon is empowering sellers to present their products more effectively with less manual work. Amazon\u2019s Growing Use of Generative AI for E-commerce This isn\u2019t Amazon\u2019s first foray into using generative AI to assist its sellers . The company began introducing such tools in 2023. One early feature helped sellers draft product descriptions. In March 2024, Amazon added a tool allowing sellers to create a listing by simply providing a product URL from their own website, or by uploading an image and writing a few words. The adoption rate for these tools appears promising. According to Amazon, over 900,000 sellers have used their generative AI features to date. Furthermore, they state that merchants accept the AI-generated content without edits over 90% of the time. While this high acceptance rate could indicate satisfaction, it also highlights the importance for sellers to carefully review the AI\u2019s output for accuracy and brand consistency. Who Else is Using AI in E-commerce? Amazon is not alone in integrating generative AI into e-commerce platforms to aid sellers . Other major players in the digital marketplace arena are also developing and releasing similar tools. Companies like Google, eBay, Meta, and Shopify have introduced various AI-powered features aimed at assisting merchants with marketing, content creation, and listing optimization. Additionally, startups are emerging that focus specifically on providing AI applications to help sellers create marketing assets efficiently. This trend underscores the growing recognition across the industry that AI is essential for scaling and optimizing online retail operations. For sellers , it means access to increasingly sophisticated tools to compete effectively in the crowded e-commerce landscape. Looking Ahead: The Future of AI in Product Listings The rollout of Enhance My Listing, starting with select U.S. sellers and expanding soon, signifies Amazon\u2019s continued investment in AI for its core business. As generative AI models become more advanced, we can expect these tools to become even more intuitive and capable of generating highly tailored and effective content for product listings . For sellers , embracing these AI tools will likely become less of an option and more of a necessity to maintain efficiency and visibility. While the technology offers significant advantages, the human element of review and strategic input remains critical to ensure accuracy and brand voice. In conclusion, Amazon\u2019s new Enhance My Listing tool is a significant step in integrating generative AI deeper into the e-commerce workflow. By simplifying the task of optimizing product listings , Amazon aims to empower its vast network of sellers , contributing to a more efficient and dynamic online marketplace that is integral to the broader digital economy. To learn more about the latest AI trends, explore our articles on key developments shaping AI features.",
+        "KEYWORDS": "AI News|AI|Amazon|e-commerce|Generative AI|Technology",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751321,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497564,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349960,
+        "GUID": "https://decrypt.co/videos/interviews/iEpSMJpx/btc-nears-100k-trade-deal-optimism-stripe-allows-stablecoin-accounts",
+        "PUBLISHED_ON": 1746750966,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+        "TITLE": "BTC nears $100K, Trade deal Optimism, Stripe allows Stablecoin Accounts",
+        "SUBTITLE": null,
+        "AUTHORS": "",
+        "URL": "https://decrypt.co/videos/interviews/iEpSMJpx/btc-nears-100k-trade-deal-optimism-stripe-allows-stablecoin-accounts",
+        "SOURCE_ID": 44,
+        "BODY": "BTC nears $100k on trade news optimism. BTC exchange reserves dropping dramatically. Stripe introduces stablecoin financial accounts. Robinhood plans blockchain platform for trading. US banks can handle crypto custody assets: OCC. Revolut integrates BTC payments in Europe. Bailey raising $300m for BTC investment firm. Strive to move to BTC treasury. Metaplanet issues $25m bonds to buy BTC. ETH\u2019s Pectra upgrade now live. Tether, Plasma collab on zero fee USDT transfers. Jupiter introduces transfers via link or QR code. Bybit\u2019s BTC liquidity back to pre-hack levels. Tether treasury mints another $1bn USDT. $45m stolen from Coinbase users in last week. Moonpay collabs with TRON.",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746751649,
+        "UPDATED_ON": 1748789526,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497529,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349531,
+        "GUID": "https://en.coinotag.com/breakingnews/ethereum-whale-deposits-4200-eth-worth-9-24-million-to-kraken-retaining-4100-eth/",
+        "PUBLISHED_ON": 1746750798,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44349531.jpeg",
+        "TITLE": "Ethereum Whale Deposits 4,200 ETH Worth $9.24 Million to Kraken, Retaining 4,100 ETH",
+        "SUBTITLE": null,
+        "AUTHORS": "Sheila Belson",
+        "URL": "https://en.coinotag.com/breakingnews/ethereum-whale-deposits-4200-eth-worth-9-24-million-to-kraken-retaining-4100-eth/",
+        "SOURCE_ID": 77,
+        "BODY": "In a significant movement within the cryptocurrency space, a prominent Ethereum ICO participant has recently transferred 4,200 ETH to Kraken, valued at approximately $9.24 million, as reported by COINOTAG News",
+        "KEYWORDS": "ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746750908,
+        "UPDATED_ON": 1746750909,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 205,
+                "NAME": "TOKEN SALE",
+                "CATEGORY": "TOKEN SALE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349374,
+        "GUID": "https://ambcrypto.com/?p=489521",
+        "PUBLISHED_ON": 1746750657,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "GENIUS Act fails to go ahead \u2013 \u2018The world watches as American lawmakers twiddle their thumbs\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": "Ishika Kumari",
+        "URL": "https://ambcrypto.com/u-s-senate-split-on-genius-act-stablecoin-rules-by-august/",
+        "SOURCE_ID": 32,
+        "BODY": "As the GENUIS Act fails to go ahead, lawmakers make their opinion known.",
+        "KEYWORDS": "News|News 1|Social|Stablecoins|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746750668,
+        "UPDATED_ON": 1746767420,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349400,
+        "GUID": "https://news.bitcoin.com/?p=725176&preview=true&preview_id=725176",
+        "PUBLISHED_ON": 1746750606,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/44349400.jpeg",
+        "TITLE": "Within 48 Hours, 2 US States Enact Strategic Bitcoin Reserve Legislation",
+        "SUBTITLE": null,
+        "AUTHORS": "Kevin Helms",
+        "URL": "https://news.bitcoin.com/within-48-hours-2-us-states-enact-strategic-bitcoin-reserve-legislation/",
+        "SOURCE_ID": 14,
+        "BODY": "Bitcoin surges into state-level finance as two U.S. states legalize strategic bitcoin reserves within 48 hours, signaling unstoppable bipartisan momentum and a new financial era. Bitcoin Breaks Through Politics: Two States Flip in 48 Hours With Explosive Moves Momentum behind strategic bitcoin reserves surged this week as two U.S. states enacted legislation within 48 hours",
+        "KEYWORDS": "Regulation|Arizona AZ|Bitcoin (BTC)|New Hampshire NH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746750748,
+        "UPDATED_ON": 1746750749,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497521,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349355,
+        "GUID": "https://decrypt.co/?p=318672",
+        "PUBLISHED_ON": 1746750512,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/44349355.jpeg",
+        "TITLE": "American Cardinal Prevost Elected Pope in Major Betting Markets Upset",
+        "SUBTITLE": null,
+        "AUTHORS": "Jason Nelson",
+        "URL": "https://decrypt.co/318672/american-cardinal-prevost-elected-pope-betting-markets-upset",
+        "SOURCE_ID": 44,
+        "BODY": "Cardinal Robert Prevost defied global betting markets to become the first U.S.-born pope, stunning gamblers and reshaping Vatican history.",
+        "KEYWORDS": "Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746750641,
+        "UPDATED_ON": 1746750641,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497529,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44349126,
+        "GUID": "https://cointelegraph.com/news/coinbase-revenue-falls-double-digits-q1-earnings-miss",
+        "PUBLISHED_ON": 1746749972,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Coinbase revenue falls 10% in Q1, missing industry estimates",
+        "SUBTITLE": null,
+        "AUTHORS": "Cointelegraph by Brayden Lindrea",
+        "URL": "https://cointelegraph.com/news/coinbase-revenue-falls-double-digits-q1-earnings-miss?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Crypto exchange Coinbase\u2019s total revenue fell 10% quarter-over-quarter to $2 billion in Q1, missing industry estimates by 4.1% as trading activity slowed across the market. Coinbase\u2019s net income was sliced by 95% from a near-company record $1.29 billion in Q4 to $66 million, in a large part due to Coinbase marking a $596 million paper loss on its crypto holdings. The firm\u2019s earnings per share of $1.94, however, managed to beat the Zacks Consensus Estimate of $1.85 for the quarter. Coinbase\u2019s May 8 results also showed that transaction revenue fell 18.9% quarter-on-quarter to $1.26 billion, as did trading volumes, which dipped 10.5% to $393 billion as crypto market cap dropped by double digits over the quarter, partly attributed to the Trump administration\u2019s tariffs. In contrast, US President Donald Trump\u2019s election win in November was considered one of the main catalysts behind the rising market prices in Q4. Key financial metrics for Coinbase in Q1. Source: Coinbase Meanwhile, Coinbase\u2019s subscription and services revenue rose 8.9% to $698.1 million, with stablecoin revenue the most significant contributor. Despite the fall in total revenue and trading volume, Coinbase said it gained more market share in global spot and derivatives trading while deepening its presence in emerging markets such as Argentina and India with \u201ccritical registrations.\u201d On the regulatory front, Coinbase said the dismissal of its lawsuit with the US securities regulator marked a \u201cmajor judicial win for balanced, innovation-friendly regulation, and our efforts to make crypto mainstream.\u201d Coinbase makes deal with major crypto derivatives platform On May 8, Coinbase agreed to acquire crypto derivatives platform Deribit for $2.9 billion, marking the industry\u2019s largest corporate acquisition to date. The acquisition will expand Coinbase\u2019s footprint in the crypto derivatives market immensely, which previously had been limited to its Bermuda-based platform. Coinbase noted that Deribit facilitated over $1 trillion in trading volume in 2024 and has around $30 billion of current open interest. Related: $45 million stolen from Coinbase users in the last week \u2014 ZachXBT The deal now makes Coinbase the \u201cglobal leader\u201d in crypto derivatives trading, the firm said. Competitor firm Kraken struck a similar deal in March when it agreed to acquire futures brokerage NinjaTrader for $1.5 billion. Coinbase\u2019s Deribit deal contributed to a 5.1% rise in Coinbase\u2019s (COIN) share price during the May 8 trading day, though shares have pulled back 3.1% in after-hours since the crypto exchange posted its Q1 results. Coinbase\u2019s change in share price on May 8, including after-hours. Source: Google Finance Magazine: Crypto wanted to overthrow banks, now it\u2019s becoming them in stablecoin fight",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746750296,
+        "UPDATED_ON": 1746772334,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348824,
+        "GUID": "https://www.cryptopolitan.com/?p=723523",
+        "PUBLISHED_ON": 1746749355,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/44348824.jpeg",
+        "TITLE": "Ripple wins SEC lawsuit and recovers $75M after legal battle ends",
+        "SUBTITLE": null,
+        "AUTHORS": "Nellius Irene",
+        "URL": "https://www.cryptopolitan.com/ripple-wins-sec-lawsuit-and-recovers-75m/",
+        "SOURCE_ID": 43,
+        "BODY": "The SEC and Ripple Labs filed a motion today seeking court approval for $50 million of the initially proposed $125 settlement agreement to end their long-running legal dispute and dissolve the current injunction against Ripple. Under the agreement, the remaining $75 million will be returned to the company. The motion was submitted to Judge Analisa Torres in the U.S. District Court for the Southern District of New York. This marks the official end of one of the most closely followed and prolonged legal battles in the crypto industry. Ripple emerges stronger as legal cloud lifts and growth accelerates The case began in December 2020, when the SEC, under then-Chair Gary Gensler, accused Ripple of conducting unregistered securities offerings through its XRP token sales . Despite the legal battles, Ripple does seem to be in a relatively financially stable position and is poised for\u2002growth. The settlement arrives when Ripple benefits from a regulatory shift under President Trump\u2019s administration. Just last month, Ripple made a significant move by acquiring the prime brokerage firm Hidden Road for $1.2 billion and was reportedly in talks with Circle, the issuer of USDC, about a potential $5 billion acquisition, although that offer was declined. Now that the lawsuit is behind them and the majority of the penalty is being returned, Ripple is expected to ramp up its acquisition strategy both in the US and internationally. The case has reinforced the stance that XRP is a commodity, not a security, potentially paving the way for an XRP ETF approval. Bloomberg senior ETF analysts said that the five spot XRP ETFs , including Grayscale, 21Shares, WisdomTree, Bitwise, Canary, and Franklin Templeton, have an 85% chance of approval after the change in leadership at the US Securities and Exchange Commission (SEC). This is a significant improvement from their prediction over two months ago that\u00a0set the chances\u00a0of an XRP approval in 2025 at 65%. Similarly, the betting odds for an XRP ETF approval by Dec. 31 now stand at 77% on Polymarket. Ripple\u2019s ties to US regulators also seem to be strengthening. While rumors swirled today about President Trump being misled into endorsing XRP as part of a national crypto reserve , Ripple\u2019s lobbying efforts with the administration are well-documented. The company\u2019s proactive engagement with policymakers is now bearing fruit. XRP soars as investors bet on final SEC settlement approval XRP, the native cryptocurrency of Ripple, jumped more than 10% in early Thursday trading following the news that Ripple and the U.S. SEC filed a joint request for an indicative ruling to finalize their long-standing legal settlement. At the time of writing, XRP is trading around $2.28, up 7% just 24 hours earlier. While the price has slightly corrected since the announcement, the rally was strong enough to break $2.3 today. Analysts now eye resistance at the $2.5 level , with some suggesting a breakout to $3 is possible. And if settlement approval comes swiftly and macro conditions remain stable the price predictions wild enough to $7 and $20. The final ruling is still pending; the market is clearly betting on a favorable outcome. Should the court approve the joint request, XRP could be primed for a massive rally. XRP\u2019s price surge reflects strong market optimism, as traders and longtime holders view the settlement as the closing chapter of a regulatory battle that has weighed on the token since 2020. KEY Difference Wire helps crypto brands break through and dominate headlines fast",
+        "KEYWORDS": "News|Ripple|U.S. SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746749753,
+        "UPDATED_ON": 1746779830,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497557,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 205,
+                "NAME": "TOKEN SALE",
+                "CATEGORY": "TOKEN SALE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348444,
+        "GUID": "https://en.coinotag.com/twenty-one-capital-exploring-institutional-opportunities-and-risks-for-bitcoins-decentralized-future/",
+        "PUBLISHED_ON": 1746749021,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/44348444.jpeg",
+        "TITLE": "Twenty One Capital: Exploring Institutional Opportunities and Risks for Bitcoin\u2019s Decentralized Future",
+        "SUBTITLE": null,
+        "AUTHORS": "Marisol Navaro",
+        "URL": "https://en.coinotag.com/twenty-one-capital-exploring-institutional-opportunities-and-risks-for-bitcoins-decentralized-future/",
+        "SOURCE_ID": 77,
+        "BODY": "Twenty One Capital aims to institutionalize Bitcoin, offering a publicly traded vehicle with over 42,000 BTC in its treasury. The launch is seen as both an opportunity for increased liquidity",
+        "KEYWORDS": "Bitcoin|News|BTC|Core|ETH|USDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746749111,
+        "UPDATED_ON": 1746749112,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497544,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 205,
+                "NAME": "TOKEN SALE",
+                "CATEGORY": "TOKEN SALE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348356,
+        "GUID": "https://en.coin-turk.com/?p=191801",
+        "PUBLISHED_ON": 1746748947,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/44348356.jpeg",
+        "TITLE": "Ripple\u2019s Victory in Legal Tug-of-War Against SEC Ignites Excitement",
+        "SUBTITLE": null,
+        "AUTHORS": "Fatih U\u00e7ar",
+        "URL": "https://en.coin-turk.com/ripples-victory-in-legal-tug-of-war-against-sec-ignites-excitement/",
+        "SOURCE_ID": 79,
+        "BODY": "The Ripple and SEC settlement signals an imminent conclusion of their legal battle. This agreement reduces penalties significantly, reflecting a reconciliatory approach. Continue Reading: Ripple\u2019s Victory in Legal Tug-of-War Against SEC Ignites Excitement The post Ripple\u2019s Victory in Legal Tug-of-War Against SEC Ignites Excitement appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Ripple (XRP)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746748973,
+        "UPDATED_ON": 1746748974,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348454,
+        "GUID": "https://u.today/bitcoin-btc-100000-finally-here-this-xrp-level-can-send-price-to-3-massive-shiba-inu-shib-bounce",
+        "PUBLISHED_ON": 1746748860,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/44348454.jpeg",
+        "TITLE": "Bitcoin (BTC): $100,000 is Finally Here, This XRP Level Can Send Price to $3, Massive Shiba Inu (SHIB) Bounce: Bullrun Begins?",
+        "SUBTITLE": null,
+        "AUTHORS": "U.Today",
+        "URL": "https://u.today/bitcoin-btc-100000-finally-here-this-xrp-level-can-send-price-to-3-massive-shiba-inu-shib-bounce",
+        "SOURCE_ID": 64,
+        "BODY": "Market's psychological state is much better than we anticipated",
+        "KEYWORDS": "XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746749177,
+        "UPDATED_ON": 1746749178,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497523,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348239,
+        "GUID": "https://dailyhodl.com/?p=330449",
+        "PUBLISHED_ON": 1746748818,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Bitcoin Correction Incoming As Stock Market Recovery Stalls, According to Jason Pizzino \u2013 Here\u2019s His Outlook",
+        "SUBTITLE": null,
+        "AUTHORS": "Daily Hodl Staff",
+        "URL": "https://dailyhodl.com/2025/05/08/bitcoin-correction-incoming-as-stock-market-recovery-stalls-says-jason-pizzino-heres-his-outlook/",
+        "SOURCE_ID": 37,
+        "BODY": "A widely followed crypto analyst is warning that Bitcoin ( BTC ) may see a market correction if the stock market recovery stalls out. In a new video update, crypto strategist Jason Pizzino tells his 350,000 YouTube subscribers that S&P 500 (SPX) may dip lower in the second quarter and drag Bitcoin down with it, based on BTC\u2019s historic correlation with stocks. Pizzino suggests the SPX may swing lower in the second quarter based on its historic performance pattern. \u201cI\u2019ve got our 20-year line on the [S&P 500] chart here, and we\u2019re just using this to look at the swings of a market\u2026 With that in mind, you can see we\u2019ve had a similar event here starting from about December into these peaks of February, running down into April, and then May has this little bit of a drop, along with June also having a correction. It gets a bit messier through the second half of quarter two and quarter three, then things start to get a little bit cleaner towards quarter four. And that\u2019s why I\u2019m still considering that Bitcoin does have a correction in quarter two. We\u2019ve been up for a few weeks here. Generally, we\u2019ll get some sort of correction.\u201d Source: Jason Pizzino/YouTube Pizzino also says that Bitcoin may gain bullish momentum based on its historic inverse correlation with the US dollar index (DXY), as more investors may be treating the flagship crypto asset as a safe-haven asset similar to gold. The DXY, which has been declining, pits the USD against a basket of other major foreign currencies. \u201cThere\u2019s a strong downtrend for the US dollar. It has paused here. So that\u2019s not a bad sign at the moment, especially with Bitcoin still going up. US dollar pausing, could see some further strength for BTC in the coming weeks, after any sort of correction.\u201d Source: Jason Pizzino/YouTube Bitcoin is trading for $97,346 at time of writing, flat on the day. Follow us on X , Facebook and Telegram Don't Miss a Beat \u2013 Subscribe to get email alerts delivered directly to your inbox Check Price Action Surf The Daily Hodl Mix Disclaimer: Opinions expressed at The Daily Hodl are not investment advice. Investors should do their due diligence before making any high-risk investments in Bitcoin, cryptocurrency or digital assets. Please be advised that your transfers and trades are at your own risk, and any losses you may incur are your responsibility. The Daily Hodl does not recommend the buying or selling of any cryptocurrencies or digital assets, nor is The Daily Hodl an investment advisor. Please note that The Daily Hodl participates in affiliate marketing. Generated Image: Midjourney The post Bitcoin Correction Incoming As Stock Market Recovery Stalls, According to Jason Pizzino \u2013 Here\u2019s His Outlook appeared first on The Daily Hodl .",
+        "KEYWORDS": "Bitcoin|BTC|News|trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746748836,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348293,
+        "GUID": "https://ambcrypto.com/?p=489418",
+        "PUBLISHED_ON": 1746748810,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Crypto market hits $3 trillion as Trump teases massive trade deal",
+        "SUBTITLE": null,
+        "AUTHORS": "Samyukhtha L KM",
+        "URL": "https://ambcrypto.com/crypto-market-hits-3-trillion-as-trump-teases-massive-trade-deal/",
+        "SOURCE_ID": 32,
+        "BODY": "This is another chapter in the meeting of crypto and politics.",
+        "KEYWORDS": "News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746748874,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 44348307,
+        "GUID": "content_681cc81a95fc6b7a518c03f8",
+        "PUBLISHED_ON": 1746748800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/94/44348307.jpeg",
+        "TITLE": "Decentralized AI: Moving Beyond Big Tech\u2019s Walled Gardens",
+        "SUBTITLE": null,
+        "AUTHORS": "Sean Lee, Contributor",
+        "URL": "https://www.forbes.com/sites/digital-assets/2025/05/08/decentralized-ai-moving-beyond-big-techs-walled-gardens/",
+        "SOURCE_ID": 94,
+        "BODY": "Users are growing wary of opaque systems, hidden data agendas, and the power concentrated in a few hands \u2013 but escaping these walled gardens requires rebuilding AI\u2019s f...",
+        "KEYWORDS": "Forbes Digital Assets|/digital-assets|Forbes Digital Assets|/digital-assets|standard",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1746748887,
+        "UPDATED_ON": 1746748887,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 94,
+            "SOURCE_KEY": "forbes",
+            "NAME": "Forbes Digital Assets",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/94/default.png",
+            "URL": "https://feeds.forbes.com/?feedId=65e751905f3da70f9b117908",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": -1650326400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497532,
+            "CREATED_ON": 1709735346,
+            "UPDATED_ON": 1709735471
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    }
+]

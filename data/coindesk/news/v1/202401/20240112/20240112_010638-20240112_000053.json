@@ -1,0 +1,644 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 22341571,
+        "GUID": "https://www.cryptopolitan.com/?p=442638",
+        "PUBLISHED_ON": 1705021598,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22341571.jpeg",
+        "TITLE": "FTX advances asset recovery process with major Bahamas property auction",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/ftx-asset-recovery-bahamas-property-auction/",
+        "SOURCE_ID": 43,
+        "BODY": "The ongoing bankruptcy proceedings of the once-prominent cryptocurrency exchange FTX have entered a pivotal phase. The court-approved administrators overseeing the FTX estate are set to auction off a collection of luxury properties in the Bahamas. This move is a crucial step in recouping funds for the beleaguered company\u2019s account holders and creditors. Among the assets",
+        "KEYWORDS": "Industry News|FTX|sam bankman fried",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705021670,
+        "UPDATED_ON": 1705021672,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22342963,
+        "GUID": "https://thecoinrise.com/?p=88288",
+        "PUBLISHED_ON": 1705021252,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/22342963.jpeg",
+        "TITLE": "Cardano (ADA) or Ripple (XRP)? Top Analysts Pick New Upcoming Presale Pushd (PUSHD) Over Both",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/cardano-ada-or-ripple-xrp-top-analysts-pick-new-upcoming-presale-pushd-pushd-over-both/",
+        "SOURCE_ID": 60,
+        "BODY": "Top analysts pick Pushd (PUSHD) in the upcoming presale over Cardano (ADA) and Ripple (XRP). Learn why PUSHD is the favored choice for investors. The post Cardano (ADA) or Ripple (XRP)? Top Analysts Pick New Upcoming Presale Pushd (PUSHD) Over Both appeared first on Latest News and Insights on Blockchain, Cryptocurrency, and Investing .",
+        "KEYWORDS": "Altcoin News|DeFi News|PUSHD",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705024457,
+        "UPDATED_ON": 1705176648,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497764,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22341336,
+        "GUID": "https://www.newsbtc.com/?p=569139",
+        "PUBLISHED_ON": 1705021201,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22341336.jpeg",
+        "TITLE": "Is Bitcoin Near Top Yet? What Glassnode\u2019s Price Multiplier Model Says",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/bitcoin-top-glassnodes-price-multiplier-model/",
+        "SOURCE_ID": 21,
+        "BODY": "Glassnode\u2019s model for tracking the \u201cprice multiplier\u201d effect for Bitcoin could provide some hints about whether the asset is near the top or not so far. Bitcoin Is Observing A Multiplier Effect Of 4-5x Right Now In a new post on X, the lead on-chain analyst at Glassnode, Checkmate, has discussed the \u201cprice multiplier\u201d effect of Bitcoin. This effect refers to the fact that the capital that flows into the cryptocurrency is not always (in fact, most of the time) the same as the change reflected in the market cap. Related Reading: Sell The News: Bitcoin Short-Term Holders Participate In $2 Billion Selloff To track the exact ratio between the two, Glassnode has defined the \u201cRealized Capital to Valuation Change Ratio.\u201d This indicator measures how much capital flows into the \u201cRealized Cap\u201d for every unit change in the market cap. The Realized Cap refers to a capitalization model for Bitcoin that assumes that the real value of each coin in circulation is not the current spot price but the price at the time it was last transferred on the blockchain. This last transfer could be considered the previous moment the coin changed hands, so the Realized Cap adds up the cost basis or acquisition value of all coins in circulation. Put another way, the Realized Cap is a model that measures the total amount of capital the investors have used to buy Bitcoin. Now, here is a chart that shows the trend in the BTC Realized Capital to Valuation Change Ratio over the past several years: The data for the 90-day change in the metric | Source: @_Checkmatey_ on X The above graph shows that the Bitcoin Realized Capital to Valuation Change Ratio (90-day) has recently been below the 4-year median of 0.25. As Checkmate notes, this model suggests the current multiplier effect of BTC is around 4 to 5 times. This means that for every $0.20 to $0.25 going into the realized cap, the market cap is moving by $1. From the chart, it\u2019s apparent that the multiplier has generally shot up during bull markets. \u201cBull market tops often correspond with $0.80 to over $1.0 in capital inflows needed to achieve a $1 change in the market cap (unsustainable < 1x Multipler),\u201d explains the Glassnode lead. On the other hand, bear markets \u201coften see heightened volatility with $0.2 in capital flows having a $1.0 impact on MCap (5x Multipler),\u201d according to the analyst. Suppose this historical pattern is anything to go by. In that case, the current Bitcoin multiplier is still at relatively low values, which would imply the cryptocurrency still has a lot of room to go before a potential top is encountered. Related Reading: PEPE Breaks Out Of Descending Channel: Analyst Puts These Targets Another curious pattern in the ratio is also visible in the same chart. It appears that the 4-year median has been going down as the years have passed. This would mean that BTC\u2019s market cap has, on average, been becoming easier to shift with time. BTC Price In the past day, the Bitcoin spot ETFs were finally cleared by the US SEC, and it would appear that the market has reacted by buying this news, as the price has now breached the $48,000 level. Looks like the price of the coin has shot up over the past day | Source: BTCUSD on TradingView Featured image from Dmytro Demidko on Unsplash.com, charts from TradingView.com, Glassnode.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin Capital Flows|bitcoin market cap|Bitcoin Realized Cap|Bitcoin top|btc|btcusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705021240,
+        "UPDATED_ON": 1705021241,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22340949,
+        "GUID": "https://cryptonews.com/?p=150531",
+        "PUBLISHED_ON": 1705020416,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22340949.jpeg",
+        "TITLE": "5 Cryptos To Boost Returns in a Stocks and Bonds Portfolio 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/5-cryptos-to-boost-returns-in-a-stocks-and-bonds-portfolio-2024.htm",
+        "SOURCE_ID": 52,
+        "BODY": "The dawn of Bitcoin ETFs presents an opportunity for investors to capitalize through a diversified crypto portfolio allocation. Image by Kerem Goktug Kaya, DALL-E 3. The U.S. Securities and Exchange Commission (SEC) made history this week, approving the first-ever Bitcoin exchange-traded funds (ETFs) to launch in the US\u2013and setting up the crypto market for a The post 5 Cryptos To Boost Returns in a Stocks and Bonds Portfolio 2024 appeared first on Cryptonews .",
+        "KEYWORDS": "Industry Talk|Bitcoin ETF|crypto portfolio|stocks and bonds",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705020448,
+        "UPDATED_ON": 1705020451,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497766,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22340737,
+        "GUID": "https://www.cryptopolitan.com/?p=442633",
+        "PUBLISHED_ON": 1705019930,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22340737.jpeg",
+        "TITLE": "Stablecoin issuer Circle announces its confidential filing of a U.S. IPO",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/circle-announces-confidential-filing-u-s-ipo/",
+        "SOURCE_ID": 43,
+        "BODY": "Circle Internet Financial, a prominent player in the cryptocurrency space, has announced its confidential filing for an initial public offering (IPO) with the U.S. Securities and Exchange Commission (SEC). This strategic move marks a significant milestone for the company, known for issuing the USDC stablecoin, as it aims to navigate the recovering cryptocurrency market and",
+        "KEYWORDS": "Industry News|Circle|IPO",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705019969,
+        "UPDATED_ON": 1705019971,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 100,
+                "NAME": "USDC",
+                "CATEGORY": "USDC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22347536,
+        "GUID": "https://ambcrypto.com/?p=363263",
+        "PUBLISHED_ON": 1705019457,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "How are DOGE, SHIB faring as markets cheer for ETFs",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/how-doge-shib-are-faring-as-the-market-steers-through-etf-euphoria/",
+        "SOURCE_ID": 32,
+        "BODY": "The last 24 hours have seen a slight rise in the values of meme coins DOGE and SHIB.",
+        "KEYWORDS": "Memecoins|News|News 1|Social|Trading View|DOGE|Dogecoin [DOGE]|new news|SHIB|Shiba Inu (SHIB)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705033798,
+        "UPDATED_ON": 1705098536,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22340610,
+        "GUID": "https://news.bitcoin.com/?p=627662&preview=true&preview_id=627662",
+        "PUBLISHED_ON": 1705019400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22340610.jpeg",
+        "TITLE": "US Spot Bitcoin ETFs Rack up $4.6 Billion in Trading Volume on Day 1 \u2014 Blackrock Debuts With $1 Billion",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/us-spot-bitcoin-etfs-rack-up-4-6-billion-in-trading-volume-on-day-1-blackrock-debuts-with-1-billion/",
+        "SOURCE_ID": 14,
+        "BODY": "U.S. spot bitcoin exchange-traded funds (ETFs) racked up $4.6 billion in total trading volume on their first day of trading. Blackrock, the world\u2019s largest asset manager, debuted with more than $1 billion in trading volume for its Ishares Bitcoin Trust. Grayscale\u2019s spot bitcoin ETF, which converted from the Grayscale Bitcoin Trust, registered a total trading",
+        "KEYWORDS": "Markets and Prices|Crypto|Cryptocurrency|Gary Gensler|SEC|spot bitcoin ETF trading|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705019764,
+        "UPDATED_ON": 1705019765,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22340275,
+        "GUID": "https://en.coin-turk.com/?p=124407",
+        "PUBLISHED_ON": 1705018843,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22340275.jpeg",
+        "TITLE": "Financial Trends and Market Themes for 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/financial-trends-and-market-themes-for-2024/",
+        "SOURCE_ID": 79,
+        "BODY": "2023 was a volatile year with notable global financial trends. Crypto market saw all-time high institutional interest and seller exhaustion. 2024 is expected to continue the optimism with potential market fluctuations. Technology, science, ai, gaming, business and finance news: Newslinker.co Continue Reading: Financial Trends and Market Themes for 2024",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705018895,
+        "UPDATED_ON": 1705018899,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22340129,
+        "GUID": "https://coinpedia.org/?p=260559",
+        "PUBLISHED_ON": 1705018560,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "How To Buy Spot Bitcoin ETF? \u2013  Step by Step Guide",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/information/how-to-buy-spot-bitcoin-etf-step-by-step-guide/",
+        "SOURCE_ID": 53,
+        "BODY": "The post How To Buy Spot Bitcoin ETF? \u2013 Step by Step Guide appeared first on Coinpedia Fintech News Here is a step-by-step guide curated by Coinpedia to get you started with the Bitcoin ETF: Open a brokerage Account Always keep in mind to choose a reputable brokerage platform that offers access to the stock market and ETFs. Make sure that the platform you choose supports the specific Bitcoin ETF in which you are \u2026",
+        "KEYWORDS": "Information",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705018606,
+        "UPDATED_ON": 1705042485,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22339652,
+        "GUID": "https://www.newsbtc.com/?p=569155",
+        "PUBLISHED_ON": 1705017653,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Solana Poised For Major Upside: Analyst Predicts 47% Surge After Price Breakout",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/solana/solana-poised-for-major-upside-analyst-predicts-47-surge-after-price-breakout/",
+        "SOURCE_ID": 21,
+        "BODY": "With the recent approval of Bitcoin exchange-traded funds (ETFs) injecting new inflows and igniting a sense of bullish sentiment in the market, Solana (SOL) is emerging as one of the top gainers in the past 24 hours. The cryptocurrency has experienced a 4.5% surge, trading at $99, aiming to reclaim the significant $100 milestone lost during a recent deep correction. Solana Bulls Targeting $150-$165 Price Range Solana, holding the fifth position among cryptocurrencies by market capitalization, could undergo a substantial price surge if the current upward momentum continues and successfully breaks out of its downtrend correction. Related Reading: Bitcoin ETF Approval Triggers $1.2 Billion Trading Volume And New Highs For BTC Price Renowned crypto analyst Ali Martinez suggests that Solana is breaking out from a bullish flag pattern formed on the 4-hour chart. A sustained close above the $106 mark can trigger a remarkable 47% rally, propelling SOL towards the price range of $150 to $165. However, at the time of writing, Solana has retraced below the upper boundary of the bull flag formation, which is positioned at $103. Nevertheless, a breakout could be imminent if the growing interest in the token persists alongside a sustained bullish momentum. This scenario would position SOL to regain its previously lost highs and set its course toward Ali Martinez\u2019s price targets within $150 to $165. SOL Market Cap Quadruples, DeFi, And NFT Metrics Skyrocket Solana has showcased remarkable performance during the fourth quarter of 2023, positioning itself as a leader in the crypto market rally, according to a recent report by Messari. One of the key achievements for Solana in Q4 was its notable increase in market capitalization. SOL concluded the year with a market cap of $43.8 billion, marking a staggering 423% quarter-on-quarter (QoQ) growth and an astonishing 1,106% year-on-year (YoY) increase. This growth propelled SOL to surpass notable tokens such as ADA, USDC, and XRP in market cap, securing the 5th position among all tokens. It is worth noting that Solana began 2023 ranked 17th in market capitalization, highlighting its exponential rise in prominence. Related Reading: Top 8 Crypto Trends That Will Dominate The Market In 2024: Analyst The Solana network\u2019s decentralized finance (DeFi) Total Value Locked (TVL) also experienced significant growth. Solana\u2019s DeFi TVL increased by 303% QoQ and an impressive 505% YoY, reaching $1.5 billion. The report also highlights the notable increase in DeFi volume on the Solana network. The average daily spot DEX volume experienced a staggering 1,116% QoQ growth, reaching $359 million. Among the contributors to this growth, Orca accounted for 45% of the Q4 volumes, followed by Raydium with a 29% market share. Phoenix, a fully on-chain central limit order book, stood out by averaging over 9% of the DEX volume market share. Solana\u2019s influence in the NFT space also saw substantial growth during Q4. The average daily NFT volume increased by 356% QoQ, reaching $4.8 million. Solana\u2019s market share of NFT volume, excluding Bitcoin, grew from 9% to 26% QoQ, demonstrating its increasing significance in the NFT market. Featured image from Shutterstock, chart from TradingView.com",
+        "KEYWORDS": "Solana|crypto|cryptocurrency|SOL news|SOL Price|SOL price analysis|SOL Price chart|SOL price performance|SOL price target|Solana ( SOL)|Solana $100|Solana blockchain|Solana DeFi|Solana Ecosystem|Solana inflows|solana labs|Solana network|Solana news|Solana Price|Solana price analysis|Solana Price prediction|SOLUSD|SOLUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705017718,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            }
+        ]
+    }
+]

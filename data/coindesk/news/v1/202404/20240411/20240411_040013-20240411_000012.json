@@ -1,0 +1,1214 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 25541825,
+        "GUID": "https://ambcrypto.com/?p=383384",
+        "PUBLISHED_ON": 1712808013,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Bitcoin: How \u2018new money\u2019 helped BTC hit its 2021 highs again",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/bitcoin-how-new-money-helped-btc-hit-its-2021-highs-again/",
+        "SOURCE_ID": 32,
+        "BODY": "The growth in Bitcoin\u2019s price has led to an uptick in spot trade volume and the coin\u2019s exchange flows.",
+        "KEYWORDS": "Bitcoin|BTC Trading View|News|News 1|Social|Trading View|ambcrypto|New news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712808072,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25541249,
+        "GUID": "https://news.bitcoin.com/?p=642476",
+        "PUBLISHED_ON": 1712806984,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/25541249.jpeg",
+        "TITLE": "Russian Central Bank Chief: Mass Adoption of Digital Ruble Expected in 5 to 7 Years",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/russian-central-bank-chief-mass-adoption-of-digital-ruble-expected-in-5-to-7-years/",
+        "SOURCE_ID": 14,
+        "BODY": "Elvira Nabiullina, head of the Russian central bank, has stated that the mass launch of the digital ruble will take five to seven years. This appears to contradict recent suggestions by the chairman of the State Duma Committee on the Financial Market that the launch will begin next year. No Decision Before 2025 Elvira Nabiullina,",
+        "KEYWORDS": "Blockchain|CBDC|central bank digital currency|digital ruble|Russian state duma",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712807128,
+        "UPDATED_ON": 1712807129,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25540766,
+        "GUID": "https://seekingalpha.com/article/4683203-ibit-ishares-bitcoin-trust-etf-btc-supply-is-shrinking-crypto?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "PUBLISHED_ON": 1712806200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/50/25540766.jpeg",
+        "TITLE": "IBIT: BTC Supply Is Shrinking",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://seekingalpha.com/article/4683203-ibit-ishares-bitcoin-trust-etf-btc-supply-is-shrinking-crypto?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "SOURCE_ID": 50,
+        "BODY": "Summary BlackRock iShares Bitcoin Trust is well-positioned for the upcoming Bitcoin halving, which is expected to increase the price of Bitcoin. IBIT has seen significant inflows since its launch, indicating strong demand for Bitcoin and potential for price growth. Historical data shows that Bitcoin has experienced significant price surges after previous halving events, suggesting a bullish market ahead. Investment Thesis In my view, the BlackRock iShares Bitcoin Trust ( IBIT ) is well-positioned for the upcoming Bitcoin halving, presenting a strong buy case. IBIT is an ETF (exchange-traded fund) which is designed to track the current price of Bitcoin. With the Bitcoin halving approaching, likely to be around April 20th , the daily Bitcoin supply created is expected to reduce from 900 to 450 BTC . This reduction is predicted to affect the supply-demand dynamics of Bitcoin, potentially increasing the price. When looking into the past, this prediction matches. Historical data concludes that after halving events, significant price surges are often observed, with Bitcoin rallying over 30% in the weeks leading up to halving events. Since the launch of IBIT in January of 2024, their year-to-date inflow has reached $3.2 billion . The obvious demand for Bitcoin, coupled with the historical gains from past halving events showcases the likely price increase to come. With some projections estimating Bitcoin's fair value could reach $148,000 post halving I believe IBIT presents a compelling investment opportunity as we approach the halving event. Background In order to understand why I think IBIT has such upside, it\u2019s important to understand halving events. These events occur approximately every four years and are meant to reduce the number of Bitcoins generated per block by half. By doing so, the rate at which new Bitcoins are produced is decreased, therefore limiting supply. By limiting supply , this opens the possibility of an increase in price, assuming demand stays constant. The chart below demonstrates the already declining supply of Bitcoin globally, due to some Bitcoin that is purchased on exchanges being put into illiquid storage (sometimes called cold storage). Available Bitcoin Supply (Glassnode & Coinbase) As mentioned above, halving events have led to significant price increases. But to be more specific, substantial absolute gains were observed after the 2016 and 2020 halvings, attributed to factors like Brexit uncertainties and the pandemic-era low interest rate boom\u200b\u200b. This time, the introduction of spot Bitcoin ETFs, such as IBIT, has added a new dimension to the market by providing institutional and retail investors (through normal brokerage and retirement accounts) with a regulated and accessible way for investors to invest in Bitcoin. Spot Bitcoin ETFs have been noted to alter the market dynamics in multiple ways, one being the increase in inflows to where they reach 5-7 times the daily new units of generated BTC. Since its launch, IBIT, among other Bitcoin ETFs like ARKB, GBTC, and FBTC have made their impact on the dynamics of the Bitcoin market by attracting substantial attention and investment. For example, Bitcoin's price action has seen an impressive growth of 137.6% over the last year, with Bitcoin moving up 56.29% YTD alone as of the time of this writing. Why IBIT To Play Bitcoin? IBIT vs. BTC Trading (Seeking Alpha) The power of IBIT is the way the ETF is designed, with the fund being over 99% allocated to Bitcoin. BlackRock ( BLK ), the fund's sponsor, has set the fund up as an open-ended fund so it redeems shares from the open market for cash by selling Bitcoin and giving the cash to investors. The S1 filing notes : The Trust issues and redeems Shares only in blocks of 40,000 or integral multiples thereof, based on the quantity of bitcoin attributable to each Share (net of accrued but unpaid remuneration due to the Sponsor (the \u201cSponsor\u2019s Fee\u201d) and any accrued but unpaid expenses or liabilities). A block of 40,000 Shares is called a \u201cBasket.\u201d -S1 Filing Many ETFs follow this style so that the funds trade close to their NAV (as does IBIT; we can see this with its price performance compared to Bitcoin). While many of the BTC ETFs have this mechanism in place, I like IBIT due to Blackrock's low fees (a sponsor fee of just 0.25%). This fee is, in fact, only 0.12% on the first $5 billion in AUM which means the blended fee is lower here. In essence, IBIT is a great way to play the Bitcoin run-up due to its accessibility in traditional trading accounts + its close performance to Bitcoin given the fund structure (and compared to Grayscale's Bitcoin fund ( GBTC )). How is BTC Doing Going Into The halving? I believe the current performance of Bitcoin (BTC) as it approaches the halving event is promising. As mentioned above, Bitcoin has experienced significant rallies following pre-halving price corrections. In the past, leading up to the halvings in 2012, 2016, and 2020, Bitcoin prices experienced large drops but then turned around near or after the halving event. For example, in 2012, there was a 50.78% price drop months before the halving, followed by a massive surge. Similar patterns were observed in 2016 and 2020. Heading into this halving, Bitcoin is up 56.29% YTD as I mentioned before, suggesting a potential for a bullish market ahead. Such trends indicate that, despite a possible upcoming correction, a rally post-halving is highly likely. To substantiate this, I believe it's important to look at where Bitcoin has been 16 days going into the halving. For this cycle, this is the best setup Bitcoin has seen going into the halving ever. Bitcoin, 16 days out, has always been down more (on a percentage basis from ATHs). I find this to be very bullish. BTC Performance 16 Days To Halving (Kaiko) Market observers have noted Bitcoin's tendency to rally significantly in the weeks leading up to the halving. Valuation Considering the increase in ETF inflows and expected supply reduction, the valuation of Bitcoin (BTC) points towards promising potential for growth. Initial conservative estimates set BTC's fair value at $74,600 , based on a monthly inflow of $1 billion into Bitcoin ETFs. However, recent trends have shown inflows exceeding this, with over $1 billion weekly, meaning that these estimates might be too low. In terms of inflows, IBIT quickly became one of the top five ETFs, reaching $3.2 billion shortly after launch, alongside Fidelity's Wise Origin Bitcoin Fund (FBTC). These inflow results demonstrate the increasing demand for Bitcoin, suggesting a bullish market sentiment, supporting a higher BTC valuation, potentially reaching as high as $148,000 per coin according to some research estimates\u200b\u200b. Spot Bitcoin ETF Flows (The Block) Given the increase in inflows entering the Bitcoin ETFs, thus the increasing demand, along with the predicted price increases from post-halving and limited supply, the market could see valuation increases for Bitcoin and related ETFs like IBIT. Based on these numbers, this implies a 2.15x upside in the Bitcoin ETF (assuming that BTC was trading at $68,956 when this piece was written). Why I Think This Price Estimate Is Reasonable In previous halving cycles, Bitcoin rose anywhere from 320.9% in the 2020 cycle 250 days later, 78.7% higher in the 2016 cycle (after 250 days), and a whopping 760.5% upside in the 2012 cycle after only 250 days. This is impressive. In essence, if we take an average of these gains 250 days after the halving, we get an average gain of 386.7% gain in only 250 days. The gains I am arguing are possible post this halving is a 114.629% gain. While this gain is still impressive, this would be the second worst post halving gain since Bitcoin\u2019s inception. Risks to Thesis The main risk that comes with investing in Bitcoin through IBIT, comes from regulatory pressures. For example, recent legal challenges have been imposed on cryptocurrency exchanges such as Coinbase. In the SEC's lawsuit against Coinbase, the exchange was charged with operating as an unregistered securities exchange, broker, and clearing agency. A federal judge recently ruled against most of Coinbase's motion to dismiss the lawsuit, finding that the SEC had presented a plausible case for the exchange's operation as an unregistered entity. This ruling allows the lawsuit to proceed.\u200b In response, Coinbase has contested the SEC's jurisdiction, arguing that the digital assets on their platform fall outside the regulator's purview. This defense is the perfect example of the broader industry debate over the classification of cryptocurrencies as securities and the SEC's regulatory authority over them. Despite these challenges, some in the industry view these legal developments as potentially stabilizing over the long term, as they could lead to clearer regulations and standards for the cryptocurrency market\u200b\u200b. The reason this is a major risk to IBIT even though this ETF filed an S-1 when it went public is because Coinbase custodies the Bitcoin behind the fund, meaning that if Coinbase is forced to stop being an exchange, then custodying issues will arise. In short, I am not concerned about this. I wrote about Coinbase last month, and I believe that the exchange has a solid defense against the SEC. On top of this, other firms, such as Bank of New York Mellon, are now custodying Bitcoin as well, meaning that worse case there are other places for Blackrock\u2019s fund to be placed. Takeaway As the Bitcoin halving event approaches, I believe IBIT emerges as a compelling opportunity. The ETF\u2019s strong market performance, combined with the historical impact of halving events on Bitcoin's price, suggests a favorable outlook. The increase in ETF inflows, specifically into IBIT, represents the increase in demand for Bitcoin amongst investors. With increased investors dollars and demand in mind, the valuation of Bitcoin may even reach as high as $148,000 per coin by some estimates. This price increase post halving would prove to be conservative compared to other price increases post halving. Given these dynamics, IBIT represents a strong buy opportunity, with the halving event expected to result in significant upward pressure on Bitcoin's price, despite the ongoing regulatory uncertainties.",
+        "KEYWORDS": "BLK|GBTC|IBIT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712806364,
+        "UPDATED_ON": 1713540502,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 50,
+            "SOURCE_KEY": "seekingalpha",
+            "NAME": "Seeking Alpha",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/seekingalpha.png",
+            "URL": "https://seekingalpha.com/feeds/cryptocompare/cryptos",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497759,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673257636
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25542732,
+        "GUID": "https://cryptonews.com/?p=196989",
+        "PUBLISHED_ON": 1712804451,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/25542732.jpeg",
+        "TITLE": "US Stock Traders Influencing Bitcoin Prices, Says South Korean Researcher",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/us-stock-traders-influencing-bitcoin-prices-says-south-korean-researcher.htm",
+        "SOURCE_ID": 52,
+        "BODY": "US stock traders are exacting a big influence on Bitcoin (BTC) prices, a South Korean crypto researcher has claimed. The post US Stock Traders Influencing Bitcoin Prices, Says South Korean Researcher appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712809505,
+        "UPDATED_ON": 1712809506,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25539521,
+        "GUID": "https://www.newsbtc.com/?p=602611",
+        "PUBLISHED_ON": 1712804367,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/25539521.jpeg",
+        "TITLE": "Bitcoin Price Gearing For Another Lift-Off to $72.5K: Dips Turn Attractive",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-attractive-70k/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price found support near $67,500. BTC started a fresh increase and might soon revisit the $72,500 resistance zone in the near term. Bitcoin retested the $67,500 support zone before it started a fresh increase. The price is trading above $70,000 and the 100 hourly Simple moving average. There was a break above a key bearish trend line with resistance at $69,600 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could gain bullish momentum if it clears the $71,400 resistance zone. Bitcoin Price Holds Support Bitcoin price saw another decline below the $70,000 zone. BTC even dived below the $68,500 level after the US CPI increased more than expected. However, the bulls were active near the $67,500 support. A low was formed at $67,500 and the price started a fresh increase. There was a move above the $69,200 and $69,500 resistance levels. The price cleared the 50% Fib retracement level of the downward move from the $72,597 swing high to the $67,500 low. There was a break above a key bearish trend line with resistance at $69,600 on the hourly chart of the BTC/USD pair. Bitcoin is now trading above $70,000 and the 100 hourly Simple moving average. Immediate resistance is near the $71,400 level or the 76.4% Fib retracement level of the downward move from the $72,597 swing high to the $67,500 low. The first major resistance could be $72,500. The next resistance now sits at $72,800. If there is a clear move above the $72,800 resistance zone, the price could continue to move up. Source: BTCUSD on TradingView.com In the stated case, the price could rise toward $73,200. The next major resistance is near the $73,500 zone. Any more gains might send Bitcoin toward the $75,000 resistance zone in the near term. Another Decline In BTC? If Bitcoin fails to rise above the $71,400 resistance zone, it could start another decline. Immediate support on the downside is near the $70,000 level and the 100 hourly SMA. The first major support is $69,200. If there is a close below $69,200, the price could start a drop toward the $68,500 level. Any more losses might send the price toward the $67,500 support zone in the near term. Technical indicators: Hourly MACD \u2013 The MACD is now gaining pace in the bullish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now above the 50 level. Major Support Levels \u2013 $70,000, followed by $69,200. Major Resistance Levels \u2013 $71,400, $72,500, and $73,500.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712804455,
+        "UPDATED_ON": 1712804455,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25551193,
+        "GUID": "https://www.cryptopolitan.com/?p=509461",
+        "PUBLISHED_ON": 1712804220,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/25551193.jpeg",
+        "TITLE": "MicroStrategy spearheads losses in crypto short-selling",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/microstrategy-spearheads-losses-in-crypto/",
+        "SOURCE_ID": 43,
+        "BODY": "MicroStrategy incurred $1.92 billion in lossesSince March. This illustrates a market rally which has both favoured the stock and outperformed Bitcoin in terms of growth can have tremendous total impact on the markets. After a wave of pessimism, the crypto industry possesses a high level of enthusiasm. MicroStrategy spearheaded the crypto sector back, showing the",
+        "KEYWORDS": "Industry News|Microstrategy|short-selling",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712822614,
+        "UPDATED_ON": 1712822616,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497653,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25546937,
+        "GUID": "https://invezz.com/?p=1553162",
+        "PUBLISHED_ON": 1712800860,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+        "TITLE": "Crypto price predictions: JasmyCoin, Pi Coin, Ethena",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://invezz.com/news/2024/04/11/crypto-price-predictions-jasmycoin-pi-coin-ethena/",
+        "SOURCE_ID": 69,
+        "BODY": "Cryptocurrency prices remained under pressure this week as a risk-off sentiment spread in the market and the countdown towards halving continues. Bitcoin has gone nowhere as it remains a few points below the year-to-date high of $33,400. The plot thickened on Wednesday after the US published strong inflation data. A report revealed that the headline",
+        "KEYWORDS": "Crypto|Trading Ideas|[object Object]",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712816115,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 69,
+            "SOURCE_KEY": "invezz",
+            "NAME": "Invezz",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+            "URL": "https://invezz.com/news/cryptocurrency/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1679069939,
+            "UPDATED_ON": 1679076581
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25537283,
+        "GUID": "https://bitcoinist.com/?p=293497",
+        "PUBLISHED_ON": 1712800838,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/25537283.jpeg",
+        "TITLE": "47 Out Of Every 100 Bitcoin Mined Stored By One Custodian: Analyst",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/47-out-of-every-100-bitcoin-one-custodian/",
+        "SOURCE_ID": 13,
+        "BODY": "On-chain analysis now reveals that a single anonymous custodian, believed to be Cobo Custody, plays a crucial role in the Bitcoin network. In a\u00a0post on X, one analyst said the custodian controls the Coinbase addresses of at least nine mining pools, cumulatively contributing at least 47% of the total hash rate. This means that for",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin Coinbase|bitcoin mining|bitcoin news|bitcoin price|btc price|coinbase",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712800871,
+        "UPDATED_ON": 1712800871,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25535011,
+        "GUID": "https://www.newsbtc.com/?p=602551",
+        "PUBLISHED_ON": 1712797256,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitcoin 2 Months Through \u201cEuphoria Wave,\u201d How Long Was The Last One?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/bitcoin-2-months-euphoria-wave-long-last-one/",
+        "SOURCE_ID": 21,
+        "BODY": "On-chain data shows Bitcoin has been going through a \u201ceuphoria wave\u201d for two months. Here\u2019s how long it was in this phase during the last bull run. Bitcoin Has Been In Euphoria Wave Phase According To Supply In Profit According to the latest weekly report from the on-chain analytics firm Glassnode, the current BTC cycle is similar to the last one regarding the \u201cSupply Profitability State.\u201d This indicator is based on the \u201cPercent Supply in Profit,\u201d which keeps track of the percentage of the total circulating Bitcoin supply that\u2019s currently carrying a profit. Related Reading: Dogecoin Slows Down: What Needs To Happen For New DOGE Highs? This metric works by going through the on-chain history of each coin in circulation to see the price at which it was last transferred. Assuming that this last transaction was the last point at which it changed hands, the price at its time would reflect the coin\u2019s current cost basis. Naturally, if this cost basis is lower in value than the current spot price of the cryptocurrency, then the coin in question carries some net unrealized gain. The Percent Supply in Profit adds up all such coins and calculates what percentage of the supply they make up for. The supply Profitability State signals BTC\u2019s current phase based on the market\u2019s profitability status. The chart below shows the trend in this indicator over the past few years. Looks like the metric has been giving a green signal in recent weeks | Source: Glassnode's The Week Onchain - Week 15, 2024 In the chart, the analytics firm has highlighted three important lines for the Bitcoin Percent Supply in Profit. The middle line (colored in blue) represents the cumulative mean of the metric, while the other two signify +1 (green) and -1 (red) standard deviation (SD) from this mean. When the Bitcoin Percent Supply in Profit is above the +1SD (approximately 95% of the supply being in the green), the market may be considered to be in the euphoria or pre-euphoria phase. Similarly, the Supply Profitability State would indicate a bottom discovery phase for values less than -1SD. The zone between these two corresponds to the \u201cbear/bull transition\u201d phase. From the chart, it\u2019s visible that during the last bull run, Bitcoin first saw a 1.5-month-long pre-euphoria wave, during which the metric tested the +1SD line. The asset followed up with a period of decline and consolidation, which put the Supply In Profit back under the +1 SD mark. Related Reading: Bitcoin Nears Two Important On-Chain Levels: What Happened Last Time Finally, the coin observed a sharp rally, broke past the +1SD barrier, and went on to achieve new all-time highs, which naturally set the Supply In Profit to 100%. Bitcoin seems to have witnessed a similar pattern this time around. A two-month-long pre-euphoria phase was followed by a drawdown, which has now been succeeded by a two-month-long euphoria wave during which the cryptocurrency has achieved new records. If the euphoria wave lasts for a period similar to the last bull run, then four or more months might still be left for this Bitcoin bull rally. BTC Price Bitcoin had recovered above $72,000 earlier, but it appears that the asset has retraced back towards the $69,400 level. The price of the asset appears to have gone through a drawdown over the last couple of days | Source: BTCUSD on TradingView Featured image from iStock.com, Glassnode.com, chart from TradingView.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|bitcoin bull run|Bitcoin Cycle|Bitcoin Euphoria|Bitcoin Euphoria Wave|bitcoin rally|Bitcoin Supply In Profit|btc|btcusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712797343,
+        "UPDATED_ON": 1712847554,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25534952,
+        "GUID": "https://bitcoinist.com/?p=293502",
+        "PUBLISHED_ON": 1712797233,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+        "TITLE": "Examining The $100M Mango Markets Exploit, Latest Updates From Avraham Eisenberg\u2019s Trial",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/latest-updates-the-100m-mango-markets-exploit/",
+        "SOURCE_ID": 13,
+        "BODY": "In a significant development for the cryptocurrency industry, the trial of Avraham Eisenberg, the accused perpetrator of the $100 million Mango Markets exploit, has commenced in a New York federal court. Details Of The Mango Markets Scandal During the opening arguments presented by Assistant US Attorney Tian Huang, Eisenberg\u2019s actions on October 11, 2022, were",
+        "KEYWORDS": "Crypto News|blockchain|blockchain technology|crypto|crypto exploit|crypto news|crypto regulation|Crypto Regulations|cryptocurrencies|Cryptocurrency|DeFi|digital currency|Mango|Mango hack|Mango Markets|Mango Markets DAO|MNGO|MNGO token|MNGOUSD|MNGOUSDT|US crypto regulation",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712797253,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25542730,
+        "GUID": "https://cryptonews.com/?p=197052",
+        "PUBLISHED_ON": 1712795783,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/25542730.jpeg",
+        "TITLE": "Dogecoin Price Prediction as DOGE Approaches USDC Market Cap \u2013 $1 Incoming?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/dogecoin-price-prediction-as-doge-approaches-usdc-market-cap-1-incoming.htm",
+        "SOURCE_ID": 52,
+        "BODY": "The Dogecoin (DOGE) price is attempting to break back to the north of $0.20, with the crypto market\u2019s biggest meme coin rallying in tandem with Bitcoin on slowing GBTC outflows, with DOGE\u2019s market cap approaching USDC\u2019s. The post Dogecoin Price Prediction as DOGE Approaches USDC Market Cap \u2013 $1 Incoming? appeared first on Cryptonews .",
+        "KEYWORDS": "Price Predictions|DOGE|Dogecoin|Meme coin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712809505,
+        "UPDATED_ON": 1712809505,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 100,
+                "NAME": "USDC",
+                "CATEGORY": "USDC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25534107,
+        "GUID": "https://u.today/ethereums-eth-4000-is-new-goal-shiba-inu-shib-to-explode-in-symmetrical-triangle-cardano-ada-on",
+        "PUBLISHED_ON": 1712795400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/25534107.jpeg",
+        "TITLE": "Ethereum's (ETH) $4,000 Is New Goal, Shiba Inu (SHIB) To Explode In Symmetrical Triangle, Cardano (ADA) On Verge of Reversal",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/ethereums-eth-4000-is-new-goal-shiba-inu-shib-to-explode-in-symmetrical-triangle-cardano-ada-on",
+        "SOURCE_ID": 64,
+        "BODY": "Market might finally be in a good spot",
+        "KEYWORDS": "Ethereum|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712795874,
+        "UPDATED_ON": 1712795875,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497741,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25533787,
+        "GUID": "https://nulltx.com/?p=123755",
+        "PUBLISHED_ON": 1712795286,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+        "TITLE": "Dogecoin Continues To Lead Memecoin Market With $27B Market Capitalization",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://nulltx.com/dogecoin-continues-to-lead-memecoin-market-with-27b-market-capitalization/",
+        "SOURCE_ID": 25,
+        "BODY": "Dogecoin maintains its dominant position as the top cryptocurrency memecoin, boasting an impressive market capitalization exceeding $27 billion. Amidst this strong performance, Dogecoin is poised to potentially reach a new yearly high. Over the past 30 days, Dogecoin has shown remarkable resilience, with its value increasing by over 10%. However,",
+        "KEYWORDS": "Crypto|News|DOGE|dogecoin|Meme|Memecoin|Memecoins",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712795391,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 25,
+            "SOURCE_KEY": "themerkle",
+            "NAME": "NullTx",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "URL": "https://nulltx.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497760,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673068655
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25533609,
+        "GUID": "https://nulltx.com/?p=123752",
+        "PUBLISHED_ON": 1712795065,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+        "TITLE": "Uniswap Faces SEC Scrutiny, $UNI Token Plummets Amidst Regulatory Concerns",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://nulltx.com/uniswap-faces-sec-scrutiny-uni-token-plummets-amidst-regulatory-concerns/",
+        "SOURCE_ID": 25,
+        "BODY": "Uniswap, renowned as the largest decentralized exchange (DEX) globally, is facing heightened scrutiny after receiving a Wells Notice from the U.S. Securities and Exchange Commission (SEC). This pre-lawsuit step casts a shadow over the platform, reminiscent of a scenario where the SEC targets a major stock exchange like NASDAQ, raising",
+        "KEYWORDS": "Crypto|News|lawsuit|SEC|UNI|Uniswap",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712795069,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 25,
+            "SOURCE_KEY": "themerkle",
+            "NAME": "NullTx",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "URL": "https://nulltx.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497760,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673068655
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 53,
+                "NAME": "UNI",
+                "CATEGORY": "UNI"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25533298,
+        "GUID": "https://cryptopotato.com/?p=323517",
+        "PUBLISHED_ON": 1712794408,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/27/25533298.jpeg",
+        "TITLE": "SEC Files Notice Of Intent To Sue Uniswap Labs",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptopotato.com/sec-files-notice-of-intent-to-sue-uniswap-labs/",
+        "SOURCE_ID": 27,
+        "BODY": "Uniswap Labs said it is \u201cready to fight\u201d the SEC, and believes its actions and protocol are in total compliance with the law.",
+        "KEYWORDS": "AA News|Crypto News|SEC|Uniswap",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712794498,
+        "UPDATED_ON": 1712794498,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 27,
+            "SOURCE_KEY": "cryptopotato",
+            "NAME": "Crypto Potato",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+            "URL": "https://cryptopotato.com/category/crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1458086400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621041
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 53,
+                "NAME": "UNI",
+                "CATEGORY": "UNI"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25532850,
+        "GUID": "https://www.newsbtc.com/?p=602564",
+        "PUBLISHED_ON": 1712793642,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/25532850.jpeg",
+        "TITLE": "\u201cWhere It Should Be\u201d: Crypto Analyst Remains Firm On $1.7 Prediction For Cardano (ADA)",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/cardano/where-it-should-be-crypto-analyst-remains-firm-on-1-7-prediction-for-cardano-ada/",
+        "SOURCE_ID": 21,
+        "BODY": "Investors and analysts are trying to predict Cardano\u2019s (ADA) price\u2019s future performance. As the price continues to show red numbers, a top crypto analyst considers that ADA is \u201cright where it should be.\u201d Related Reading: ADA Price Ready To Soar As Cardano Network Hits New 88.6 Million Transaction Milestone Cardano Loses 10th Spot Against Telegram\u2019s Toncoin Cardano\u2019s recent spotlight has highlighted its disappointing price performance and lack of appeal for traders. Despite its technology and strong community, the ecosystem lacks the activity and demand of other chains like Solana. Recently, Charles Hoskinson defended the project, stating that \u201cCardano always wins,\u201d referencing a poll ranking the best Layer-1 networks. Moreover, Hoskinson took another jab at Solana\u2019s network problem after its recent transaction failure rate reached 75%. Nonetheless, on Tuesday, ADA lost its spot in the top ten cryptocurrencies after being flipped by Toncoin (TON). According to CoinGecko data, Cardano\u2019s market capitalization of $20.1 billion was surpassed by TON\u2019s $23.3 billion market cap. As a result, ADA\u2019s spot as the 10th largest cryptocurrency by this metric was taken by TON. ADA drops to be the 11th biggest cryptocurrency by market cap. Source: CoinGecko Per CoinMarketCap data, ADA remains in the top ten cryptocurrencies, ranking ninth on the website\u2019s list before being flipped. ADA Is \u201cWhere It Should Be\u201d Last week, crypto analyst Ali Martinez revealed that ADA\u2019s whale activity was \u201cexperiencing a lull.\u201d To the analyst, whether this was a signal of further price consolidation or a drop remained to be seen. Some\u00a0believe\u00a0that TON\u2019s overtaking of Cardano\u2019s place on the list highlights some of the ecosystem\u2019s problems. Martinez reiterated his prediction made around the time Bitcoin registered its latest all-time high (ATH) of $73,373. At the time, the analyst considered that ADA resembled the pattern observed from 2018 to 2021. During the period observed by Martinez, Cardano\u2019s token went through a long consolidation period, with the price hovering between $0.026 and $0.082. After breaking out of this resistance level, ADA\u2019s price surged to $0.35 in the following weeks before continuing its upward trajectory to its ATH of $3.09. According to the analyst, if that fractal continued during the following weeks, investors should \u201canticipate ADA consolidating in the $0.55 to $0.80 range. This would be followed by a surge to the $1.7 support level. After another consolidation period, the stage would be set for the token\u2019s price to \u201cbreakout to $5,\u201d the analyst considered. Almost a month later, the analyst considers that \u201cnothing has changed for Cardano.\u201d Martinez reaffirmed the price consolidation between the $0.55-$0.80 range and subsequent breakout, as \u201cADA is exactly where it should be.\u201d Despite the analyst\u2019s optimistic forecast, ADA\u2019s price of $0.5762 remains 81.5% below its 2021 ATH. At writing time, the token dropped 5.4% from the previous day. Additionally, its performance has decreased by 3.6% and 22.3% in the weekly and monthly timeframes. However, the token\u2019s market activity has surged 6.6% in the last 24 hours, with a daily trading volume of $502.1 million. Related Reading: Solana Open Interest Drops $370 Million Amid Network Troubles, $200 Still Possible? ADA's performance in the 1-day chart. Source: ADAUSDT on Tradingview Featured Image from Unsplash.com, Chart from TradingView.com",
+        "KEYWORDS": "Cardano|ADA|ADA price|ADAUSDT|Charles Hoskinson|crypto analyst|telegram|TON|Toncoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712793763,
+        "UPDATED_ON": 1712844032,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497739,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 98,
+                "NAME": "TON",
+                "CATEGORY": "TON"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25532824,
+        "GUID": "https://ambcrypto.com/?p=383499",
+        "PUBLISHED_ON": 1712793628,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Ethereum to $4000 \u2013 The main hurdle before ETH\u2019s price target is\u2026",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/ethereum-to-4000-the-main-hurdle-before-eths-price-target-is/",
+        "SOURCE_ID": 32,
+        "BODY": "Ethereum spot market participants are not bullishly convinced yet, but there is a chance of a turnaround.",
+        "KEYWORDS": "Ethereum|News|News 1|Social|Trading View|ambcrypto|New news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712793750,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25532782,
+        "GUID": "https://bitcoinist.com/?p=293362",
+        "PUBLISHED_ON": 1712793622,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+        "TITLE": "Binance Reveals Substantial Shiba Inu Holdings In Latest Proof Of Reserves Report",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/binance-substantial-shiba-inu/",
+        "SOURCE_ID": 13,
+        "BODY": "Binance, the world\u2019s largest cryptocurrency exchange, has released its latest Proof of Reserve (PoR) report, displaying trillions of Shiba Inu tokens held by users on the exchange. Binance Holds Over 67 Trillion Shiba Inu Tokens On Monday, April 1, Binance published its 17th proof of reserve report. The exchange revealed a ratio of over 100%",
+        "KEYWORDS": "Shiba Inu|shib|SHIB news|SHIB price|Shiba Inu news|Shiba Inu price|SHIBUSD|SHIBUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712793664,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25532886,
+        "GUID": "https://decrypt.co/?p=225826",
+        "PUBLISHED_ON": 1712793612,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/25532886.jpeg",
+        "TITLE": "Bitcoin Pups Meme Coin Up 1,000% Ahead of Runes Launch",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/225826/bitcoin-ordinals-pups-meme-coin-up-1000-ahead-of-runes-launch",
+        "SOURCE_ID": 44,
+        "BODY": "Pups saw its value jump by 1,056% to $41.89 in a week, amid excitement for the upcoming Bitcoin halving and the start of the Runes protocol.",
+        "KEYWORDS": "|NFTs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712793776,
+        "UPDATED_ON": 1712794087,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    }
+]

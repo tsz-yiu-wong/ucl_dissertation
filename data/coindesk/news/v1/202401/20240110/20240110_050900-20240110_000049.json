@@ -1,0 +1,2924 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 42418898,
+        "GUID": "ha93388BwWkPe8xtcUCvIT",
+        "PUBLISHED_ON": 1704863340,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/c58a25e11cd88b8bf238378c77239a31bb744919-2524x1336.png?w=300&h=300&fit=crop",
+        "TITLE": "PayPal's Stablecoin Part of Third Largest Liquidity Pool on Curve",
+        "SUBTITLE": "Curve's FRAXPYUSD liquidity pool, which went live on Dec. 27, boasts the third largest TVL of $135 million. ",
+        "AUTHORS": "Omkar Godbole",
+        "URL": "https://coindesk.com/markets/2024/01/10/paypals-stablecoin-part-of-third-largest-liquidity-pool-on-curve",
+        "SOURCE_ID": 5,
+        "BODY": "Payments services provider PayPal's dollar-backed stablecoin PYUSD's use in decentralized finance (DeFi) seems to be gathering traction.\n\nA recently launched liquidity pool comprising PYUSD on the automated market maker (AMM) platform, Curve, boasts $135 million in total value locked (TVL), the third largest behind the popular 3pool.\n\nIn addition to PYUSD, issued by regulated company Paxos, the so-called FRAXPYUSD pool also consists of Frax Finance's collateralized algorithmic stablecoin FRAX. The pool went live on Dec. 27. Almost entire liquidity in the pool is supposedly owned by FRAX, according to several observers on social media platform X.\n\nA liquidity pool is a reserve of two or more cryptocurrencies locked in a smart contract, facilitating the exchange of assets on a decentralized exchange. Curve is a decentralized exchange used by traders to swap stablecoins. The activity on Curve is considered a proxy for whales looking to convert one stablecoin into another.\n\nThe FRAXPYUSD pool allows traders holding FRAX to swap them for PYUSD and then use the newly acquired coin on the PayPal app for purchases and remittances. At press time, the pool was imbalanced, with FRAX accounting for over 80% of the total liquidity.\n\n\"FRAX is kind of like the on-chain liquidity for PYUSD, and the latter is the offchain fiat ramp,\" Sam Kazemian, founder of Frax Finance, told CoinDesk in an interview. \"Since inception, the pool has seen an average daily trading volume of $5.5 million.\"\n\nCoinDesk has reached out to PYUSD's issuer Paxos for insights on PYUSD's growing use case in DeFi.\n\nDebuted in August, PayPal's PYUSD is slowly finding its way into decentralized finance, although it still lags behind industry leaders Tether and Circle by a significant margin. Data tracked by Kaiko show PYUSD's daily trading volume hit a high of $9 million in December and recently stood at around $4 million, a far cry from Tether's USDT recording a 24-hour trading volume of over $55 billion.\n\n\"It is a good sign that liquidity is growing in DeFi. It seems that Paypal is investing resources into expanding the stablecoin's usage for crypto trading activities, beyond just payments and within the Paypal app,\" Clara Medalie, research director at Kaiko, said in an email.\n\n\"However, they face a lot of competition from USDT, which today denominates the majority of all crypto transactions and liquidity. [Circle's USDC] is also a big competitor on DeFi protocols and is by far the most liquid,\" Medalie added.\n\nKazemian said the FRAXPYUSD will likely grow more, with Frax Finance exploring potential DeFi integration supported by PayPal's payment app.\n\n\"Imagine if you open your PayPal app and you can save in PYUSD and Frax inside of Curve and earn the yield,\" Kazemian quipped.\n\nJan. 11 (6:38 UTC): Adds details of the liquidity pool in the third para.\n\n\n",
+        "KEYWORDS": "Curve|frax finance|PayPal|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743004034,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497845,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 191,
+                "NAME": "PYUSD",
+                "CATEGORY": "PYUSD"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 54,
+                "NAME": "USDT",
+                "CATEGORY": "USDT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276927,
+        "GUID": "https://thecryptobasic.com/?p=68810",
+        "PUBLISHED_ON": 1704863178,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+        "TITLE": "Bitrue Sparks Speculations about XRP Prices in Anticipation of ETF Approval",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecryptobasic.com/2024/01/10/bitrue-sparks-speculations-about-xrp-prices-in-anticipation-of-etf-approval/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bitrue-sparks-speculations-about-xrp-prices-in-anticipation-of-etf-approval",
+        "SOURCE_ID": 65,
+        "BODY": "Bitrue has triggered speculation regarding the price of XRP in the eventual U.S. endorsement of crypto ETF. Recently, the pro-XRP\u2026 The post Bitrue Sparks Speculations about XRP Prices in Anticipation of ETF Approval first appeared on The Crypto Basic .",
+        "KEYWORDS": "Market|Bitcoin ETF|Bitrue|ETF|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704864235,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 65,
+            "SOURCE_KEY": "thecryptobasic",
+            "NAME": "The Crypto Basic",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecryptobasic.png",
+            "URL": "https://thecryptobasic.com/category/latest-crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497886,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673258252
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276519,
+        "GUID": "https://coinpedia.org/?p=259796",
+        "PUBLISHED_ON": 1704863142,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "El Salvador\u2019s Bitcoin Investment Nets $12.6 Million in Profits",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/el-salvadors-bitcoin-investment-nets-12-6-million-in-profits/",
+        "SOURCE_ID": 53,
+        "BODY": "The post El Salvador\u2019s Bitcoin Investment Nets $12.6 Million in Profits appeared first on Coinpedia Fintech News El Salvador\u2019s foray into Bitcoin investment has yielded substantial profits, totaling $12.6 million. The nation, which had been grappling with deficits for two years, initiated its Bitcoin acquisition in September 2021, securing 700 BTC at a cost ranging between $47,250 and $52,670 over a two-week span. President Nayib Bukele proudly announced the country\u2019s return to \u2026",
+        "KEYWORDS": "News|Bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704863178,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276515,
+        "GUID": "https://news.bitcoin.com/?p=627137&preview=true&preview_id=627137",
+        "PUBLISHED_ON": 1704862825,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22276515.jpeg",
+        "TITLE": "Former SEC Official Blasts Spot Bitcoin ETFs as Recipe for \u2018Financial Ruin\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/former-sec-official-blasts-spot-bitcoin-etfs-as-recipe-for-financial-ruin/",
+        "SOURCE_ID": 14,
+        "BODY": "The U.S. Securities and Exchange Commission\u2019s former head of internet enforcement has warned about investing in spot bitcoin exchange-traded funds (ETFs), which the SEC is expected to approve on Wednesday. He cautioned that spot bitcoin applicants are \u201cnothing more than an opportunistic cartel of fee-sucking billionaire financial behemoths who have the audacity to design and",
+        "KEYWORDS": "Regulation|Crypto|crypto regulations|Cryptocurrency|John Reed Stark|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704863172,
+        "UPDATED_ON": 1704863173,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276431,
+        "GUID": "https://coinpedia.org/?p=259793",
+        "PUBLISHED_ON": 1704862773,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Cardano\u2019s Weekly Large Transactions Decline ! What\u2019s Next For ADA Price?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/cardanos-weekly-large-transactions-decline-whats-next-for-ada-price/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Cardano\u2019s Weekly Large Transactions Decline ! What\u2019s Next For ADA Price? appeared first on Coinpedia Fintech News The price of Cardano has remained in a bearish zone, struggling to attract buying interest despite a generally bullish trend in the overall market. This lack of buying demand has triggered large investors, commonly referred to as \u2018whales,\u2019 to exit, a trend highlighted by recent on-chain data. This could lead to reduced volatility in ADA\u2019s \u2026",
+        "KEYWORDS": "Price Analysis|Altcoins",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704862878,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276262,
+        "GUID": "https://coinpedia.org/?p=259790",
+        "PUBLISHED_ON": 1704862409,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Hacked SEC Twitter Account Causes Bitcoin Price Plunge",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/crypto-live-news/secs-fake-news-sparks-bitcoin-volatility-rv-up-iv-down/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Hacked SEC Twitter Account Causes Bitcoin Price Plunge appeared first on Coinpedia Fintech News The SEC fake account drama caused significant volatility in the cryptocurrency market, with Bitcoin prices reaching a 19-month high of $47,900 before dropping back to $45,100. The hacked SEC Twitter account\u2019s false news led to a sell-off as investors quickly reduced leverage and positions, anticipating the impact of the ETF on Bitcoin prices. Despite expectations \u2026",
+        "KEYWORDS": "Crypto Live News|Crypto news",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704862474,
+        "UPDATED_ON": 1704863320,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276220,
+        "GUID": "https://coinpedia.org/?p=259787",
+        "PUBLISHED_ON": 1704862318,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "SEC Account Breach Reveals Absence of Two-Factor Authentication \u2013 X Confirms",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/sec-account-breach-reveals-absence-of-two-factor-authentication-x-confirms/",
+        "SOURCE_ID": 53,
+        "BODY": "The post SEC Account Breach Reveals Absence of Two-Factor Authentication \u2013 X Confirms appeared first on Coinpedia Fintech News The recent security breach involving the U.S. Securities and Exchange Commission\u2019s (SEC) Twitter account, managed on the X platform, has triggered widespread disruption within the crypto sphere. The compromised account, initially posting an announcement about the approval of a Bitcoin ETF, caused an immediate surge in Bitcoin\u2019s price. However, the SEC Chair Gary Gensler swiftly \u2026",
+        "KEYWORDS": "News|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704862379,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22276201,
+        "GUID": "https://www.newsbtc.com/?p=568817",
+        "PUBLISHED_ON": 1704862309,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Ethereum Price Technical Setup Suggests Fresh Surge Above $2,400",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/eth/ethereum-price-surge-above-2400/",
+        "SOURCE_ID": 21,
+        "BODY": "Ethereum price climbed higher above the $2,350 resistance. ETH outpaced Bitcoin and might even attempt a clear move above the $2,400 resistance. Ethereum is attempting a fresh increase above the $2,350 resistance level. The price is trading above $2,320 and the 100-hourly Simple Moving Average. There is a key rising channel forming with support near $2,300 on the hourly chart of ETH/USD (data feed via Kraken). The pair could start a fresh surge if there is a close above the $2,400 level. Ethereum Price Starts Increase Ethereum price formed a base above the $2,220 level and started a fresh increase. ETH saw a sharp upward move despite a drop in Bitcoin below $46,500. The price gained pace for a move above the $2,300 and $2,320 levels. It even broke the $2,350 resistance and tested the $2,400 zone. A high was formed near $2,399 and the price is now consolidating gains. There was a minor drop below $2,360. The price declined below the 23.6% Fib retracement level of the recent increase from the $2,243 swing low to the $2,399 high. Ethereum is now trading above $2,320 and the 100-hourly Simple Moving Average. There is also a key rising channel forming with support near $2,300 on the hourly chart of ETH/USD. If there is a fresh increase, the price might face resistance near the $2,380 level. The next major resistance is now near $2,400. A clear move above the $2,400 level might send ETH toward $2,440. A close above the $2,440 resistance could start a decent upward move. Source: ETHUSD on TradingView.com The next key resistance is near $2,550. If the bulls push Ethereum above $2,550, there could be a rally toward $2,720. Any more gains might send the price toward the $2,800 zone. Another Decline in ETH? If Ethereum fails to clear the $2,400 resistance, it could start a fresh decline. Initial support on the downside is near the $2,320 level or the 50% Fib retracement level of the recent increase from the $2,243 swing low to the $2,399 high. The first key support could be the $2,300 zone. A downside break and a close below $2,300 might send the price further lower. In the stated case, Ether could test the $2,240 support. Any more losses might send the price toward the $2,150 level. Technical Indicators Hourly MACD \u2013 The MACD for ETH/USD is gaining momentum in the bullish zone. Hourly RSI \u2013 The RSI for ETH/USD is now above the 50 level. Major Support Level \u2013 $2,300 Major Resistance Level \u2013 $2,400",
+        "KEYWORDS": "ETH|ethbtc|ethereum|ethusd|ETHUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704862362,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22275890,
+        "GUID": "https://coinpedia.org/?p=259784",
+        "PUBLISHED_ON": 1704861499,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Bitcoin\u2019s Fear/Greed Index Signals Extreme Greed As BTC Price Flashes Intense Volatility",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/bitcoins-fear-greed-index-signals-extreme-greed-as-btc-price-flashes-intense-volatility/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Bitcoin\u2019s Fear/Greed Index Signals Extreme Greed As BTC Price Flashes Intense Volatility appeared first on Coinpedia Fintech News Bitcoin\u2019s value climbed beyond $47,000, reaching its peak since April 2022. This rise was triggered by increasing anticipation surrounding the potential approval of a spot-based Bitcoin ETF in the United States. As a result, the rising BTC price has steered the market into a state of extreme greed, indicating the chances of significant volatility in \u2026",
+        "KEYWORDS": "Price Analysis|Bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704861574,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22275862,
+        "GUID": "https://cryptonews.com/?p=149440",
+        "PUBLISHED_ON": 1704861499,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22275862.jpeg",
+        "TITLE": "X Confirms US SEC\u2019s Official Account Was Hacked, No Insider Error Detected",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/x-confirms-us-secs-official-account-was-indeed-hacked.htm",
+        "SOURCE_ID": 52,
+        "BODY": "SEC Chair Gary Gensler. Source: screenshot of a YouTube video / Yahoo Finance The official X account of the U.S. Securities and Exchange Commission (SEC) was compromised when it posted the fake spot Bitcoin ETF approval announcement, X has confirmed. SEC\u2019s Account did not Have a 2FA Set Up Upon completing a preliminary investigation, X The post X Confirms US SEC\u2019s Official Account Was Hacked, No Insider Error Detected appeared first on Cryptonews .",
+        "KEYWORDS": "Bitcoin News|News|US SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704861554,
+        "UPDATED_ON": 1704861556,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42409071,
+        "GUID": "GJVPKSa3D710Liw1gcCvxk",
+        "PUBLISHED_ON": 1704861144,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/6362f3b914ae14de672ad822b121f8c64c956bc9-3391x1909.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Hacker Seized SEC Phone Number to Post Fake Bitcoin ETF Approval, X Says",
+        "SUBTITLE": "The revelation raises questions about the investments regulator's security protocols.",
+        "AUTHORS": "Danny Nelson",
+        "URL": "https://coindesk.com/policy/2024/01/10/hacker-seized-sec-phone-number-to-post-fake-bitcoin-etf-approval-x-says",
+        "SOURCE_ID": 5,
+        "BODY": "The Securities and Exchange Commission (SEC) did not employ basic security measures on its X (formerly Twitter) account when it was \u201ccompromised\u201d to spread false bitcoin ETF news, according to the social media company.\n\nLate Tuesday, X\u2019s Safety team said it had completed its \u201cpreliminary investigation\u201d into the SEC\u2019s market-moving, false post on approval of bitcoin ETF applications, which the regulator blamed on its \u201ccompromised\u201d account.\n\n\u201cThe compromise was not due to any breach of X\u2019s systems, but rather due to an unidentified individual obtaining control over a phone number associated with the @SECGov account through a third party,\u201d X\u2019s Safety account posted.\n\nThe explanation seemingly rules out an \u201cinside job\u201d or \u201cfat finger\u201d theory of the midday post. Bitcoin [BTC] price pumped on the post, but quickly crashed after SEC Chair Gary Gensler clarified that the post was phony.\n\nThe incident raises new questions about basic security measures being taken by the SEC, the most powerful investment regulator in the U.S. and one whose statements are closely watched and traded on. Gensler himself has previously encouraged investors to take their security seriously.\n\nU.S. senators J.D. Vance and Thom Tillis have sent a letter to the SEC demanding an explanation of its lapse in cybersecurity.\n\n\u201cIt is unacceptable that the agency entrusted with regulating the epicenter of the world\u2019s capital markets would make such a colossal error,\u201d they wrote.\n\n\u201cWe can also confirm that the account did not have two-factor authentication enabled at the time the account was compromised. We encourage all users to enable this extra layer of security,\u201d X posted.\n\nFor full coverage of bitcoin ETFs, click here.\n\nAn SEC spokesperson did not immediately return a request for comment on the statement.\n\nUPDATE (Jan. 10, 05:54 UTC): Adds details on the response letter sent to SEC by U.S. lawmakers.",
+        "KEYWORDS": "SEC|Twitter|Bitcoin ETF",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743002538,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497845,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22275276,
+        "GUID": "https://www.cryptopolitan.com/?p=441275",
+        "PUBLISHED_ON": 1704860141,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22275276.jpeg",
+        "TITLE": "OpenAI GPT Store Sparks Concern as Copycat Apps Surface Ahead of Launch",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/openai-gpt-store-copycat-apps-surface/",
+        "SOURCE_ID": 43,
+        "BODY": "With the highly anticipated OpenAI GPT Store on the horizon, poised to become the go-to marketplace for generative chatbots, concerns are arising even before its official launch. Developers are sounding the alarm as copycat apps begin to emerge, mirroring the early challenges faced by the Apple App Store in 2008. Rebecca Nagel, VP of AI",
+        "KEYWORDS": "Innovators|AI|OpenAI GPT Store",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704860183,
+        "UPDATED_ON": 1704860184,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22275257,
+        "GUID": "https://cryptopotato.com/?p=300331",
+        "PUBLISHED_ON": 1704860112,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/27/22275257.jpeg",
+        "TITLE": "Spot Bitcoin ETF Approval Faces Potential Delay Due to This Clause",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptopotato.com/spot-bitcoin-etf-approval-faces-potential-delay-due-to-this-clause/",
+        "SOURCE_ID": 27,
+        "BODY": "Eleanor's revelation exposes the power of 17 C.F.R. Section 201.431, allowing any SEC Commissioner to review staff-approved matters.",
+        "KEYWORDS": "AA News|Crypto News|Bitcoin|Bitcoin ETF|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704860161,
+        "UPDATED_ON": 1704860162,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 27,
+            "SOURCE_KEY": "cryptopotato",
+            "NAME": "Crypto Potato",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopotato.png",
+            "URL": "https://cryptopotato.com/category/crypto-news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1458086400,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621041
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22274678,
+        "GUID": "https://www.cryptopolitan.com/?p=441263",
+        "PUBLISHED_ON": 1704858784,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22274678.jpeg",
+        "TITLE": "SAG-AFTRA Deal Carves the Route for AI Voice Actors in Video Games",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/sag-aftra-deal-ai-voice-actors-video-games/",
+        "SOURCE_ID": 43,
+        "BODY": "In a move that could reshape the landscape of voice acting in video games, the Screen Actors Guild-American Federation of Television and Radio Artists (SAG-AFTRA) has forged a deal with generative AI firm Replica Studios. The Hollywood union, representing a diverse array of performers, including voice and motion-capture artists, has ventured into the realm of",
+        "KEYWORDS": "Explained|AI|AI voice actors|SAG-AFTRA",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704858799,
+        "UPDATED_ON": 1704858800,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22274189,
+        "GUID": "https://news.bitcoin.com/?p=627140&preview=true&preview_id=627140",
+        "PUBLISHED_ON": 1704857436,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22274189.jpeg",
+        "TITLE": "Mad Money Host Jim Cramer Says \u2018Bitcoin Is Topping Out\u2019",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/mad-money-host-jim-cramer-says-bitcoin-is-topping-out/",
+        "SOURCE_ID": 14,
+        "BODY": "Jim Cramer, the host of CNBC\u2019s Mad Money show, says bitcoin is topping out. He recently said bitcoin cannot be killed, emphasizing that \u201cIt\u2019s a technological marvel, and people have to start recognizing that it\u2019s here to stay.\u201d Cramer\u2019s remarks followed a surge in the crypto market, with bitcoin surpassing $47,000 on Monday, driven by",
+        "KEYWORDS": "Featured|Crypto|crypto celebrities|Cryptocurrency|Jim Cramer|mad money",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704857627,
+        "UPDATED_ON": 1704857628,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22274088,
+        "GUID": "https://www.cryptopolitan.com/?p=441253",
+        "PUBLISHED_ON": 1704857300,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22274088.jpeg",
+        "TITLE": "CES 2024 \u2013 Exploring the Pinnacle of AI-Powered Tech Marvels",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/ces-2024-exploring-the-pinnacle-of-ai-powered-tech-marvels/",
+        "SOURCE_ID": 43,
+        "BODY": "In a world immersed in technological marvels, CES 2024 is proving to be a haven for artificial intelligence enthusiasts. AI has not just found its place; it\u2019s taken center stage, infiltrating diverse sectors of our daily lives. From transforming how we communicate with our smartphones to creating interactive personal assistant robots, the innovations showcased this",
+        "KEYWORDS": "Trending News|AI|CES 2024",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704857347,
+        "UPDATED_ON": 1704857349,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22273993,
+        "GUID": "https://coinpedia.org/?p=259774",
+        "PUBLISHED_ON": 1704857071,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "SEC Faces Scrutiny After Bitcoin ETF Approval Hoax : Here\u2019s What Actually Happened",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/sec-faces-scrutiny-after-bitcoin-etf-approval-hoax-heres-what-actually-happened/",
+        "SOURCE_ID": 53,
+        "BODY": "The post SEC Faces Scrutiny After Bitcoin ETF Approval Hoax : Here\u2019s What Actually Happened appeared first on Coinpedia Fintech News The recent breach of the U.S. Securities and Exchange Commission\u2019s (SEC) X Twitter account, leading to a false announcement about Bitcoin ETF approvals, has triggered an uproar among lawyers, senators, and analysts. The Call for Investigations Charles Gasparino of Fox Business, quoting securities lawyers, highlighted the necessity for the SEC to investigate itself regarding alleged \u2026",
+        "KEYWORDS": "News|Bitcoin ETF",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704857151,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22273608,
+        "GUID": "https://en.coin-turk.com/?p=123875",
+        "PUBLISHED_ON": 1704856244,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22273608.jpeg",
+        "TITLE": "Ripple\u2019s Legal Battle with the SEC: A Turning Point Approaches",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/ripples-legal-battle-with-the-sec-a-turning-point-approaches/",
+        "SOURCE_ID": 79,
+        "BODY": "Ripple scored multiple victories against the SEC last year. All charges against Ripple executives were dismissed by the court. Continue Reading: Ripple\u2019s Legal Battle with the SEC: A Turning Point Approaches",
+        "KEYWORDS": "Ripple (XRP)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704856270,
+        "UPDATED_ON": 1704856273,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22273336,
+        "GUID": "https://cryptonews.com/?p=149281",
+        "PUBLISHED_ON": 1704855610,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22273336.jpeg",
+        "TITLE": "Ukrainian Central Bank Says \u2018Crypto Isn\u2019t Money,\u2019 Vows to Regulate Sector",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/ukrainian-central-bank-says-crypto-isnt-money-vows-to-regulate-sector.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Source: Bumble Dee/Adobe The National Bank of Ukraine (NBU) has stated that crypto \u201cis not money,\u201d and has reaffirmed its intention to regulate the sector \u2013 using EU law as a benchmark. The comments were made by the First Deputy Governor of the NBU Kateryna Rozhkova in a TV interview with My-Ukraina. Rozhkova said: \u201c[Cryptoassets] The post Ukrainian Central Bank Says \u2018Crypto Isn\u2019t Money,\u2019 Vows to Regulate Sector appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|News|Regulation|Ukraine",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704855669,
+        "UPDATED_ON": 1704855671,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22273287,
+        "GUID": "https://www.newsbtc.com/?p=568814",
+        "PUBLISHED_ON": 1704855536,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22273287.jpeg",
+        "TITLE": "Bitcoin Price Rejects 48K After The SEC Drama But Uptrend Still Intact",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-rejects-48k/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price jumped toward $48,000 after the hacked SEC account tweet. BTC trimmed all gains, but the uptrend support is still intact near $45,200. Bitcoin spiked toward the $47,800 and $48,000 resistance levels. The price is trading above $45,500 and the 100 hourly Simple moving average. There is a major contracting triangle forming with resistance near $46,800 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could continue to move up toward the $48,000 level unless there is a close below $45,000. Bitcoin Price Faces Rejection Bitcoin price started a fresh increase above the $45,500 resistance zone. BTC gained bullish momentum above the $46,000 and $46,500 levels after the hacked SEC account tweet about the ETF approval. After clarification, there was a sharp rejection near the $48,000 zone. A high was formed near $47,988 before the price started a fresh decline. There was a move below the $47,000 and $46,500 levels. The price dived toward the $45,000 support. A low was formed near $44,828 and the price is now rising. It is back above the 23.6% Fib retracement level of the recent decline from the $47,988 swing high to the $44,828 low. Bitcoin is now trading above $45,500 and the 100 hourly Simple moving average. There is also a major contracting triangle forming with resistance near $46,800 on the hourly chart of the BTC/USD pair. On the upside, immediate resistance is near the $465,400 level. It is near the 50% Fib retracement level of the recent decline from the $47,988 swing high to the $44,828 low. Source: BTCUSD on TradingView.com The first major resistance is $46,800. A clear move above the $46,800 resistance could send the price toward the $47,200 resistance. The next resistance is now forming near the $48,000 level. A close above the $48,000 level could send the price further higher. The next major resistance sits at $49,250. More Losses In BTC? If Bitcoin fails to rise above the $46,800 resistance zone, it could start a fresh decline. Immediate support on the downside is near the $45,550 level. The next major support is $45,200. If there is a move below $45,200, the price could gain bearish momentum. In the stated case, the price could drop toward the $44,800 support in the near term. Technical indicators: Hourly MACD \u2013 The MACD is now losing pace in the bearish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now below the 50 level. Major Support Levels \u2013 $45,500, followed by $45,200. Major Resistance Levels \u2013 $46,400, $46,800, and $47,200.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704855566,
+        "UPDATED_ON": 1704855566,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272880,
+        "GUID": "https://www.cryptopolitan.com/?p=441247",
+        "PUBLISHED_ON": 1704854511,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22272880.jpeg",
+        "TITLE": "Genesis creditors accuse DCG of unfair repayment",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/genesis-creditors-dcg-unfair-repayment/",
+        "SOURCE_ID": 43,
+        "BODY": "The financial saga between Digital Currency Group (DCG) and its indebted partner, Genesis, has escalated further, with a fresh wave of accusations hitting the courtroom\u2019s air. Despite DCG\u2019s assertion of settling its entire debt with the bankrupt cryptocurrency lender Genesis, a self-organized cluster of Genesis creditors has thrown a wrench in the works. They have",
+        "KEYWORDS": "Industry News|DCG|Genesis global",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704854603,
+        "UPDATED_ON": 1704854605,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272543,
+        "GUID": "https://www.cryptopolitan.com/?p=441236",
+        "PUBLISHED_ON": 1704853781,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22272543.jpeg",
+        "TITLE": "SEC is investigating cause of X account hack",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/sec-is-investigating-cause-of-x-account-hack/",
+        "SOURCE_ID": 43,
+        "BODY": "The digital landscape was thrown into disarray when the Securities and Exchange Commission\u2019s X account emitted a false beacon of hope, announcing the approval of spot Bitcoin ETFs. This digital mirage, later clarified as a hoax by the SEC, underscores the vulnerability of even the most fortified digital entities. A breach into the SEC\u2019s X",
+        "KEYWORDS": "Latest News|News|Gary Gensler|SEC|X",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704853804,
+        "UPDATED_ON": 1704853806,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272335,
+        "GUID": "https://www.cryptopolitan.com/?p=441230",
+        "PUBLISHED_ON": 1704853266,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22272335.jpeg",
+        "TITLE": "SEC in big trouble over fake Bitcoin ETF approval post",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/sec-trouble-fake-bitcoin-etf-approval-post/",
+        "SOURCE_ID": 43,
+        "BODY": "The U.S. Securities and Exchange Commission (SEC) finds itself in an unprecedented debacle following a significant misstep involving the volatile world of Bitcoin ETFs. An alarming incident occurred earlier this week when the SEC\u2019s social media account was hacked, leading to a false announcement about the approval of Bitcoin ETFs. This event has stirred a",
+        "KEYWORDS": "Bitcoin News|SEC|Spot Bitcoin ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704853305,
+        "UPDATED_ON": 1704853306,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22273482,
+        "GUID": "https://timestabloid.com/?p=27104",
+        "PUBLISHED_ON": 1704853261,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Google Bard Predicts Shiba Inu (SHIB) Price If SEC Approves Bitcoin ETF",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/google-bard-predicts-shiba-inu-shib-price-if-sec-approves-bitcoin-etf/",
+        "SOURCE_ID": 67,
+        "BODY": "The excitement in the crypto world is palpable as the anticipation surrounding the potential approval of a spot Bitcoin Exchange-Traded Fund (ETF) rises. While the approval from the U.S. Securities and Exchange Commission remains pending, Google Bard, a powerful AI developed by Google, is making interesting predictions. Shiba Inu (SHIB), the second largest meme coin The post Google Bard Predicts Shiba Inu (SHIB) Price If SEC Approves Bitcoin ETF appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Google Bard|SHIB|SHIB Price|Shiba Inu|Shiba Inu Price",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704855984,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272087,
+        "GUID": "https://www.cryptopolitan.com/?p=441225",
+        "PUBLISHED_ON": 1704852682,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22272087.jpeg",
+        "TITLE": "Fintech, crypto under scrutiny in high-stakes global AML efforts",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/fintech-crypto-high-stakes-global-aml-effort/",
+        "SOURCE_ID": 43,
+        "BODY": "The fintech and cryptocurrency industries have recently found itself under the stern gaze of global anti-money laundering (AML) watchdogs. This shift marks a significant pivot from traditional financial institutions to these burgeoning sectors. In an unprecedented turn of events, the fintech and crypto sectors have outpaced their conventional counterparts in terms of penalties for failing",
+        "KEYWORDS": "Industry News|crypto industry|Fintech",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704852720,
+        "UPDATED_ON": 1704852721,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272065,
+        "GUID": "https://en.coin-turk.com/?p=123872",
+        "PUBLISHED_ON": 1704852630,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22272065.jpeg",
+        "TITLE": "Analysis of Bitcoin Miners\u2019 Recent Sales Activity",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/analysis-of-bitcoin-miners-recent-sales-activity/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin miners sold about 2,300 BTC in last 72 hours. These sales, worth approximately $105.8 million, signal a significant shift. Continue Reading: Analysis of Bitcoin Miners\u2019 Recent Sales Activity",
+        "KEYWORDS": "Bitcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704852705,
+        "UPDATED_ON": 1704852707,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22271953,
+        "GUID": "https://www.cryptopolitan.com/?p=441219",
+        "PUBLISHED_ON": 1704852369,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22271953.jpeg",
+        "TITLE": "World Bank sounds alarm on global economic growth",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/world-bank-alarm-on-global-economic-growth/",
+        "SOURCE_ID": 43,
+        "BODY": "The economic landscape is shifting dramatically, and the World Bank is at the forefront, sounding a resounding alarm. In a stark revelation, the institution has projected that the global economy is bracing for its most sluggish growth spurt in three decades. This forecast, poised to redefine economic narratives in 2024, underscores a looming challenge that",
+        "KEYWORDS": "Economy|News|global economy|World Bank",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704852400,
+        "UPDATED_ON": 1704852402,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22271800,
+        "GUID": "https://news.bitcoin.com/?p=627144&preview=true&preview_id=627144",
+        "PUBLISHED_ON": 1704852055,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22271800.jpeg",
+        "TITLE": "SEC Chair Gary Gensler Issues Crypto Investing Advice \u2014 Lawyers See as Prelude to Spot Bitcoin ETF Approval",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/sec-chair-gary-gensler-issues-crypto-investing-advice-lawyers-see-as-prelude-to-spot-bitcoin-etf-approval/",
+        "SOURCE_ID": 14,
+        "BODY": "U.S. Securities and Exchange Commission (SEC) Chairman Gary Gensler has advised investors to be cautious when considering crypto investments. His advice followed a series of warnings he issued the day before regarding the risks of crypto investing. The SEC is expected to green-light multiple spot bitcoin exchange-traded funds (ETFs) on Wednesday. Gary Gensler\u2019s Advice to",
+        "KEYWORDS": "Regulation|Crypto|crypto advice|crypto investing|crypto investing advice|crypto regulations|Cryptocurrency|Gary Gensler|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704852069,
+        "UPDATED_ON": 1704852071,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22271830,
+        "GUID": "https://www.newsbtc.com/?p=568799",
+        "PUBLISHED_ON": 1704852051,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Epic Rally Alert: Solana Hourly Chart Reveals Bull Flag Formation, SOL Targets $163",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/solana/epic-rally-alert-solana-hourly-chart-reveals-bull-flag-formation-sol-targets-163/",
+        "SOURCE_ID": 21,
+        "BODY": "Solana (SOL), the fifth largest cryptocurrency by market capitalization, has experienced a significant surge after undergoing a correction from its 20-month high of $125, reached on December 25. Following a dip to the $85 level on Monday, January 8, SOL reclaimed the $100 level again, demonstrating a 6.4% surge in the past 24 hours. Moreover, technical analysis indicates a potential bullish continuation pattern known as a bull flag in Solana\u2019s 1-hour chart, which suggests the possibility of further price gains beyond the previous high. Solana Optimism For Price Breakout Technical analyst Ali Martinez has identified a bullish pattern known as a bull flag formation on Solana\u2019s hourly chart. A bull flag is characterized by a consolidation period following a strong upward move. In this case, the dip to the $85 level could be considered the consolidation phase. The formation suggests that SOL may experience another significant upward move shortly. As seen in the chart above, to confirm the validity of the bull flag pattern, SOL needs to achieve a decisive close above the $110 resistance level. Such a breakthrough could catalyze upward momentum and propel the price to new highs. Related Reading: Global Mega Bank Standard Chartered Releases Bullish Forecast For Spot Bitcoin ETFs If the bull flag pattern holds, Ali Martinez anticipates that SOL could aim for an ambitious target of $163. However, Solana faces multiple resistance levels that it must overcome to reach the potential target indicated in Ali Martinez\u2019s hourly chart analysis. The $110 resistance, the $120 mark, and the previous 20-month high of $125 present significant hurdles for Solana\u2019s price action. These levels have the potential to impede further upward movement, as they have previously acted as resistance during the bear market of 2022. Additionally, the $132 and $137 levels are anticipated to provide additional resistance, as they were the price points from which Solana\u2019s price decreased in April 2022. Lastly, the $151 and $154 levels will serve as the final thresholds for Solana\u2019s bears to hold if they aim to halt any potential price increase before reaching the $163 target. Solana\u2019s Ecosystem Consistent Growth Despite the volatility in SOL\u2019s price over the past month, Token Terminal data reveals consistent growth in Solana\u2019s blockchain ecosystem. According to the data, Solana\u2019s circulating market cap has surged impressively to $43.54 billion, representing a substantial 20.08% increase in value over the last 30 days. Moreover, the fully diluted market cap has surged to $57.13 billion, reflecting an 18.82% growth, which illustrates a strong investor interest in Solana and its potential for future growth. Solana\u2019s revenue has also experienced substantial growth over the past 30 days, with a staggering increase of 217.18% to reach $5.68 million.\u00a0On an annual basis, the revenue has reached an impressive $69.12 million, exhibiting a remarkable surge of 142.15%. Related Reading: These Altcoins Are Showing Most Bullish & Bearish Divergences: Santiment Ultimately, Solana\u2019s fees have significantly increased over the past 30 days, with an increase of 217.18% to $11.36 million. On an annualized basis, the fees amount to $138.24 million, marking a substantial growth of 142.15%, reflecting the network\u2019s growing usage and transactional activity. Featured image from Shutterstock, chart from TradingView.com",
+        "KEYWORDS": "Solana|crypto|cryptocurrency|SOL news|SOL Price|SOL price analysis|SOL Price chart|SOL price target|Solana ( SOL)|Solana $100|Solana blockchain|Solana Decline|Solana DeFi|Solana Ecosystem|solana labs|Solana network|Solana news|Solana Price|Solana price analysis|Solana Price prediction",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704852156,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22271617,
+        "GUID": "https://www.cryptopolitan.com/?p=441207",
+        "PUBLISHED_ON": 1704851515,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22271617.jpeg",
+        "TITLE": "SEC Chair issues second crypto warning in 24 hours",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/sec-chair-second-crypto-warning-in-24-hours/",
+        "SOURCE_ID": 43,
+        "BODY": "Gary Gensler, the anti-crypto Chair of the U.S. Securities and Exchange Commission (SEC), is known for not mincing words when it comes to the risks associated with cryptocurrencies. Gensler issued a second warning within 24 hours, emphasizing the need for caution among investors considering crypto assets. This latest advisory follows a string of concerns raised",
+        "KEYWORDS": "Latest News|News|Gary Gensler|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704851547,
+        "UPDATED_ON": 1704851548,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272193,
+        "GUID": "https://timestabloid.com/?p=27083",
+        "PUBLISHED_ON": 1704851347,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Google Bard Predicts Solana (SOL) Price Should Bitcoin Hit $200,000 Post-Halving",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/google-bard-predicts-solana-sol-price-should-bitcoin-hit-200000-post-halving/",
+        "SOURCE_ID": 67,
+        "BODY": "The highly anticipated Bitcoin halving event in April has been a driving force in the crypto market since last year. The event has ignited a firestorm of speculation about its likely impact on altcoins. With Bitcoin potentially soaring to $200,000 after halving, we asked Bard, Google\u2019s AI-powered chatbot, to know how Solana (SOL) could rise. The post Google Bard Predicts Solana (SOL) Price Should Bitcoin Hit $200,000 Post-Halving appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Google Bard|SOL|SOL Price|Solana",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704853001,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22271400,
+        "GUID": "https://www.cryptopolitan.com/?p=441200",
+        "PUBLISHED_ON": 1704850879,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22271400.jpeg",
+        "TITLE": "Bitcoin sees wild fluctuations over bogus SEC ETF news",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/bitcoin-wild-fluctuations-bogus-sec-etf-news/",
+        "SOURCE_ID": 43,
+        "BODY": "In the high-stakes casino of cryptocurrency, Bitcoin just rode a rollercoaster thanks to some shenanigans involving the US Securities and Exchange Commission\u2019s (SEC) social media. It\u2019s a story filled with plot twists fit for a Hollywood thriller, but with real money at stake. Here\u2019s a dive into this financial whirlwind that had Bitcoin enthusiasts and",
+        "KEYWORDS": "Bitcoin News|Bitcoin (BTC)|SEC|Spot Bitcoin ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704850932,
+        "UPDATED_ON": 1704850934,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22274611,
+        "GUID": "https://cryptonews.com/?p=149213",
+        "PUBLISHED_ON": 1704850419,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22274611.jpeg",
+        "TITLE": "Bitcoin Price Prediction as VanEck Buys $72.5 M in BTC \u2013 ETF Decision Within 48 Hours",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/bitcoin-price-prediction-as-vaneck-buys-72-5-m-in-btc-etf-decision-within-48-hours.htm",
+        "SOURCE_ID": 52,
+        "BODY": "As the cryptocurrency world eagerly awaits the U.S. Securities and Exchange Commission\u2019s (SEC) decision on Bitcoin ETFs, the market is abuzz with speculation and activity. Bitcoin price has consistently held strong above the $47,000 mark, drawing strength from the growing optimism surrounding the approval of Bitcoin ETFs. This bullish trend is further reinforced by the The post Bitcoin Price Prediction as VanEck Buys $72.5 M in BTC \u2013 ETF Decision Within 48 Hours appeared first on Cryptonews .",
+        "KEYWORDS": "Bitcoin News|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704858684,
+        "UPDATED_ON": 1704858686,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272191,
+        "GUID": "https://timestabloid.com/?p=27075",
+        "PUBLISHED_ON": 1704850250,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Analyst: XRP Is Primed For 39,185% Rally to $220 with Gamma-Ray Burst",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/analyst-xrp-is-primed-for-39185-rally-to-220-with-gamma-ray-burst/",
+        "SOURCE_ID": 67,
+        "BODY": "Prominent crypto analyst EGRAG CRYPTO (@egragcrypto) has stirred up excitement in the XRP community with a technical analysis forecasting a potential astronomical leap in the altcoin\u2019s price. Drawing a striking parallel to the explosive energy of a Gamma-Ray Burst (GRB), EGRAG CRYPTO predicts a surge that could propel XRP as high as $220. Read Also: The post Analyst: XRP Is Primed For 39,185% Rally to $220 with Gamma-Ray Burst appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|XRP|XRP Price|XRP Price Analysis|XRP Price Prediction",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704853001,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22272190,
+        "GUID": "https://timestabloid.com/?p=27092",
+        "PUBLISHED_ON": 1704849775,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "SEC Chair Gary Gensler Debunks Approval Of Bitcoin ETF",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/sec-chair-gary-gensler-debunks-approval-of-bitcoin-etf/",
+        "SOURCE_ID": 67,
+        "BODY": "A phantom tweet from the U.S. Securities and Exchange Commission (SEC) sent shockwaves through the cryptosphere on January 9th, igniting a firestorm of speculation. Crypto enthusiasts were tantalized by the prospect of the long-awaited approval of the first spot Bitcoin ETF in the United States. But alas, the excitement was short-lived. Read Also: SEC Chair The post SEC Chair Gary Gensler Debunks Approval Of Bitcoin ETF appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Bitcoin|Bitcoin ETF|BTC|Gary Gensler|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704853001,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42409062,
+        "GUID": "GJVPKSa3D710Liw1gcCvdu",
+        "PUBLISHED_ON": 1704849745,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/78fa4b1d21c27e31fd860a11495efd09ff0c48b6-2048x1152.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Crypto Boosters Attack SEC for 'Manipulating' BTC Market After ETF Tweet",
+        "SUBTITLE": "Lawmakers and crypto boosters are asking questions about how the SEC's X (formerly Twitter) account was compromised, leading to a bogus tweet on Tuesday.",
+        "AUTHORS": "Danny Nelson",
+        "URL": "https://coindesk.com/policy/2024/01/10/crypto-boosters-attack-sec-for-manipulating-btc-market-after-etf-tweet",
+        "SOURCE_ID": 5,
+        "BODY": "Nearly seven years ago, the Securities and Exchange Commission (SEC) denied the first spot bitcoin exchange-traded fund (ETF) application, citing the risk presented to investors by market manipulation. It would become a familiar refrain for the countless rejections that followed.\n\nThe regulator's got some explaining to do.\n\nTuesday's bogus tweet from the SEC's official X (formerly Twitter) account caused a rapid pump and then plummet in bitcoin's price as traders tried to make sense of the apparent approval. By the looks of it, the powerful regulator had just greenlit every prospective BTC ETF application, delivering bitcoin speculators their long-awaited victory a full day ahead of schedule.\n\nOf course, the suspicious post \u2013 it was paired with a $BTC cashtag \u2013 was a hoax. Within minutes Chair Gary Gensler tweeted from his own account that SEC had not approved anything. Bitcoin markets continued their sell-off in response.\n\nRead more: SEC Has Not Approved Bitcoin ETF, but Its Hacked X Account Briefly Said Otherwise\n\nThe whole charade prompted calls for an investigation by crypto-friendly lawmakers and enraged social media users alike into how the SEC allowed itself to become a disinformation platform.\n\n\"Fraudulent announcements, like the one that was made on the SEC\u2019s social media, can manipulate markets. We need transparency on what happened,\" tweeted Senator Cynthia Lummis (R-Wy.) after the SEC confirmed its account has been \"compromised.\"\n\nIt was an ironic twist in what many expected were the final hours of the SEC's stonewalling of the spot bitcoin ETF.\n\nThe SEC's own statements primed traders for overreacting to this type of misinformation. In mid-October the regulator tweeted \"Careful what you read on the internet. The best source of information about the SEC is the SEC,\" in response to a retracted CoinTelegraph tweet that stated that BlackRock's bitcoin ETF application had been approved.\n\nWhile the first part of that tweet retained its credibility Tuesday, the second half was reduced to farce. As many commentators pointed out, even the SEC cannot be trusted for what's going on at the SEC.\n\nLast week, an SEC spokesperson told CoinDesk that any decisions would first be posted on its own internal EDGAR database. Of course, the general public and even informed observers cast such guidance aside on Tuesday.\n\n\"Does this mean we can blame more of the @secgov\u2019s horrible rulemaking and so-called regulation by enforcement on a 'compromised account'?, tweeted Rep. Bill Huizenga in response to Gensler.\n\nBeyond the gleeful irony of it all, the SEC's apparently hacked account raised uncomfortable questions about how seriously the regulator took its mandate to protect itself in order to protect investors (though it's unclear how exactly the X account was compromised).\n\n\"The SEC will work with law enforcement and our partners across government to investigate the matter and determine appropriate next steps relating to both the unauthorized access and any related misconduct,\" the regulator said hours into the episode.",
+        "KEYWORDS": "Regulations|Bitcoin ETF|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743002538,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497845,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22270619,
+        "GUID": "https://en.coin-turk.com/?p=123869",
+        "PUBLISHED_ON": 1704849038,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22270619.jpeg",
+        "TITLE": "Whale Movements in Crypto: Strategic Accumulation of Select Altcoins",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/whale-movements-in-crypto-strategic-accumulation-of-select-altcoins/",
+        "SOURCE_ID": 79,
+        "BODY": "Whales observed moving into SHIB, BIGTIME, MKR, and RNDR cryptocurrencies. Diverse whale accumulation strategies reflect market dynamics and expectations. Continue Reading: Whale Movements in Crypto: Strategic Accumulation of Select Altcoins",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704849140,
+        "UPDATED_ON": 1704849142,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 40,
+                "NAME": "MKR",
+                "CATEGORY": "MKR"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 94,
+                "NAME": "RNDR",
+                "CATEGORY": "RNDR"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22270340,
+        "GUID": "https://www.newsbtc.com/?p=568779",
+        "PUBLISHED_ON": 1704848452,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/22270340.jpeg",
+        "TITLE": "Ready For Liftoff: Ethereum Eyes Breakthrough As Analyst Signals Upward Trend",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/ethereum/ethereum-eyes-breakthrough-as-analyst-signals-upward-trend/",
+        "SOURCE_ID": 21,
+        "BODY": "Ethereum (ETH) is currently at a crossroads that could define its trajectory in the coming weeks. Renowned crypto analyst Micha\u00ebl van de Poppe has shared a notably bullish perspective, highlighting Ethereum\u2019s approach to its 2022 low as a potential springboard for a breakout. In his analysis, Van de Poppe underscores the importance of Ethereum\u2019s current positioning, suggesting that its proximity to last year\u2019s low could be a catalyst for absorbing liquidity and igniting a bullish trend. Related Reading: Ethereum Price Signals Bearish Rection, Why ETH Could Drop 5% Analyst\u2019 Ethereum Bullish Projection Amid Market Movements Van de Poppe\u2019s forecast hinges on the broader market context, particularly the potential approval of a spot Bitcoin exchange-traded fund (ETF) in the US. Should this approval materialize, he anticipates a significant impact on the ETH/BTC trading pair, potentially leading to a liquidation candle \u2013 a sharp price movement. Subsequently, Van de Poppe predicts a substantial shift in market dynamics with funds rotating into Ethereum. This move, he believes, will be accompanied by a \u201cbullish weekly divergence,\u201d setting Ethereum on an upward trajectory. #Ethereum approaches the low of 2022 and is likely going to take the liquidity there. If an ETF approval for #Bitcoin happens, I think we\u2019ll have a liquidation candle on ETH/BTC and after that a rotation into Ethereum, combined with a bullish weekly divergence. pic.twitter.com/kGq91S7kq9 \u2014 Micha\u00ebl van de Poppe (@CryptoMichNL) January 9, 2024 Meanwhile, Ethereum appears to be struggling to catch up with Bitcoin\u2019s price performance. It recently surpassed the $2,300 mark, echoing Bitcoin\u2019s surge above $47,000 \u2013 its highest since April 2022. However, Ethereum has seen a slight retracement and is currently trading around $2,249. This slight dip comes amid a week when the asset experienced a 5.8% decline, contrasting with its significant trading volume surge from $13 billion last Tuesday to over $23 billion today. Upward Swing With Potential Spot Bitcoin ETF Approval The critical factor in Van de Poppe\u2019s analysis is the potential approval of a spot Bitcoin ETF in the US. The market is on edge, with major players like BlackRock leading the spot ETF race alongside others like Grayscale Investments, Valkyrie, and ARK 21Shares. These firms have recently submitted updated 19b-4 filings for their proposed Bitcoin ETFs, with the market sentiment heavily leaning towards a positive outcome. BlackRock just re-filed their S-1 based on last min comments given yesterday. Hard to tell what has changed at first glance, but imp thing is that the unheard of 24hr turnaround time bt filing, comments and re-filing tells us all parties aiming to get this show on road pronto. pic.twitter.com/61cPtGJ4Oy \u2014 Eric Balchunas (@EricBalchunas) January 9, 2024 BlackRock, in particular, has stirred significant optimism in this spot Bitcoin ETF race. With an approval decision expected by January 10, tomorrow, such a development could bolster Bitcoin and catalyze a fund rotation into Ethereum. Van de Poppe isn\u2019t alone in his bullish stance on Ethereum. Crypto Tony, another prominent crypto analyst, shares a similar outlook. Tony posits that Ethereum\u2019s path to a bullish phase could commence if it maintains above the key level of $2,130. Related Reading: Ethereum Poised For Breakout? Analyst Pinpoint Key Levels For Monumental Surge Currently trading above this crucial point, Ethereum\u2019s stability at or above this level is considered a sign of market strength, potentially paving the way for future gains. Furthermore, a push towards and above the $2,500 mark could significantly bolster Ethereum\u2019s bullish momentum, as highlighted by Crypto Tony. $ETH / $USD \u2013 Update The ETH range is simple. Remain above $2,130 and we are bullish .. Reclaim the range high at $2,500 and we are really bullish pic.twitter.com/YKOph2YbRY \u2014 Crypto Tony (@CryptoTony__) January 8, 2024 Featured image from Unsplash, Chart from TradingView",
+        "KEYWORDS": "Ethereum|altcoin|bitcoin|crypto|ethereum|Ethereum prediction|ETHUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704848521,
+        "UPDATED_ON": 1704848522,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22270394,
+        "GUID": "https://news.bitcoin.com/?p=627148&preview=true&preview_id=627148",
+        "PUBLISHED_ON": 1704848447,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22270394.jpeg",
+        "TITLE": "Standard Chartered: BTC Could Hit $200K in 2025 With Spot Bitcoin ETF Approval",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/standard-chartered-btc-could-hit-200k-in-2025-with-spot-bitcoin-etf-approval/",
+        "SOURCE_ID": 14,
+        "BODY": "Standard Chartered has predicted that the price of bitcoin could rise to $200,000 next year with the approval of spot bitcoin exchange-traded funds (ETFs) by the U.S. Securities and Exchange Commission (SEC). The bank\u2019s analysts described: \u201cWe see this as a watershed moment for normalizing bitcoin participation by institutional money, and we expect approval to",
+        "KEYWORDS": "Markets and Prices|Bitcoin markets|Bitcoin Predictions|Bitcoin Price|bitcoin trading|Crypto|Cryptocurrency|spot bitcoin ETFs|spot crypto ETFs|Standard Chartered",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704848629,
+        "UPDATED_ON": 1704848630,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 42409058,
+        "GUID": "GJVPKSa3D710Liw1gcCvXI",
+        "PUBLISHED_ON": 1704848400,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://cdn.sanity.io/images/s3y3vcno/production/c0268cae9f7a0a088e09d8f3de3d29a9779fa6c4-1051x591.jpg?w=300&h=300&fit=crop",
+        "TITLE": "Crypto Custodian BitGo Wins In-Principle Approval as Major Payments Institution in Singapore",
+        "SUBTITLE": "BitGo was also recently named by Hashdex as the custodian in its application to become an issuer of a spot exchange-traded fund.",
+        "AUTHORS": "Amitoj Singh",
+        "URL": "https://coindesk.com/policy/2024/01/10/crypto-custodian-bitgo-wins-in-principle-approval-as-major-payments-institution-in-singapore",
+        "SOURCE_ID": 5,
+        "BODY": "Crypto custodian BitGo was granted in-principle approval to operate as a Major Payment Institution (MPI) in Singapore, it said in a Wednesday email.\n\nUpon receiving the full license from the Monetary Authority of Singapore (MAS), the nation\u2019s central bank and regulator, BitGo clients will have access to buy and sell digital assets.\n\nMore than a dozen entities, including Coinbase, Crypto.com and Ripple, have secured full MPI licenses in the country as Singapore attempts to strike a balance between favorable and protective regulations while continuing to promote technology without speculation.\n\nThis approval \"comes on the heels of obtaining our BaFin license in Germany,\" CEO Mike Belshe said in the email. \"We look forward to expanding our global footprint and providing our clients with regulated, secure and trusted solutions.\u201d\n\nBitGo was last month named by Hashdex as bitcoin custodian in its application to become an issuer of a spot exchange-traded fund (ETF) in the U.S., approvals of which are widely expected from the Securities and Exchange Commission this week.\n\nRead More: Ravi Menon: Singapore's Middle Way Regulator\n\nUPDATE (Jan. 12, 06:35 UTC): Clarifies that BitGo clients will have access to buy and sell digital assets.\n\n\n\n\n\n",
+        "KEYWORDS": "Regulations|Singapore|Licenses|BitGo|Crypto Custodians|MAS",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1743002537,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497845,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22270703,
+        "GUID": "https://timestabloid.com/?p=27065",
+        "PUBLISHED_ON": 1704847835,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Ripple CTO Says Burning XRP in Escrow Would Have No Real Benefits. Here\u2019s why",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/ripple-cto-says-burning-xrp-in-escrow-would-have-no-real-benefits-heres-why/",
+        "SOURCE_ID": 67,
+        "BODY": "In the dynamic world of cryptocurrencies, where speculation and hype often take center stage, XRP has become a focal point of discussion. Recently, Ripple\u2019s Chief Technology Officer, David Schwartz, took to X to pour cold water on the idea of burning the massive XRP escrow. Is this a wise financial decision or just another illusion The post Ripple CTO Says Burning XRP in Escrow Would Have No Real Benefits. Here\u2019s why appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|David Schwartz|Ripple|Ripple CTO|Ripple Escrow|XRP",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704849338,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22270702,
+        "GUID": "https://timestabloid.com/?p=27084",
+        "PUBLISHED_ON": 1704847719,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Legal Expert Predicts Outcome Of This Ripple-SEC Lawsuit Quiet Period",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/legal-expert-predicts-outcome-of-this-ripple-sec-lawsuit-quiet-period/",
+        "SOURCE_ID": 67,
+        "BODY": "The Ripple v. SEC lawsuit has created a sense of anticipation and uncertainty within the XRP community. As the legal battle continues, legal expert Fred Rispoli offers valuable insights into the potential outcomes of this quiet period. The lack of updates and the SEC\u2019s cryptic quietude have fueled anxieties within the community. The question on The post Legal Expert Predicts Outcome Of This Ripple-SEC Lawsuit Quiet Period appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|Fred Rispoli|Ripple|Ripple-SEC Case|XRP|XRP Lawsuit",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704849338,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22269569,
+        "GUID": "https://decrypt.co/?p=212245",
+        "PUBLISHED_ON": 1704846475,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/22269569.jpeg",
+        "TITLE": "SEC and Twitter Announce Investigations Into Fake Bitcoin ETF Tweet",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/212245/sec-twitter-investigate-fake-bitcoin-etf-tweet",
+        "SOURCE_ID": 44,
+        "BODY": "The regulatory agency says it has terminated \"unauthorized access\" to its Twitter account.",
+        "KEYWORDS": "Coins",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704846710,
+        "UPDATED_ON": 1704847789,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22269157,
+        "GUID": "https://cryptonews.com/?p=149397",
+        "PUBLISHED_ON": 1704845737,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/22269157.jpeg",
+        "TITLE": "5 New Cryptocurrency That Crypto YouTubers Tip To Pump in 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/5-new-cryptocurrency-that-crypto-youtubers-tip-to-pump-in-2024.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Crypto influencers have chosen their top new cryptocurrency picks for 2024. Image by Pol Sol\u00e9, Adobe Stock. The cryptocurrency market never sleeps, and crypto influencers are already looking ahead to predict which new cryptocurrencies could pump in 2024. Three new projects\u2014XAI, TIA, and NFP\u2014are gaining traction among YouTube crypto experts who believe these new blockchain The post 5 New Cryptocurrency That Crypto YouTubers Tip To Pump in 2024 appeared first on Cryptonews .",
+        "KEYWORDS": "Industry Talk|new cryptocurrency|promising cryptocurrency|what to buy",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704845818,
+        "UPDATED_ON": 1704845820,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 118,
+                "NAME": "TIA",
+                "CATEGORY": "TIA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22269082,
+        "GUID": "https://news.bitcoin.com/?p=627202",
+        "PUBLISHED_ON": 1704845460,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22269082.jpeg",
+        "TITLE": "Turmoil in Crypto Market \u2014 Misleading SEC Post Triggers Significant Bitcoin Volatility",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/turmoil-in-crypto-market-misleading-sec-post-triggers-significant-bitcoin-volatility/",
+        "SOURCE_ID": 14,
+        "BODY": "Bitcoin\u2019s value experienced a turbulent Tuesday, largely due to a rogue post from the U.S. Securities and Exchange Commission\u2019s hijacked X account, mistakenly proclaiming the green light for all spot bitcoin exchange-traded funds (ETFs). False Spot ETF Approval Post Causes Chaos in Bitcoin Markets This erroneous message from the official Twitter of the U.S.",
+        "KEYWORDS": "Market Updates|Bitcoin|bitcoin etf|bitcoin SEC|Crypto|Cryptocurrency|SEC post",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704845632,
+        "UPDATED_ON": 1704873837,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22268973,
+        "GUID": "https://decrypt.co/?p=212226",
+        "PUBLISHED_ON": 1704845214,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/22268973.jpeg",
+        "TITLE": "Gensler's \u2018Compromised\u2019 Bitcoin ETF Tweet Inscribed as an Ordinals NFT",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/212226/fake-sec-gensler-tweet-inscribed-bitcoin-ordinals",
+        "SOURCE_ID": 44,
+        "BODY": "A fake tweet sent Bitcoin\u2019s price tumbling. Degens immortalized the SEC chair\u2019s response as digital art.",
+        "KEYWORDS": "bitcoin|NFTs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704845343,
+        "UPDATED_ON": 1704845351,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22268768,
+        "GUID": "https://www.newsbtc.com/?p=568771",
+        "PUBLISHED_ON": 1704844849,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitcoin Blasts Off As Institutionals Continue Buying On Coinbase",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/bitcoin-blasts-off-institutionals-buying-coinbase/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin has observed a sharp rally beyond the $47,000 level as data shows buying pressure on Coinbase has displayed no signs of letting off. Bitcoin Has Surged More Than 4% In Last 24 Hours As ETF Deadline Nears After the asset\u2019s indecisiveness over the last few days, the cryptocurrency has appeared to have picked its direction in the last 24 hours, as its price has increased sharply. Related Reading: Bitcoin Correlation To Nasdaq Continues To Be Negative: What It Means At the peak of this surge, the coin had crossed beyond the $47,300 mark, but since then, the coin has registered some pullback as it\u2019s now down to $46,500. The below chart shows how Bitcoin has performed during the last few days. Looks like the asset's price has blasted off in the past day | Source: BTCUSD on TradingView With this surge, the coin is up over 4% in the last 24 hours. The only cryptocurrencies in the top 20 market cap list that have attained better returns during this period are Solana (SOL) and Bitcoin Cash (BCH). This latest rally to levels not visited since March 2022 has come for the cryptocurrency as the US SEC deadline for a decision on BTC spot ETFs is approaching fast. With the expectation in the market widely being that the ETFs would get approved, it\u2019s not surprising that buyers may be jumping in, expecting the asset to rally further after the ETFs start trading. Data of an indicator could also point towards large entities being involved in accumulation in this leadup to the day of decision. BTC Coinbase Premium Gap Has Been Positive For More Than A Week Now As CryptoQuant Netherlands community manager Maartunn pointed out in a post on X, the Bitcoin Coinbase Premium Gap has been positive for several consecutive days. The \u201cCoinbase Premium Gap\u201d refers to a metric that keeps track of the difference between the Bitcoin prices listed on cryptocurrency exchanges Coinbase (USD pair) and Binance (USDT pair). This indicator\u2019s value tells us about the difference in the buying (or selling) behaviors on the two largest platforms in the sector. Below is a chart showing the recent trend in this metric\u2019s 14-day simple moving average (SMA). The value of the metric seems to have been green since a while now | Source: @JA_Maartun on X As displayed in the above graph, the Bitcoin Coinbase Premium Gap has been positive for almost 2024, with only one dip in the metric coming on the first day of the year. Related Reading: These Altcoins Are Showing Most Bullish & Bearish Divergences: Santiment This suggests that the buying pressure on Coinbase has been greater than on Binance for over a week now. US-based institutional investors widely use the former, while the latter hosts more global traffic. Thus, this indicates that large institutional traders have possibly been going shopping recently. Another indicator that suggests accumulation from the whales is the \u201clarge holders netflow\u201d metric from IntoTheBlock, which has displayed positive spikes recently. The data for the BTC large holders netflow since the start of the year | Source: IntoTheBlock on X \u201cLarge holders bought the dip! Bitcoin holders holding >1% of the supply accumulated more than 14k BTC over the past week as prices dipped below $43k,\u201d explains IntoTheBlock. Featured image from Shutterstock.com, charts from TradingView.com, CryptoQuant.com, IntoTheBlock.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin Coinbase Premium|Bitcoin Coinbase Premium Gap|Bitcoin institutional investors|Bitcoin Institutionals|bitcoin rally|btc|btcusd|coinbase",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1704844940,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 12,
+                "NAME": "BCH",
+                "CATEGORY": "BCH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    }
+]

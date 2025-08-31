@@ -1,0 +1,1334 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 45576220,
+        "GUID": "https://en.coinotag.com/bitcoin-faces-potential-pressure-near-100000-amid-political-fallout-and-liquidation-surge/",
+        "PUBLISHED_ON": 1749172133,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/45576220.jpeg",
+        "TITLE": "Bitcoin Faces Potential Pressure Near $100,000 Amid Political Fallout and Liquidation Surge",
+        "SUBTITLE": null,
+        "AUTHORS": "Marisol Navaro",
+        "URL": "https://en.coinotag.com/bitcoin-faces-potential-pressure-near-100000-amid-political-fallout-and-liquidation-surge/",
+        "SOURCE_ID": 77,
+        "BODY": "Bitcoin\u2019s recent plunge to $101,579 marks a significant market correction triggered by nearly $1 billion in liquidated crypto positions, underscoring heightened volatility in digital assets. The downturn is compounded by",
+        "KEYWORDS": "Analysis|News|BTC|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749172218,
+        "UPDATED_ON": 1749172219,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45576041,
+        "GUID": "https://www.newsbtc.com/?p=766966",
+        "PUBLISHED_ON": 1749171925,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/45576041.jpeg",
+        "TITLE": "Bitcoin Price Dips Sharply Below $102K as Profit-Taking Accelerates",
+        "SUBTITLE": null,
+        "AUTHORS": "Aayush Jindal",
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-dips-100500/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price started a fresh decline and tested the $100,500 zone. BTC is now consolidating and might extend losses below the $100,000 level. Bitcoin started a fresh decline below the $104,000 zone. The price is trading below $104,000 and the 100 hourly Simple moving average. There was a break below a key bullish trend line with support at $104,600 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could start a fresh decline if it breaks the $100,500 support zone. Bitcoin Price Dips Further Bitcoin price started a fresh decline and traded below the $104,500 support zone . BTC even settled below the $104,200 level to enter a short-term bearish zone. Besides, there was a break below a key bullish trend line with support at $104,600 on the hourly chart of the BTC/USD pair. Finally, the pair tested the $100,500 support zone. A low was formed at $100,400 and the price is now consolidating losses. There was a move above the $101,500 level. BTC tested the 23.6% Fib retracement level of the recent decline from the $106,820 swing high to the $100,400 low. Bitcoin is now trading below $103,000 and the 100 hourly Simple moving average . On the upside, immediate resistance is near the $102,000 level. The first key resistance is near the $103,200 level. The next key resistance could be $103,600. It is close to the 50% Fib retracement level of the recent decline from the $106,820 swing high to the $100,400 low. A close above the $103,600 resistance might send the price further higher. In the stated case, the price could rise and test the $104,200 resistance level. Any more gains might send the price toward the $105,000 level. More Losses In BTC? If Bitcoin fails to rise above the $103,200 resistance zone, it could start another decline. Immediate support is near the $101,200 level and the trend line. The first major support is near the $100,500 level. The next support is now near the $100,000 zone. Any more losses might send the price toward the $98,500 support in the near term. The main support sits at $97,200, below which BTC might gain bearish momentum. Technical indicators: Hourly MACD \u2013 The MACD is now gaining pace in the bearish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now below the 50 level. Major Support Levels \u2013 $101,200, followed by $100,500. Major Resistance Levels \u2013 $102,000 and $103,600.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749171968,
+        "UPDATED_ON": 1749171968,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575857,
+        "GUID": "https://www.newsbtc.com/?p=766500",
+        "PUBLISHED_ON": 1749171616,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/45575857.jpeg",
+        "TITLE": "From Wall Street To Red Square: Moscow Exchange Lists BlackRock Bitcoin Futures",
+        "SUBTITLE": null,
+        "AUTHORS": "Christian Encila",
+        "URL": "https://www.newsbtc.com/news/bitcoin/from-wall-street-to-red-square-moscow-exchange-lists-blackrock-bitcoin-futures/",
+        "SOURCE_ID": 21,
+        "BODY": "Russia\u2019s main exchange. the Moscow Exchange, has started offering Bitcoin futures contracts. This is one of the biggest moves yet in the country\u2019s slow but steady opening to cryptocurrencies. According to market insiders, these new contracts track the price of the BlackRock Bitcoin ETF, which has gathered over $72 billion in assets. Related Reading: $500M Bet On Solana: Education Platform Aims To Supercharge Its Treasury Trades will be priced in US dollars per lot, while settlements will happen in Russian rubles. This setup lets local traders tap into Bitcoin\u2019s price swings without touching foreign crypto platforms. Quarterly Contracts Linked To IBIT These Bitcoin futures will come out every three months, with the first batch due to expire in September 2025. Based on reports, only qualified investors will be allowed to trade on the MOEX. That means big banks, funds, and other approved financial groups can take part. Ordinary investors won\u2019t get in on these deals. The Bank of Russia gave the green light in May 2025 for such products, but it still warns most firms to steer clear of direct crypto deals. The idea seems to be to let big players handle the risk in a controlled way. Local Settlements Keep Risk In Rubles Moscow Exchange decided to price the contracts in US dollars. However, when it\u2019s time to settle, everything happens in rubles. This approach protects Russia from sudden swings in foreign markets. A trader can lock in a deal based on Bitcoin\u2019s value in dollars, yet get paid in their home currency. It\u2019s a setup that keeps money inside Russia even as it ties to a global crypto product. Some analysts see this as a smart middle ground. It lets Russia join the international cryptocurrency scene but without depending on overseas platforms. \ud83d\ude80 Moscow Stock Exchange Launches #Bitcoin Futures Contracts will only be available to qualified investors, with the futures tied to the value of the iShares Bitcoin Trust ETF, quoted in US dollars, and settled in Russian rubles. (TASS) The launch follows Sberbank\u2019s approval\u2026 pic.twitter.com/wMTRlK2Y0y \u2014 RT_India (@RT_India_news) June 4, 2025 Bank Of Russia\u2019s Cautious Stance Behind the scenes, the central bank is still cautious. It approved crypto-linked derivatives for qualified investors, but it hasn\u2019t opened the door for everyone. Most banks and investment firms are told not to put their clients into direct Bitcoin trades. Instead, they can offer tools like these futures if they qualify. This reflects a watchful stance on digital assets. Authorities acknowledge the lure of big profits, but they also want to avoid big losses. By keeping access limited, they hope to keep any trouble contained. Related Reading: Bitcoin Reserve Gets Military Nod, Senator Predicts Explosive 10-Year Surge Sberbank\u2019s New Bitcoin-Linked Bonds Meanwhile, Sberbank, the country\u2019s biggest bank, is working on its own crypto-based product. Soon, select clients will be able to buy structured bonds tied to Bitcoin\u2019s price. These bonds will also trade in rubles and won\u2019t require a crypto wallet. That way, people can bet on Bitcoin without opening accounts on foreign sites. Featured image from Lonely Planet, chart from TradingView",
+        "KEYWORDS": "Bitcoin|altcoins|bitcoin|bitcoin futures|BlackRock|btc|BTC news|btcusd|crypto|cryptocurrency",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749171657,
+        "UPDATED_ON": 1749171657,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45576098,
+        "GUID": "https://www.cryptopolitan.com/?p=740935",
+        "PUBLISHED_ON": 1749171600,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45576098.jpeg",
+        "TITLE": "Cheap New Cryptocurrency Under $0.05 Poised to Reach $2 Before Cardano (ADA), Here\u2019s Why",
+        "SUBTITLE": null,
+        "AUTHORS": "Cryptopolitan Media",
+        "URL": "https://www.cryptopolitan.com/cheap-new-cryptocurrency-under-0-05-poised-to-reach-2-before-cardano-ada-heres-why/",
+        "SOURCE_ID": 43,
+        "BODY": "Savvy investors are zeroing in on high-upside, low-cost opportunities, with the crypto market heating up in June 2025. Mutuum Finance (MUTM) , a cheap new cryptocurrency priced under $0.05, is gaining traction as a serious contender among the best cryptos to buy now. The project is selling at $0.03 and is gaining interest rapidly. Already, more than $9.9 million has been raised in the presale of Mutuum Finance, with 11,700 people participating so far, who will witness the tokens appreciate to $0.035 as phase six begins. While ADA remains a staple in long-term portfolios due to its smart contract infrastructure and consistent development, some analysts argue that MUTM\u2019s early positioning and projected tokenomics give it a realistic shot at hitting $2 before ADA reclaims that level. For those wondering what crypto to invest in, this new altcoin may be the breakout pick of the year. Cardano currently hovers around the $0.70 region. Mutuum Finance Presale Gains Steam as a Rising DeFi Player Mutuum Finance is attracting even greater investor interest with its growing decentralized finance (DeFi) lending platform. Leveraging cutting-edge DeFi technology and crypto lending features, the platform has already raised over $9.9 million and built a community of 11,700 holders. Currently, MUTM tokens trade at $0.03, with the following presale round having the price rise to $0.035. The early investors will achieve returns of up to 100%, with the token debuting at a price of $0.06. Increasing Credibility with Certik Audit Mutuum Finance\u2019s (MUTM) groundbreaking lending infrastructure is reshaping decentralized markets while cementing its reputation in the DeFi space. A huge milestone was achieved with the successful conduct of a smart contract audit by Certik, a move that drastically boosts investor trust. With this seal of approval, Mutuum Finance is now among the top crypto projects to watch. Leaderboard Feature Boosts Community Engagement To further tap into its users, Mutuum Finance has introduced a leaderboard-based gamification featuring the top 50 token owners in real time. The leaders will receive bonus tokens, creating a fun, competitive way to drive more users up the board and remain there, combining social activity with DeFi strategy. Early Investors Rewarded, Community Continues to Grow As the platform gains traction Mutuum Finance continues to reward its early backers. Ten lucky investors will be selected to share a $100,000 prize each receiving $10,000 worth of MUTM tokens as a thank-you for supporting the project early on. Many find the Buy-and-Distribute feature in the Mutuum Finance model one of its most outstanding traits. It works by purchasing tokens on the open market and giving them to people who take part in staking. Because the tokens support an active community, this strategy calls for investors who are in it for the long term. Mutuum Finance (MUTM) is rapidly emerging as a standout in the DeFi space, backed by over $9.9 million raised and a growing community of 11,700 investors. Priced attractively under $0.05 during its presale, MUTM offers early participants the potential to see their investment double as prices move to $0.06 at launch. Supported by a Certik audit and innovative tokenomics like the Buy-and-Distribute feature Mutuum Finance combines security community incentives and cutting-edge technology to position itself for substantial growth. Investors looking for promising altcoins to buy now should explore MUTM before the next phase ignites its price surge. For more information about Mutuum Finance (MUTM) visit the links below: Website: https://mutuum.com/ Linktree: https://linktr.ee/mutuumfinance",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749172006,
+        "UPDATED_ON": 1749172007,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575615,
+        "GUID": "https://en.coinotag.com/breakingnews/bill-ackman-advocates-unity-between-trump-and-musk-for-stronger-u-s-future/",
+        "PUBLISHED_ON": 1749171022,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/45575615.jpeg",
+        "TITLE": "Bill Ackman Advocates Unity Between Trump and Musk for Stronger U.S. Future",
+        "SUBTITLE": null,
+        "AUTHORS": "COINOTAG NEWS",
+        "URL": "https://en.coinotag.com/breakingnews/bill-ackman-advocates-unity-between-trump-and-musk-for-stronger-u-s-future/",
+        "SOURCE_ID": 77,
+        "BODY": "Investment magnate and Pershing Square CEO Bill Ackman recently voiced his support for both former U.S. President Donald Trump and entrepreneur Elon Musk via social media. Ackman emphasized the importance",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749171181,
+        "UPDATED_ON": 1749171181,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575524,
+        "GUID": "https://www.cryptopolitan.com/?p=741641",
+        "PUBLISHED_ON": 1749170883,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45575524.jpeg",
+        "TITLE": "Citadel Securities president warns US debt is a ticking time bomb",
+        "SUBTITLE": null,
+        "AUTHORS": "Nellius Irene",
+        "URL": "https://www.cryptopolitan.com/citadel-warns-us-debt-is-a-ticking-time-bomb/",
+        "SOURCE_ID": 43,
+        "BODY": "President of Citadel Securities, Jim Esposito, has warned that America\u2019s growing debt is a serious risk. Speaking at Thursday\u2019s Piper Sandler Global Exchange & FinTech Conference, Esposito described the rising budget deficit and national debt as a \u201cticking time bomb.\u201d \u201cNo one is smart enough to predict when exactly it will rear its ugly head,\u201d he said . Esposito\u2019s caution follows a sharp increase in pessimism among top finance executives on the prospects for the US economy. His comments echo those from JPMorgan Chase & Co. Chief Executive Officer Jamie Dimon, who late last month warned that there would be a crack in the bond market after the US government and Federal Reserve \u201cmassively overdid\u201d spending and quantitative easing. Goldman\u2019s president, John Waldron, recently said that US debt levels are more concern for bond traders than Trump\u2019s tariff policies. Dimon warned in May that there would be a break in the bond market, emphasizing that it was not a question of if but when. Goldman Sachs President John Waldron also chimed in. He said bond traders are more concerned about the US debt than Trump\u2019s trade tariffs. For him, the biggest risks to market stability are higher borrowing costs and the deficit. Citadel Securities\u2019s billionaire founder and CEO, Ken Griffin, also weighed in, criticizing the Trump-supported tax bill moving through Congress. He called the legislation reckless and warned in a June 5 interview that it would only worsen the nation\u2019s debt crisis. Congress pushes trillion-dollar tax cuts The alert is coming as lawmakers debate huge tax cuts. The US House of Representatives passed it with the \u201cOne Big Beautiful Bill Act\u201d in late May. The measure renews tax cuts in the 2017 Trump-era tax law. But it comes at a high price. The bill would increase the federal deficit by $2.4 trillion over a decade, the Congressional Budget Office said. That\u2019s on top of a vast national debt exceeding $36 trillion. Most economists say that the level of borrowing is not sustainable. The US spends over a trillion dollars annually on interest on debt alone. That is more than it spends on the military or public health. Esposito stated that the issue was not about politics but about math, adding that the current debt level is definitely at the upper limit of what is sustainable. Citadel Securities ramps up efforts amid market turbulence Citadel Securities, which is based in Miami, is one of the biggest market makers in the world. The company does well when the market action intensifies and stock trading picks up. The first quarter of 2025 brought record profits and trading revenue for the firm \u2014 driven by gyrations in the bond and stock markets. Despite benefiting from turbulence, the broader economic risks are all too real, Mr. Esposito said. He likened the situation to the UK crisis when then-Prime Minister Liz Truss\u2019s unfunded tax cuts touched off a selloff in long-term bonds and forced her to resign. Esposito said he was not suggesting that the US was heading toward a \u201cUK bond moment\u201d but emphasized the need to remain laser-focused on managing the nation\u2019s debt stock. He also spoke about the firm\u2019s growing interest in digital assets, noting that Citadel Securities is expanding into cryptocurrency trading and has seen strong enthusiasm from institutional clients. Esposito said that crypto had reached the point of no return, and once clear regulations are in place, it is expected to become a major asset class. KEY Difference Wire helps crypto brands break through and dominate headlines fast",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749171049,
+        "UPDATED_ON": 1749188167,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575340,
+        "GUID": "https://en.coin-turk.com/?p=194157",
+        "PUBLISHED_ON": 1749170710,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/45575340.jpeg",
+        "TITLE": "Discover How a Crypto Whale\u2019s Bold Moves Shocked the Market",
+        "SUBTITLE": null,
+        "AUTHORS": "Fatih U\u00e7ar",
+        "URL": "https://en.coin-turk.com/discover-how-a-crypto-whales-bold-moves-shocked-the-market/",
+        "SOURCE_ID": 79,
+        "BODY": "James Wynn's Bitcoin transaction liquidation sparked discussions on reverse trading signals. Wynn's swift collateral addition initially helped but didn't prevent eventual liquidation. Continue Reading: Discover How a Crypto Whale\u2019s Bold Moves Shocked the Market The post Discover How a Crypto Whale\u2019s Bold Moves Shocked the Market appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Bitcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749170728,
+        "UPDATED_ON": 1749288273,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497751,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575280,
+        "GUID": "https://decrypt.co/?p=323939",
+        "PUBLISHED_ON": 1749170556,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/45575280.jpeg",
+        "TITLE": "How Circle\u2019s IPO Stacks Up Against Other Crypto Market Debuts",
+        "SUBTITLE": null,
+        "AUTHORS": "Liz Napolitano",
+        "URL": "https://decrypt.co/323939/how-circles-ipo-stacks-up-against-other-crypto-market-debuts",
+        "SOURCE_ID": 44,
+        "BODY": "Circle closed with an $18.4 billion valuation, well below Coinbase\u2019s IPO but ahead of newer entrants like Fold and eToro.",
+        "KEYWORDS": "Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749170623,
+        "UPDATED_ON": 1749170623,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575617,
+        "GUID": "da121ad7-23fe-4b40-ad54-8e77078b1a7b",
+        "PUBLISHED_ON": 1749170531,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/5/45575617.jpeg",
+        "TITLE": "Asia Morning Briefing: Bitcoin Bulls Eye $120K Despite Trump-Musk Turmoil",
+        "SUBTITLE": "PLUS: $TRUMP token slumps on Trump-Musk drama and wallet fallout\n",
+        "AUTHORS": "Sam Reynolds,AI Boost",
+        "URL": "https://www.coindesk.com/markets/2025/06/05/asia-morning-briefing-bitcoin-bulls-laser-focused-on-120k-despite-trump-musk-turmoil",
+        "SOURCE_ID": 5,
+        "BODY": "Good Morning, Asia. Here's what's making news in the markets: Welcome to Asia Morning Briefing, a daily summary of top stories during U.S. hours and an overview of market moves and analysis. For a detailed overview of U.S. markets, see CoinDesk's Crypto Daybook Americas. Bitcoin BTC is trading above $101.5K as Asia begins its trading day, shrugging off fresh tariff uncertainties from the Trump administration. However, the real story, according to Semir Gabeljic, director of capital formation at Pythagoras Investments, is that traders continue to be laser-focused on a bull market throughout the remainder of the year, with a high degree of confidence that BTC will reach $120,000, buoyed by persistent corporate buying and declining volatility. \"The uncertainty from unexpected tariff increases by the Trump administration is causing some volatility,\" Gabeljic said in an email to CoinDesk. \"However, bitcoin remains relatively strong, with lower volatility compared to other digital assets.\" Institutional bullishness remains resilient, Gabeljic highlighted, noting that traders on Polymarket are \"pricing in a 69% probability that Bitcoin will hit at least $120,000 by year-end.\" FlowDesk, a Paris-based market maker, echoed this optimistic outlook despite recent subdued market conditions in a recent note on Telegram. \"The market is clearly coiling, waiting to break out of a narrow band just below all-time highs,\" FlowDesk wrote in their market update note. \"Significant repositioning and rotation from Bitcoin towards altcoins has occurred, though BTC's underlying strength remains evident.\" FlowDesk also noted cautious market behavior, as indicated by a modest decline in BTC funding rates on major exchanges like Binance, which suggests a reduction in leverage. However, on-chain borrowing activity has seen renewed vigor, potentially signaling anticipation of an imminent market breakout. Further bolstering the bullish BTC narrative is the continued accumulation by corporate treasuries. Listed companies now hold approximately 809,100 BTC, worth nearly $85 billion, nearly doubling the amount held a year ago, driven by favorable regulatory shifts and accounting changes that allow for the recognition of bitcoin gains. \"The expectation of a continued strong bitcoin remains,\" said Gabeljic. News Roundup $TRUMP Token Drops 9% as Musk-Trump Feud, Family Crypto Clash Spook Investors The presidential-themed $TRUMP memecoin fell 9.3% on Thursday, significantly underperforming the broader crypto market as tracked by the CoinDesk 20, an index covering the largest digital assets, which declined 5%. The token\u2019s sharp downturn followed a heated public exchange between President Donald Trump and Elon Musk, sparked by disagreements over Trump\u2019s proposed \u201cBig, Beautiful Bill\u201d and its impact on national debt, CoinDesk previously reported . The argument escalated quickly, with Musk threatening to ground SpaceX\u2019s Dragon spacecraft and Trump countering by suggesting the government might sever contracts with Musk-led enterprises. Further pressure on the memecoin came after its newly launched crypto wallet, created in partnership with NFT marketplace Magic Eden, went offline following a cease-and-desist from another Trump-affiliated crypto venture. Trump\u2019s sons publicly distanced themselves from the memecoin project, highlighting their involvement in a separate Ethereum-based DeFi initiative, World Liberty Financial. The internal branding clash added another layer of uncertainty, amplifying investor concerns and weighing heavily on the token\u2019s price. CRCL Soars on First Day of Trading Circle (CRCL) shares soared 167% on their first day of trading, closing at $83 after pricing its IPO at $31, briefly hitting an intraday peak of $104. The surge recalls Coinbase's volatile 2021 IPO, which similarly started strong but rapidly lost momentum, raising caution among investors about long-term stability. The jump in Circle's stock price came amid a modest uptick in stablecoin market activity. Trading volume for Circle's USDC rose 22% over the past 24 hours, while market leader Tether's USDT saw volume increase by 13%. Despite the bullish debut, the coming weeks will test Circle\u2019s staying power as investors assess whether enthusiasm around stablecoin infrastructure translates into sustained stock performance. U.S. Treasury Sanctions Philippines Firm Linked to $200M 'Pig Butchering' Crypto Scams The U.S. Treasury's Office of Foreign Assets Control (OFAC) sanctioned Philippines-based tech firm Funnull Technology Inc. and its administrator, Liu Lizhi, for facilitating \"pig butchering\" crypto scams responsible for over $200 million in losses from U.S. victims, CoinDesk previously reported. OFAC accused Funnull Technology of providing digital infrastructure, such as IP addresses and domains, used by cybercriminals to host hundreds of thousands of scam websites designed to deceive victims into fraudulent crypto investments. \"Pig butchering\" refers to elaborate crypto scams that groom victims over time, often beginning through unsolicited messages and fake romantic overtures, before convincing them to invest significant sums. With these sanctions, OFAC prohibits any U.S. persons from engaging in transactions with Funnull or Liu, aiming to disrupt the networks enabling these extensive cyber scams and to safeguard investors in the digital asset ecosystem. Market Movements: BTC: Bitcoin dropped nearly 4% to test the $100K support level before rebounding above $101.5K, as high-volume selling and major exchange outflows signaled growing market stress amid weakening retail activity. ETH: Ethereum dropped 4% after repeatedly failing to surpass the critical $2,640 resistance level, despite increased institutional buying and notable whale accumulation of over $285 million in ETH. Gold: Gold edged higher to $3,363.58 in early Asian trading amid weak U.S. economic data and signs of easing U.S.-China tensions, as the Gold-Silver Ratio surged past 100\u2014a rare signal historically linked to outsized silver returns. Nikkei 225: Asia-Pacific markets opened higher, with Japan's Nikkei 225 up 0.14%, after a positive 90-minute call between U.S. President Trump and China's Xi Jinping set the stage for resumed trade negotiations. S&P 500: U.S. stock futures flatlined as a public feud between President Trump and Tesla CEO Elon Musk added uncertainty to market sentiment. Elsewhere in Crypto: ' A Different Era': Bored Ape Creator Yuga Labs Wants to Kill the ApeCoin DAO (Decrypt) They Make No Money\u2019: Here\u2019s What Tether\u2019s CEO Had to Say About Circle Before Its Massive IPO (Decrypt) White House Crypto Chief Bo Hines Met With El Salvador\u2019s Bukele to Discuss Bitcoin (CoinDesk)",
+        "KEYWORDS": "Markets|btc|Trump|Asia|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749171242,
+        "UPDATED_ON": 1749174857,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 5,
+            "SOURCE_KEY": "coindesk",
+            "NAME": "CoinDesk",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/5/default.png",
+            "URL": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1367884800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 71,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497845,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1744296800
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45574912,
+        "GUID": "https://news.bitcoin.com/?p=731591",
+        "PUBLISHED_ON": 1749169800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/45574912.jpeg",
+        "TITLE": "Brazil Mulls Taxing Cryptocurrency to Offset Financial Transaction Tax Hike",
+        "SUBTITLE": null,
+        "AUTHORS": "Sergio Goschenko",
+        "URL": "https://news.bitcoin.com/brazil-mulls-taxing-cryptocurrency-to-offset-financial-transaction-tax-hike/",
+        "SOURCE_ID": 14,
+        "BODY": "Amid a public debate regarding an executive order that increases the current tax on financial transactions, Brazil is considering taxing crypto transactions to mitigate the impact of the increase, which would affect a larger audience. Brazil Mulls Cryptocurrency Transaction Tax Cryptocurrency transactions are now in the spotlight in Brazil, becoming a key element in the",
+        "KEYWORDS": "Crypto News|Brazil|Cryptocurrency|Tax",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749169943,
+        "UPDATED_ON": 1749169944,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497847,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45574661,
+        "GUID": "https://www.cryptopolitan.com/?p=741626",
+        "PUBLISHED_ON": 1749169245,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45574661.jpeg",
+        "TITLE": "Lawmakers push CLARITY Act forward amid GENIUS Act uncertainty",
+        "SUBTITLE": null,
+        "AUTHORS": "Nellius Irene",
+        "URL": "https://www.cryptopolitan.com/clarity-act-markup-set-for-june-10/",
+        "SOURCE_ID": 43,
+        "BODY": "The US House Financial Services Committee announced today it will conduct a markup on the CLARITY Act on June 10. This is a great development on the path to regulated digital assets in the US. The bill aims to lay down a comprehensive set of rules for the growing world of cryptocurrencies. With bipartisan support and industry backers, it is now well on its way to one of the most disruptive periods of its journey \u2014 the committee review and amendment process. The CLARITY Act is pitched to clarify how digital assets, including Bitcoin, Ethereum, and stablecoins, are regulated. For years, the crypto industry has complained about murky regulations and conflicting guidance from federal agencies. The bill is trying to define what digital assets are. It also seeks to split the regulatory authority between the SEC and the Commodity Futures Trading Commission (CFTC). That will allow innovation in crypto to continue \u2014 while ensuring that consumers and markets are protected from fraud and abuse, lawmakers who introduced the bill last week on May 29 said. The Financial Services Committee will review the bill at the June 10 markup at the Rayburn House Office Building. They will offer amendments, argue over its wording, and mold it into a final version that could be sent to the full House for a vote. Lawmakers push CLARITY Act forward amid GENIUS Act uncertainty Support for the\u2002CLARITY Act is building. That\u2019s celebrated as a boon by crypto businesses, developers, and investors. But there\u2019s a catch: the bill\u2019s future could rely on the fate of another piece of legislation making its way through the Senate \u2014 the GENIUS Act . The GENIUS\u2002Act aims for stablecoins, several types of crypto that track things in the real world \u2014 like the US dollar. The crypto economies rely heavily on stablecoins, the gas on which many digital assets famously ride. The Senate made major progress on June 4 when it took a key procedural vote on the GENIUS Act. The vote was strong and bipartisan \u2014 66 in favor to 32 against. This provides evidence that legislators of both stripes understand the need for new financial rules in an era increasingly dominated by blockchain. The GENIUS Act would impose tight regulations on stablecoin issuers, such as full asset backing and periodic disclosures of reserves. Lawmakers argue that this will foster trust from the public and ultimately allow innovation to persist. Because stablecoins are so integral to the digital asset economy, many believe the GENIUS Act must pass before the CLARITY Act can effectively go to work. If the GENIUS Act flounders in the Senate, it would sap momentum for the CLARITY Act in the House. Crypto advocates push to influence CLARITY Act language With the markup date approaching, crypto advocates are fighting to shape the language that will be included in the final iteration of the CLARITY Act. Eight industry groups have banded together to advocate for language in the bill featuring the Blockchain Regulatory Certainty Act, another proposal that would shield DeFi developers \u2014 those who code up decentralized financial platforms but don\u2019t hold user funds. They argue they should not be treated like banks or financial institutions because they do not hold assets. Without these protections, developers fear being saddled with regulations designed for completely different businesses. They also fear conflicts of interest in the legislative process. Yet some warned that clear ethical guidelines needed to be established, or there would be public distrust. There have been suggestions to prohibit federal officials from owning or advocating for cryptocurrencies in office. These are thought necessary to ensure a level playing field for regulating virtual assets and to prevent corruption. Cryptopolitan Academy: Want to grow your money in 2025? Learn how to do it with DeFi in our upcoming webclass. Save Your Spot",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749169457,
+        "UPDATED_ON": 1749186314,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 16,
+                "NAME": "COMMODITY",
+                "CATEGORY": "COMMODITY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45583708,
+        "GUID": "https://invezz.com/?p=2752087",
+        "PUBLISHED_ON": 1749168180,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+        "TITLE": "Why is the crypto market crashing, and is the bull market over?",
+        "SUBTITLE": null,
+        "AUTHORS": "Crispus Nyaga",
+        "URL": "https://invezz.com/news/2025/06/06/why-is-the-crypto-market-crashing-and-is-the-bull-market-over/",
+        "SOURCE_ID": 69,
+        "BODY": "The crypto market crash gained steam overnight as investors embraced a risk-off sentiment. Bitcoin price dropped to nearly $100,000, while the market cap of all coins plunged to over $3.2 trillion. This article explains the main reasons why the crypto market crash is happening and whether the bull run is over. Why the crypto market crash is happening There are at least three main reasons why cryptocurrencies are in a strong bear market, including: Bitcoin pullback, geopolitics, seasonality, and Trump and Elon Musk fallout. Crypto market crash Bitcoin price pullback The first main reason why the crypto market is plunging is that Bitcoin price has pulled back from the year-to-date high of $111,900 to $101,000. This retreat happened as investors booked profits following the strong rally. Bitcoin is the most important cryptocurrency in the industry, and its price movement often affects other coins. When Bitcoin sneezes, the other altcoins catch a cold, and when it rises, the others thrive. Bitcoin always pulls back after hitting its all-time high. For example, it jumped to an all-time high of $64,950 in 2021 and then retreated to $24,490 in the next few months. It jumped to a new all-time high of $73,635 in March 2024 and then plunged to $74,000 in August. History shows that it always bounces back after this happens. Technically, Bitcoin price has dropped as it forms the handle section of the cup-and-handle pattern. This pattern comprises a horizontal support, a rounded bottom, and a handle. Geopolitics The crypto market crash is happening because of geopolitics, which have fueled volatility. Donald Trump signed a new executive order hiking steel and aluminum tariffs to 50%. He hopes that these tariffs will help to boost domestic steel production. Trump has also complained about China and lamented that the country was not fulfilling its part of the agreement reached in Switzerland. He has noted that China was still not shipping rare earth metals. China has then accused the US of violating the agreement. Trump has threatened to deport some Chinese students in American universities and to block shipments of key semiconductors. Xi Jinping and Trump talked on the phone on Thursday, but failed to resolve these lingering issues. Instead, they agreed to keep talking to resolve outstanding issues. Therefore, the crypto market crash is happening as investors anticipate more trade issues in the coming months. Seasonality is contributing to crypto crash Further, the crypto market crash is accelerating because of seasonality, since June is often the worst month for the industry. This happens because of the summer season when most large investors travel. Bitcoin dropped by 7% last June after gaining by 12% a year earlier. Before that, it dropped by 37% in June 2022, 6% in 2021, and 3.18% in 2020. Similarly, Ethereum fell by 8.6% in June last year after rising by 3.2% the previous year. It had dropped by 45%, 15%, and 2.4% in the previous three years. Trump and Elon Musk\u2019s fallout The crypto market crash also happened because of the Elon Musk and Trump fallout, because of the Big, Beautiful Bill . Musk has asked politicians in Washington to vote against the bill because it ends EV subsidies and increases the debt. He has even criticized Trump for his tariffs, which he believes will lead to a recession. Most importantly, he has supported the impeachment of Trump. This is probably the most expensive feud ever, as Musk\u2019s net worth plunged by $33 billion on Thursday as Tesla stock fell. These actions have an impact on the crypto market because Trump and Musk are top advocates for the industry. The post Why is the crypto market crashing, and is the bull market over? appeared first on Invezz",
+        "KEYWORDS": "Altcoins|Crypto|Trading Ideas|Bitcoin|Ethereum",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749185595,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 69,
+            "SOURCE_KEY": "invezz",
+            "NAME": "Invezz",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+            "URL": "https://invezz.com/news/cryptocurrency/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1679069939,
+            "UPDATED_ON": 1679076581
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45574059,
+        "GUID": "https://u.today/secret-ethereum-eth-golden-bull-run-incoming-solana-sol-enters-freefall-bitcoin-btc-now-or-never",
+        "PUBLISHED_ON": 1749168060,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/45574059.jpeg",
+        "TITLE": "Secret Ethereum (ETH) Golden Bullrun Incoming? Solana (SOL) Enters Freefall, Bitcoin (BTC): Now or Never?",
+        "SUBTITLE": null,
+        "AUTHORS": "U.Today",
+        "URL": "https://u.today/secret-ethereum-eth-golden-bull-run-incoming-solana-sol-enters-freefall-bitcoin-btc-now-or-never",
+        "SOURCE_ID": 64,
+        "BODY": "Market might see rapid retrace thanks to accumulation in background",
+        "KEYWORDS": "Bitcoin|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749168470,
+        "UPDATED_ON": 1749168471,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497850,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45573879,
+        "GUID": "https://www.newsbtc.com/?p=766518",
+        "PUBLISHED_ON": 1749168055,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/45573879.jpeg",
+        "TITLE": "What Happens To The XRP Price If The 2017 Fractal Plays Out Again?",
+        "SUBTITLE": null,
+        "AUTHORS": "Scott Matherson",
+        "URL": "https://www.newsbtc.com/analysis/xrp/xrp-2017-fractal-reappearing/",
+        "SOURCE_ID": 21,
+        "BODY": "XRP\u2019s price action is currently exhibiting a back-and-forth pattern around $2.20, but an interesting technical analysis suggests it may soon leave this price level. A chart analysis posted by a crypto analyst on the social media platform X has given an interesting projection about XRP\u2019s next move. By overlaying XRP\u2019s current weekly chart with its explosive 2017 fractal, the analyst hints that the altcoin might be on the verge of a repeat performance that sends it far beyond its current price range. 2017 XRP Fractal Overlaid Technical analysis of XRP price action on the weekly timeframe reveals an interesting pattern that has been unfolding over multiple weeks. This interesting pattern began with the intense XRP price rally in Q4 2024, which eventually ended in a consolidation around $2, as seen in the current price action. This, in turn, has led to the formation of a flag pattern that is still playing out. Related Reading: Analyst Shows 3-Cycle Ride For XRP Price To Reach $46 The core of the analyst\u2019s technical analysis lies in the uncanny resemblance between XRP\u2019s present market structure and the bullish pattern that preceded the historic 2017 rally. As such, the analyst overlaid the 2017 fractal onto the current price action, revealing a formation that mirrors a giant bull flag, which is often interpreted as a technical continuation pattern. The analysis also places into focus XRP\u2019s ongoing interaction with the 50-week exponential moving average (EMA) on the weekly candlestick timeframe. Back in 2017, this level acted as a support base for XRP\u2019s vertical breakout. Now, the current pattern shows the cryptocurrency is once again consolidating directly above this moving average, which the analyst describes as the foundation of a giga bull flag. The resemblance doesn\u2019t stop at price structure. The analyst also draws attention to the RSI behavior. Back in 2017, the RSI entered a flat compressed zone between two spikes on the weekly timeframe, a pattern that appears to be repeating today. The first RSI peak has already formed, and the current flattening phase suggests a possible second spike may soon follow, which could correlate with a breakout in price if the fractal stays valid. What To Expect If 2017 Fractal Plays Out Again? The implications are exciting if XRP follows the same trajectory as it did in 2017. The overlay suggests a price rally beyond $20, which would represent the biggest rally so far in XRP\u2019s price history. The projected move would take XRP far beyond its 2018 all-time high of $3.40 and establish a new price floor above double digits for the cryptocurrency. This projection aligns with other projections in similar technical analyses from other cryptocurrency analysts. Related Reading: XRP Price Is Now Targeting $4 After Reversal From \u2018Buy Zone\u2019 At the time of writing, XRP is trading at $2.2, down by 2,3% in the past 24 hours. Whether or not XRP follows the 2017 pattern exactly remains to be seen, but the similarities in price behavior, RSI compression, and EMA support are difficult to dismiss. Featured image from Getty Images, chart from Tradingview.com",
+        "KEYWORDS": "XRP|altcoin|EMA|Exponential Moving Average|RSI|xrp|xrp news|XRP Price|XRPUSD|xrpusdt",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749168156,
+        "UPDATED_ON": 1749168156,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497848,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45573845,
+        "GUID": "https://timestabloid.com/?p=69780",
+        "PUBLISHED_ON": 1749168054,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "SWIFT Quietly Initiates This Ripple Approval. Here\u2019s Why This is Good for XRP",
+        "SUBTITLE": null,
+        "AUTHORS": "Solomon Odunayo",
+        "URL": "https://timestabloid.com/swift-quietly-approves-ripples-interledger-protocol-heres-why-this-is-good-for-xrp/",
+        "SOURCE_ID": 67,
+        "BODY": "An official change request listed on the ISO 20022 website has been approved, and it may significantly alter the future of digital value transfer. Submitted by The Mojaloop Foundation for Payments and Clearing Settlement. This request was approved in late 2024 and proposes an implementation that references Ripple\u2019s Interledger Protocol (ILP), a technology designed to enable seamless, cross-network payments. This approval could significantly benefit XRP in the coming months. This development surfaced through a post on X by crypto researcher SMQKE (@SMQKEDQG), who published a short video highlighting the approved ISO change request. In a follow-up, he shared several images pointing to Ripple\u2019s ILP as a key component for value transfer across otherwise incompatible networks. Notably, the documentation proves that the Interledger Protocol is not a theoretical framework, but is already functioning and integrated with Ripple\u2019s existing infrastructure. A Confirmed Connection Between ILP, XRP, and SWIFT The documentation attached to SMQKE\u2019s post reinforces a crucial technical point: Ripple\u2019s Interledger Protocol utilizes XRP in the process of value movement. This integration offers significant potential to modernize global remittance and settlement systems while embedding XRP into the architecture. This functionality becomes especially relevant in the universal mode of ILP, where transactions can occur between untrusted connectors, bypassing the need for notaries by using XRP as a bridging asset . Another excerpt specifies that the ILP system relies on the XRP Ledger (XRPL) for final settlement. The diagram outlines the payment flow, showing how connectors facilitate interim exchanges. All claims are ultimately recorded and redeemed on the XRPL. SMQKE also attached a document from SBI Group, a long-time Ripple partner , which acknowledges Ripple\u2019s hybrid technology that combines ILP and XRP Ledger. The slide explains that XRP can be used as a bridge currency in international transfers, eliminating the need for multiple local currencies while enhancing interoperability. YES \u2014 RIPPLE\u2019S INTERLEDGER PROTOCOL USES XRP TO MOVE VALUE ACROSS NETWORKS Documented 4x. https://t.co/shLyD5rR2L pic.twitter.com/RJx3di7v63 \u2014 SMQKE (@SMQKEDQG) June 4, 2025 SWIFT Network Compatibility Marks a Turning Point The significance of ISO 20022\u2019s approval lies in the standard\u2019s role as a global foundation for financial messaging, particularly within systems like SWIFT. With Ripple\u2019s ILP now officially linked to a change request involving the ISO 20022 standard, it positions Ripple\u2019s infrastructure as interoperable with the widely used messaging standard. This approval is even more notable because SWIFT has confirmed full migration to the ISO 20022 standard by November. Ripple\u2019s payment system is ISO 20022 compliant, and this integration of ILP into the system gives way for potential XRP adoption in SWIFT\u2019s ecosystem. Disclaimer : This content is meant to inform and should not be considered financial advice. The views expressed in this article may include the author\u2019s personal opinions and do not represent Times Tabloid\u2019s opinion. Readers are advised to conduct thorough research before making any investment decisions. Any action taken by the reader is strictly at their own risk. Times Tabloid is not responsible for any financial losses. The post SWIFT Quietly Initiates This Ripple Approval. Here\u2019s Why This is Good for XRP appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|SWIFT|XRP. Ripple",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749168070,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 55,
+                "NAME": "WALLET",
+                "CATEGORY": "WALLET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575486,
+        "GUID": "https://thecoinrise.com/web3-ais-presale-surges-beyond-7-1m-while-solana-faces-weakness-and-dogecoin-eyes-breakout-levels/",
+        "PUBLISHED_ON": 1749168030,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/45575486.jpeg",
+        "TITLE": "Web3 ai\u2019s Presale Surges Beyond $7.1M While Solana Faces Weakness and Dogecoin Eyes Breakout Levels",
+        "SUBTITLE": null,
+        "AUTHORS": "Armands",
+        "URL": "https://thecoinrise.com/web3-ais-presale-surges-beyond-7-1m-while-solana-faces-weakness-and-dogecoin-eyes-breakout-levels/",
+        "SOURCE_ID": 60,
+        "BODY": "Solana (SOL), Dogecoin (DOGE), and Web3 ai are moving in very different directions, each shaping crypto trends in June. Solana is struggling, as it slipped under important support zones. In contrast, Dogecoin shows signs of strength and may be heading toward a bullish breakout. The real surprise is Web3 ai ($WAI) . While its price is still just $0.000422 in Stage 8, it\u2019s drawing serious attention. The listing price is set at $0.005242, which means a possible 1747% return for early buyers. With more than $7.1 million raised already, this project might outpace both DOGE and SOL in terms of real impact. Solana Struggles Despite ETF Talk Around the Corner Solana\u2019s price continues to fall, even as talks around ETF approval pick up. It is now trading under a key support area, and technical charts show rising pressure and weaker momentum. Analysts point out that the declining volume and lack of strong buying signals could mean short-term struggles for SOL. Still, some long-term supporters remain hopeful. With ETFs on the radar, the coin may get a second wind if broader market interest returns to layer-one platforms. Past upgrades and SOL\u2019s efficient ecosystem suggest it could bounce back. If market sentiment changes, this dip may still turn into an opportunity for those watching closely. Dogecoin\u2019s Chart Suggests Big Move Ahead Dogecoin (DOGE) is forming a bullish ascending triangle on its daily chart. That pattern usually hints at a breakout. DOGE is now hovering around $0.17, and analysts believe that closing above $0.175 could rally toward $0.19 or even $0.20. On-chain signals look good. Wallet activity is picking up, and the trading volume is also growing. DOGE has faced plenty of swings, but its strong community and listing across major exchanges keep it relevant. Indicators like RSI and MACD are now moving in the right direction. For traders chasing short-term gains, this setup might be worth watching. Web3 ai Hits $7.1M With $WAI Powering DeFi Focused Features Web3 ai is making quiet but powerful moves during its early stages. The project aims to solve practical problems in crypto using artificial intelligence. At the heart of its ecosystem is $WAI, the utility coin that powers all platform features. Currently in Stage 8, $WAI is priced at $0.000422. The listing price is confirmed at $0.005242, offering a potential return of 1747%. More than $7.1 million has been raised so far, showing strong demand. What makes it even more notable is that this momentum is not driven by celebrity hype or memes, it\u2019s backed by utility. Web3 ai has a total of 50 presale stages. The final stage price is $0.003276, still below the listing price. This gap is drawing attention from early participants. Once live, all AI tools, designed for DeFi users and crypto communities, will become active. These tools include features for tracking market trends, detecting risks, and enhancing research. While many rush into meme coins for fast gains, Web3 ai is focused on building a reliable foundation for AI in crypto. It\u2019s still under one cent, yet already proving its demand. With a clear roadmap, smart utility, and rising traction, Web3 ai could become one of the standout platforms of this cycle. Summing Up! Solana\u2019s technical patterns hint at weakness despite ETF buzz. Dogecoin\u2019s momentum looks better, but its gains depend on market support. Web3 ai stands apart by not relying on hype or short-term spikes. Its AI tools will go live after listing, adding real value. The $WAI token fuels the entire platform. With over $7.1 million raised and a low presale price of $0.000422, the project is building for long-term utility, not just market chatter. If SOL and DOGE feel like stories from past cycles, Web3 ai could be what\u2019s next. In a noisy space, $WAI offers a clear and grounded signal. Join Web3 ai Now: Website: http://web3ai.com/ Telegram: https://t.me/Web3Ai_Token X: https://x.com/Web3Ai_Token Instagram: https://www.instagram.com/web3ai_token The post Web3 ai\u2019s Presale Surges Beyond $7.1M While Solana Faces Weakness and Dogecoin Eyes Breakout Levels appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|Web3",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749170958,
+        "UPDATED_ON": 1749339823,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497764,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45573874,
+        "GUID": "https://bitcoinworld.co.in/?p=166664",
+        "PUBLISHED_ON": 1749168020,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/45573874.jpeg",
+        "TITLE": "MiCA Regulation: Crucial Clarity from Central Bank of Ireland on Bitcoin, Ethereum",
+        "SUBTITLE": null,
+        "AUTHORS": "Editorial Team",
+        "URL": "https://bitcoinworld.co.in/mica-regulation-bitcoin-ethereum/",
+        "SOURCE_ID": 82,
+        "BODY": "BitcoinWorld MiCA Regulation: Crucial Clarity from Central Bank of Ireland on Bitcoin, Ethereum The landscape of digital assets is constantly evolving, and understanding how regulators view cryptocurrencies is paramount for anyone involved in this space. A significant piece of clarity has emerged from a key European financial authority regarding the application of the landmark Markets in Crypto Assets (MiCA) regulation. This clarification specifically addresses the status of two of the largest cryptocurrencies by market capitalization: Bitcoin and Ethereum. For those navigating the complexities of crypto regulation Europe , this insight from the Central Bank of Ireland is particularly relevant. Understanding the Core of MiCA Regulation Before diving into the specifics of Bitcoin and Ethereum\u2019s status, it\u2019s essential to grasp what MiCA regulation is and why it\u2019s so important. MiCA is a comprehensive regulatory framework established by the European Union. Its primary goals are to: Provide legal certainty for crypto assets not covered by existing EU financial services legislation. Support innovation while ensuring financial stability and protecting investors and consumers. Establish harmonized rules for crypto-asset service providers (CASPs) across the EU. Address risks related to market integrity and financial stability that could arise from crypto assets. MiCA covers a broad range of crypto assets and activities, but its scope is defined by specific categories of crypto assets and the services provided in relation to them. This is where the detail matters, particularly concerning the requirement of an \u2018identifiable issuer\u2019. Central Bank Ireland Crypto Stance: No Issuer, No MiCA? The recent statement causing discussion comes from Mary-Elizabeth McMunn, the Deputy Governor of the Central Bank of Ireland. According to reports, she indicated that both Bitcoin (BTC) and Ethereum (ETH) are currently not subject to the MiCA regulation because they lack an identifiable issuer. This point is crucial. MiCA\u2019s framework largely applies to crypto assets that are issued by a specific entity or group, making that entity accountable for compliance, disclosure, and other requirements. Think of it this way: For many traditional financial instruments, there\u2019s a clear issuer \u2013 a company issuing shares, a government issuing bonds, a bank issuing stablecoins (which MiCA does cover under specific categories). This issuer is responsible for meeting regulatory obligations. Bitcoin and Ethereum, however, were launched in a decentralized manner, with no single company, foundation (in the traditional sense), or individual entity acting as a central issuer responsible for their ongoing existence or issuance in the way MiCA defines it. Why the \u2018MiCA Issuer\u2019 Point is Key for Bitcoin and Ethereum The distinction regarding the MiCA issuer is fundamental to how the regulation classifies crypto assets. MiCA broadly categorizes crypto assets into: Crypto-assets other than asset-referenced tokens or e-money tokens: This is a broad category, but the issuer requirements still apply for many sub-types. Asset-referenced tokens (ARTs): Crypto assets that purport to maintain a stable value by referencing another value or right, or a combination thereof, including one or more official currencies. E-money tokens (EMTs): Crypto assets that purport to maintain a stable value by referencing the value of one official currency. The requirements for issuing and offering ARTs and EMTs are particularly stringent under MiCA, placing significant obligations on the issuer. For crypto assets that don\u2019t fit neatly into ART or EMT categories, the application of MiCA often still hinges on there being an identifiable entity responsible for the public offering or admission to trading. Because Bitcoin and the original Ether issuance model predate much of this regulatory thinking and operate on decentralized networks without a central issuing authority, they arguably fall outside the direct scope of MiCA\u2019s issuer-centric provisions. This is the basis for the Central Bank of Ireland\u2019s Deputy Governor\u2019s statement on Bitcoin Ethereum MiCA status. Contrasting with Tokens Having an Identifiable Issuer: The XRP Example The original report mentioned a comment from crypto influencer \u201cSMQKE\u201d highlighting XRP as an example of a token that *does* have an identifiable issuer (Ripple Labs). This comparison helps underscore the point made by the Central Bank of Ireland. If a crypto asset has a clear entity responsible for its creation, distribution, and potentially ongoing development or management in a centralized manner, it is far more likely to be considered within MiCA\u2019s scope, potentially as a utility token (depending on its function) or another regulated category if it references assets or fiat. This contrast illustrates the regulatory challenge posed by the diverse nature of crypto assets. Regulators are attempting to fit novel digital assets into frameworks often designed for traditional finance, where identifiable issuers and responsible entities are standard. The decentralized nature of networks like Bitcoin and Ethereum presents a unique case that requires careful interpretation of regulations like MiCA. What Does This Mean for Crypto Regulation in Europe? The stance from the Central Bank Ireland crypto position offers valuable insight into how national regulators within the EU are interpreting MiCA. While MiCA is an EU-wide regulation, its application and enforcement will involve national competent authorities. This statement suggests that, at least from the perspective of the Irish central bank, the decentralized nature of BTC and ETH places them outside the primary issuance and offering rules of MiCA. This doesn\u2019t mean Bitcoin and Ethereum are entirely unregulated in Europe. Activities involving these assets, such as trading services provided by crypto-asset service providers (CASPs), *are* covered by MiCA. CASPs dealing with BTC, ETH, or any other crypto asset must comply with MiCA\u2019s requirements regarding authorization, governance, consumer protection, market abuse prevention, and more. So, while the assets themselves might not be regulated at the \u2018issuer\u2019 level, the businesses that interact with them on behalf of users within the EU *are* subject to comprehensive rules under MiCA. This is a critical distinction. Potential Implications and Benefits of this Clarity For the crypto industry and users in Europe, this clarification, particularly regarding the Bitcoin Ethereum MiCA relationship, offers several potential benefits: Increased Certainty: Reduces ambiguity around the regulatory status of the two largest cryptocurrencies, which are foundational to the broader crypto market. Focus on Services: Reinforces that MiCA\u2019s focus for decentralized assets is on regulating the *services* provided around them (exchanges, wallets, etc.), rather than attempting to regulate the decentralized protocols themselves. Potential for Innovation: By acknowledging the unique structure of truly decentralized networks, this interpretation might provide more space for innovation at the protocol layer, while ensuring consumer protection occurs at the service provider layer. However, this interpretation isn\u2019t without its nuances and potential future considerations. For instance, the status of Ethereum post-merge and its move to Proof-of-Stake, including staking services, is an area that continues to be discussed within regulatory circles. While the core ETH asset may not have a central issuer, services built around staking could potentially have different regulatory considerations. Challenges and Remaining Questions for Crypto Regulation Europe While the Central Bank Ireland crypto statement provides clarity on one aspect, the broader landscape of crypto regulation Europe still presents challenges: Defining \u2018Decentralized\u2019: Where is the line drawn between a truly decentralized network and one with enough central control to constitute an \u2018issuer\u2019? This will likely be a point of ongoing regulatory scrutiny for newer or less decentralized projects. Scope of Services: As decentralized finance (DeFi) evolves, determining which activities constitute regulated \u2018services\u2019 under MiCA and who is responsible for compliance becomes complex. Harmonization in Practice: While MiCA aims for harmonization, interpretations by national authorities, though guided by the European Securities and Markets Authority (ESMA) and European Banking Authority (EBA), might still vary in practice. Future Developments: The crypto space is dynamic. New types of assets and services may require future regulatory adjustments or interpretations. Understanding these complexities is vital for anyone operating or investing in the European crypto market. The focus is clearly shifting towards regulating the gateways and service providers that connect users to the decentralized world, rather than attempting to police the decentralized protocols themselves, especially those lacking a clear MiCA issuer . Actionable Insights for the Crypto Community Based on this significant clarification and the broader scope of MiCA, here are some actionable insights: For Users: Be aware that while BTC and ETH might not be directly regulated at the protocol level under MiCA, the platforms and wallets you use to buy, sell, or store them within the EU are likely regulated. Choose CASPs that are transparent about their compliance status. For Businesses (CASPs): MiCA compliance is non-negotiable if you operate in the EU. Focus on meeting the stringent requirements for authorization, governance, risk management, and consumer protection, regardless of whether the underlying assets you handle (like BTC or ETH) have an issuer or not. For Project Teams (Developing New Assets): If your project involves issuing a new token, carefully consider whether it falls under MiCA\u2019s definitions, particularly ARTs or EMTs, or if it could be considered to have an identifiable issuer. Seek legal and regulatory advice early in your development process if you intend to target the EU market. Stay Informed: Regulatory interpretations can evolve. Follow updates from EU authorities (ESMA, EBA) and national regulators like the Central Bank of Ireland to stay abreast of developments impacting MiCA regulation and crypto regulation Europe . Summary: A Step Towards Clarity in European Crypto Regulation The statement from the Central Bank of Ireland\u2019s Deputy Governor, Mary-Elizabeth McMunn, provides welcome clarity on a specific but crucial aspect of the MiCA regulation: that Bitcoin and Ethereum, due to their lack of an identifiable issuer, are not subject to the issuance and offering requirements of the framework. This aligns with the decentralized nature of these pioneering networks and reinforces the idea that MiCA\u2019s focus, for such assets, is primarily on regulating the service providers that facilitate access for users. While challenges and questions remain in the complex world of crypto regulation Europe , this interpretation from the Central Bank Ireland crypto stance marks a significant step in understanding the practical application of MiCA and the importance of the MiCA issuer concept in determining regulatory scope, particularly concerning the status of Bitcoin Ethereum MiCA interactions. To learn more about the latest crypto market trends, explore our article on key developments shaping Bitcoin price action. This post MiCA Regulation: Crucial Clarity from Central Bank of Ireland on Bitcoin, Ethereum first appeared on BitcoinWorld and is written by Editorial Team",
+        "KEYWORDS": "Crypto News|BITCOIN|ETHEREUM|Ireland|MiCA|REGULATION",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749168092,
+        "UPDATED_ON": 1749168093,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497859,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45575485,
+        "GUID": "https://thecoinrise.com/4-top-cryptos-to-buy-now-that-are-set-to-explode-in-2025-bdag-doge-sol-sui/",
+        "PUBLISHED_ON": 1749168016,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/45575485.jpeg",
+        "TITLE": "4 Top Cryptos to Buy Now That Are Set to Explode in 2025: BDAG, DOGE, SOL, & SUI!",
+        "SUBTITLE": null,
+        "AUTHORS": "Armands",
+        "URL": "https://thecoinrise.com/4-top-cryptos-to-buy-now-that-are-set-to-explode-in-2025-bdag-doge-sol-sui/",
+        "SOURCE_ID": 60,
+        "BODY": "With June 2025 in full swing, many are scanning the market for the top cryptos to buy now. Dogecoin, Solana, and Sui are dealing with tough market conditions like slow momentum, regulatory issues, and technical pressure. In contrast, BlockDAG is making huge moves, separating itself from the pack. It has collected over $287 million and sold 22 billion BDAG coins, with exchange listings set for 20 platforms. Dogecoin is feeling the weight of weak signals, Solana is navigating through legal pressure, and Sui is holding on despite some volatility. These factors are why many are turning toward BlockDAG\u2019s low entry price and big growth potential. Let\u2019s break down the current status of DOGE, SOL, and SUI and explain why BlockDAG is considered one of the top cryptos to buy now for those aiming for major gains before the next bull rally. 1. BlockDAG: Leading the Charge in 2025\u2019s Presale Cryptos Among the top cryptos to buy now, BlockDAG (BDAG) has become a market favorite, supported by solid progress and consistent delivery. Its presale has raised $287 million with 22 billion coins sold. The locked price of $0.0018 until June 13 gives early buyers a shot at 2,678% returns based on its confirmed $0.05 launch rate. There\u2019s also strong chatter about BDAG possibly reaching $1, which could mean over 500x return from today\u2019s rate. Ethereum builders are already moving to BlockDAG thanks to its EVM compatibility, lower costs, and better scalability. Its roadmap includes smart contract kits, builder tools, and real-world use features. Visibility is growing fast, with 20 exchange listings in the pipeline and five already confirmed. With the GO LIVE reveal approaching, interest is climbing. At its current price of $0.0018, BlockDAG isn\u2019t just another coin, it\u2019s fast becoming one of the top cryptos to buy now. 2. Dogecoin (DOGE): Weak Signals Still Dominate DOGE trades near $0.1899, rising just 1.2% daily, but technical signs are not encouraging. It faces pressure at $0.188 and $0.150, and June has often brought declines for the coin. While the range between $0.179 and $0.238 is possible, indicators suggest continued downward pressure. Volume is shrinking, and the trendline is pointing lower, showing low excitement from large-scale buyers. Even though DOGE has an active fan base, there\u2019s no major news or utility-driven spark ahead. This makes it less appealing for those scanning the market for the top cryptos to buy now. Watch key support areas closely if the market dips again. 3. Solana (SOL): Progress Checked by Legal Concerns SOL currently stands at $153.76, rising 1.4% on the day, but last week saw a 10% fall due to legal questions tied to the SEC and Solana-linked ETFs. This has dimmed its recent positive movement. If confidence builds again, it might try to revisit its $177 level or push toward $200. But if it slips under $150, it may drop to $127, especially with rising sell-offs. Solana still shines in speed and app usage, but the legal cloud makes it less attractive as one of the top cryptos to buy now. Other coins offer more near-term promise without regulatory stress. 4. Sui (SUI): Solid Base But Tight Range SUI is hovering at $3.27, gaining 1.9% in 24 hours. It\u2019s holding strong above the key $2.95 support, though concerns remain about a slip to $2.70 if selling grows. Sui\u2019s network is expanding with more dev activity and users, yet its trading zone is narrow. For 2025, prices are forecasted between $2.26 and $3.30, making it more of a stable bet than a high-gain choice. The coin has solid foundations, but those searching for the top cryptos to buy now may look elsewhere. It\u2019s steady, but not leading the charge in growth. Final Remarks! Amid all the noise, a few coins show real strength. DOGE continues to mirror its past June patterns, SOL is weighed down by legal issues, and SUI remains range-bound. Meanwhile, BlockDAG is pushing ahead with a $287 million presale, developer tools, and planned listings. That 2,678% return estimate and a possible $1 price make BlockDAG stand out clearly. Its focus on usability, builder support, and exchange visibility adds to its momentum. For those still wondering about the top cryptos to buy now , BlockDAG may be more than just a good pick, it could be leading the next major crypto run. The current window won\u2019t last long. The post 4 Top Cryptos to Buy Now That Are Set to Explode in 2025: BDAG, DOGE, SOL, & SUI! appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|BlockDAG",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749170958,
+        "UPDATED_ON": 1749339822,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497764,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 96,
+                "NAME": "SUI",
+                "CATEGORY": "SUI"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45573811,
+        "GUID": "https://dailyhodl.com/?p=333634",
+        "PUBLISHED_ON": 1749168007,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "$41,000 Drained From Woman\u2019s PNC Bank Account \u2013 And Her Daughter Is Now a Suspect: Report",
+        "SUBTITLE": null,
+        "AUTHORS": "Rhodilee Jean Dolor",
+        "URL": "https://dailyhodl.com/2025/06/05/41000-abruptly-drained-from-elderly-disabled-womans-pnc-bank-account-turns-out-daughter-now-a-suspect-report/",
+        "SOURCE_ID": 37,
+        "BODY": "A woman in Pennsylvania is accused of abusing family ties to steal large sums of cash from her mother\u2019s PNC bank account for personal use. Grove City Police just arrested 55-year-old Lynn Dewey following a bank fraud investigation, reports 21 WFMJ. According to the criminal complaint, the senior care provider Quality Life Services contacted authorities after Dewey\u2019s 80-year-old mother, who is unable to care for herself and make financial decisions, lost a substantial amount in her bank account. The facility\u2019s administrators say that the bank statements from December 2023 to present show that Dewey, who had access to the account, transferred funds using the peer-to-peer money transfer service Cash App. They also say that the mother has over $16,000 in patient liability, with no payments made since January. Medicaid likewise denied medical assistance due to the old woman\u2019s reported income. The police say that the suspect admitted using Cash App to move money from the PNC bank account and used the funds to purchase groceries and gas, pay personal credit card bills and send money to relatives. Dewey says she used $41,671.78 for personal expenses. She is now facing charges for financial exploitation of an older adult and theft. Follow us on X , Facebook and Telegram Don't Miss a Beat \u2013 Subscribe to get email alerts delivered directly to your inbox Check Price Action Surf The Daily Hodl Mix Disclaimer: Opinions expressed at The Daily Hodl are not investment advice. Investors should do their due diligence before making any high-risk investments in Bitcoin, cryptocurrency or digital assets. Please be advised that your transfers and trades are at your own risk, and any losses you may incur are your responsibility. The Daily Hodl does not recommend the buying or selling of any cryptocurrencies or digital assets, nor is The Daily Hodl an investment advisor. Please note that The Daily Hodl participates in affiliate marketing. Generated Image: Midjourney The post $41,000 Drained From Woman\u2019s PNC Bank Account \u2013 And Her Daughter Is Now a Suspect: Report appeared first on The Daily Hodl .",
+        "KEYWORDS": "Scams, Hacks & Breaches|cash app|felony|financial exploitation|News|PNC bank",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749168043,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497846,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 45574594,
+        "GUID": "https://coinedition.com/?p=660138",
+        "PUBLISHED_ON": 1749168000,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+        "TITLE": "Corporate Bitcoin Holdings Surge to $85 Billion: What\u2019s Fueling the Growth?",
+        "SUBTITLE": null,
+        "AUTHORS": "Lisa walter",
+        "URL": "https://coinedition.com/corporate-bitcoin-holdings-surge-to-85-billion-whats-fueling-the-growth/",
+        "SOURCE_ID": 7,
+        "BODY": "Public companies now hold 809,100 BTC, marking a sharp increase from 312,200 BTC last year. Trump\u2019s pro-crypto policies and U.S. regulatory changes fuel increased Bitcoin holdings. FASB\u2019s new rules allowing Bitcoin gains to be recognized boost corporate investment in BTC. A growing number of companies are holding BTC, with 116 public companies owning approximately 809,100 BTC , equivalent to around $85 billion. This is a considerable rise from just 312,200 BTC a year earlier. The reason for the major increase in Bitcoin accumulation is due to various factors. The recent surge in Bitcoin\u2019s value has prompted many more companies to include it in their portfolios. The ongoing support for cryptocurrency by President Donald Trump has created more interest in the sector. After Trump was elected, the U.S. government began to support policies that are beneficial for the crypto industry. For instance, the SEC has stopped pursuing many lawsuits against leading crypto firms. The Trump administration has also established a Strategic Bitcoin Reserve and a Digital Asset Stockpile, demonstrating its support for Bitcoin. Trump\u2019s Win and FASB Rules Boost Corpora\u2026 The post Corporate Bitcoin Holdings Surge to $85 Billion: What\u2019s Fueling the Growth? appeared first on Coin Edition .",
+        "KEYWORDS": "Market|Market News|News|Bitcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1749169344,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 7,
+            "SOURCE_KEY": "coinquora",
+            "NAME": "Coin Edition",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+            "URL": "https://coinedition.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497768,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673259737
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    }
+]

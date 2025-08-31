@@ -1,0 +1,128 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 29106808,
+        "GUID": "https://nulltx.com/?p=127174",
+        "PUBLISHED_ON": 1717804850,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+        "TITLE": "BlockDAG Surge to $10 by 2025 Captivates Investors",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://nulltx.com/blockdag-surge-to-10-by-2025-captivates-investors/",
+        "SOURCE_ID": 25,
+        "BODY": "Best Crypto Presale of 2024: BlockDAG Keynote 2 Boosts Traction with 1000% Surge; When Will Dogeverse List? The crypto market is focused on Dogeverse Listing; BlockDAG has shattered conventional limits with its latest Moon Keynote, sending presale figures soaring. This enthralling presentation, coupled with the release of the highly anticipated",
+        "KEYWORDS": "Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1717804950,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 25,
+            "SOURCE_KEY": "themerkle",
+            "NAME": "NullTx",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "URL": "https://nulltx.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497542,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673068655
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 29106805,
+        "GUID": "https://dailyhodl.com/?p=291509",
+        "PUBLISHED_ON": 1717804841,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Cardano, Shiba Inu and One Ethereum-Based Altcoin Witness \u2018Exploding\u2019 Whale Activity, Says Santiment",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/06/07/cardano-shiba-inu-and-one-ethereum-based-altcoin-witness-exploding-whale-activity-says-santiment/",
+        "SOURCE_ID": 37,
+        "BODY": "A handful of crypto assets have been witnessing \u201cexploding\u201d whale activity amid an uptick in digital asset prices this week, according to the analytics firm Santiment. Santiment notes on the social media platform X that the smart contract platform Cardano (ADA), the memecoin Shiba Inu (SHIB) and the Internet of Things (IoT) project Jasmy (JASMY) The post Cardano, Shiba Inu and One Ethereum-Based Altcoin Witness \u2018Exploding\u2019 Whale Activity, Says Santiment appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|ada|Cardano|Jasmy|News|SHIB|Shiba Inu",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1717804948,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 112,
+                "NAME": "JASMY",
+                "CATEGORY": "JASMY"
+            }
+        ]
+    }
+]

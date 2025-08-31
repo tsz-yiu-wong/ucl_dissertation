@@ -1,0 +1,998 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 22849310,
+        "GUID": "https://en.coin-turk.com/?p=127483",
+        "PUBLISHED_ON": 1706414791,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22849310.jpeg",
+        "TITLE": "Recent Developments in the Crypto Market and SUI Coin Price Prediction",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/recent-developments-in-the-crypto-market-and-sui-coin-price-prediction/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin remains above key price, SUI Coin surpasses TVL milestone. OpenSea considers sales, SUI enters top 10 blockchains, Bitcoin ETF sees inflow. Continue Reading: Recent Developments in the Crypto Market and SUI Coin Price Prediction",
+        "KEYWORDS": "Altcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706414826,
+        "UPDATED_ON": 1706414827,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 96,
+                "NAME": "SUI",
+                "CATEGORY": "SUI"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848955,
+        "GUID": "https://www.cryptopolitan.com/?p=453420",
+        "PUBLISHED_ON": 1706413511,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848955.jpeg",
+        "TITLE": "Microsoft\u2019s AI Initiative Tackles India\u2019s Linguistic Gaps",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/ai-initiative-tackles-indias-linguistic-gaps/",
+        "SOURCE_ID": 43,
+        "BODY": "In a country as linguistically diverse as India, where over 100 languages are spoken, bridging the linguistic gaps presents a formidable challenge. Despite governmental recognition of 22 languages, the operational landscape predominantly revolves around Hindi and English, leaving many communities marginalized due to linguistic barriers. Yet, Microsoft, under its AI for Good initiative, is spearheading",
+        "KEYWORDS": "AI|Trending News|linguistic gaps",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706413593,
+        "UPDATED_ON": 1706413594,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848547,
+        "GUID": "https://www.cryptopolitan.com/?p=453409",
+        "PUBLISHED_ON": 1706412310,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848547.jpeg",
+        "TITLE": "Jamie Dimon warns of looming economic doom for the U.S.",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/jamie-dimon-looming-economic-doom-for-the-us/",
+        "SOURCE_ID": 43,
+        "BODY": "Jamie Dimon, the chairman and CEO of JPMorgan Chase, recently painted a rather gloomy picture for the U.S. economy, likening the nation\u2019s escalating debt to a high-speed drive toward a cliff. During a panel at the Bipartisan Policy Center, Dimon didn\u2019t mince words about the dire consequences if the federal government fails to address this",
+        "KEYWORDS": "Economy|News|Jamie Dimon|US economy",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706412425,
+        "UPDATED_ON": 1706412426,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848469,
+        "GUID": "https://www.cryptopolitan.com/?p=453408",
+        "PUBLISHED_ON": 1706412135,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848469.jpeg",
+        "TITLE": "The Looming Threat of Irresponsible AI \u2013 Experts Forecast a Troubling Future",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/threat-of-irresponsible-ai-experts-forecast/",
+        "SOURCE_ID": 43,
+        "BODY": "In a world where the pace of technological advancement seems to outstrip our ability to keep up, experts are sounding alarm bells about the potential consequences of irresponsible AI development. Through a Delphi study conducted by cyber security researchers from Lancaster University, a glimpse into the near future emerges, rife with challenges and opportunities shaped",
+        "KEYWORDS": "AI in Daily Life|AI|Irresponsible AI",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706412152,
+        "UPDATED_ON": 1706412153,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848345,
+        "GUID": "https://www.cryptopolitan.com/?p=453403",
+        "PUBLISHED_ON": 1706411842,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848345.jpeg",
+        "TITLE": "How JPMorgan outshines Goldman Sachs, thanks to this",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/how-jpmorgan-outshines-goldman-sachs/",
+        "SOURCE_ID": 43,
+        "BODY": "JPMorgan Chase has recently set a historical benchmark in the banking world, declaring an unprecedented $50 billion net income in 2023, a feat unrivaled in its own history and that of the banking sector. This colossal figure stands in stark contrast to Goldman Sachs\u2019 $8.5 billion for the same period. Such a disparity doesn\u2019t just",
+        "KEYWORDS": "Economy|News|Goldman sachs|Jamie Dimon|JPMorgan",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706411869,
+        "UPDATED_ON": 1706411870,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848164,
+        "GUID": "https://www.cryptopolitan.com/?p=453391",
+        "PUBLISHED_ON": 1706411327,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848164.jpeg",
+        "TITLE": "Janet Yellen hints at U.S. interest rates never going low again",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/janet-yellen-us-interest-rates-never-lower/",
+        "SOURCE_ID": 43,
+        "BODY": "Treasury Secretary Janet Yellen, during her recent remarks, has stirred the pot in the financial world, suggesting a potential permanent shift in the U.S. interest rate landscape. The post-pandemic era, marked by economic upheaval and recovery, has left experts and laypeople alike questioning the future trajectory of interest rates. Yellen, previously known for her perspective",
+        "KEYWORDS": "Economy|News|interest rates|janet yellen|United States of America",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706411378,
+        "UPDATED_ON": 1706411380,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848162,
+        "GUID": "https://www.cryptopolitan.com/?p=453392",
+        "PUBLISHED_ON": 1706411321,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22848162.jpeg",
+        "TITLE": "Deepfake Robocall Controversy Rocks N.H. Primary \u2013 AI Startup Under Scrutiny",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/deepfake-robocall-controversy-n-h-primary/",
+        "SOURCE_ID": 43,
+        "BODY": "In a startling turn of events, the New Hampshire primaries were marred by controversy as a deepfake robocall, impersonating President Biden, circulated among Democratic voters. The call, orchestrated by an AI startup named ElevenLabs, raised significant concerns regarding the manipulation of technology for political interference. As investigations unfold, the incident underscores the growing challenges posed",
+        "KEYWORDS": "Explained|AI",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706411378,
+        "UPDATED_ON": 1706411379,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22848074,
+        "GUID": "https://en.coin-turk.com/?p=127480",
+        "PUBLISHED_ON": 1706411166,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22848074.jpeg",
+        "TITLE": "Bitcoin Price Analysis and Expert Predictions",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/bitcoin-price-analysis-and-expert-predictions/",
+        "SOURCE_ID": 79,
+        "BODY": "Bitcoin price prepares for a crucial weekly close before the Fed meeting. Experts share insights on market predictions and potential price movements. Continue Reading: Bitcoin Price Analysis and Expert Predictions",
+        "KEYWORDS": "Cryptocurrency News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706411178,
+        "UPDATED_ON": 1706411179,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22847356,
+        "GUID": "https://news.bitcoin.com/?p=630306&preview=true&preview_id=630306",
+        "PUBLISHED_ON": 1706409047,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22847356.jpeg",
+        "TITLE": "Deutsche Bank Survey: Over One-Third of Respondents Expect Bitcoin to Fall Below $20,000",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/deutsche-bank-survey-over-one-third-of-respondents-expect-bitcoin-to-fall-below-20000/",
+        "SOURCE_ID": 14,
+        "BODY": "A Deutsche Bank survey has revealed that over one-third of 2,000 respondents anticipate bitcoin\u2019s price to drop below $20,000. Moreover, around 15% of those surveyed predict the cryptocurrency\u2019s price to range between $40,000 and $75,000 by the end of the year. Respondents Expect Bitcoin to Fall Below $20K According to a Deutsche Bank research report",
+        "KEYWORDS": "Markets and Prices|Bitcoin Forecasts|Bitcoin Predictions|Bitcoin survey|Crypto|crypto celebrities|Cryptocurrency|Deutsche Bank|retail investors",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706409187,
+        "UPDATED_ON": 1706409189,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22846777,
+        "GUID": "https://en.coin-turk.com/?p=127477",
+        "PUBLISHED_ON": 1706407600,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22846777.jpeg",
+        "TITLE": "JPMorgan CEO Warns of Potential US Economic Chaos",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/jpmorgan-ceo-warns-of-potential-us-economic-chaos/",
+        "SOURCE_ID": 79,
+        "BODY": "JPMorgan CEO Jamie Dimon predicts US economic turmoil. Dimon highlights rising national debt and inflation rates. Continue Reading: JPMorgan CEO Warns of Potential US Economic Chaos",
+        "KEYWORDS": "Economy",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706407639,
+        "UPDATED_ON": 1706407641,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845946,
+        "GUID": "https://www.newsbtc.com/?p=571981",
+        "PUBLISHED_ON": 1706405429,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "XRP Price Will See 1,000% Rally When \u2018Black Cloud\u2019 Dissolves, What This Means",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/xrp/xrp-price-1000-black-cloud/",
+        "SOURCE_ID": 21,
+        "BODY": "The host of the \u2018Discover Crypto\u2019 YouTube channel has boldly claimed that the XRP price could surge by 1000% from its current price range. He highlighted the Securities and Exchange Commission\u2019s (SEC) case against Ripple as one of the factors that could spark this price surge. XRP Price Could Do A 10X When Ripple And SEC Settle In a video posted on the YouTube channel, the analyst suggested that XRP would rise significantly once Ripple and the SEC finally settled. He described this long-running legal battle between both parties as a \u201cblack cloud\u201d that has continued to cause uncertainty in the XRP market. Related Reading: Prepare For Impact: US Government Will Dump $130 Million Worth Of Bitcoin He further noted how investors strongly dislike uncertainty, which could explain why they have continued to trade with caution rather than doubling down on their XRP investments. Meanwhile, the \u2018Discover Crypto\u2019 host believes that irrespective of how much Ripple ends up being fined, a settlement will no doubt be \u2018positive news\u2019 and the trigger for the price surge. The crypto analyst went on to break down four other reasons why he believes that XRP\u2019s price could surge by 1000%. First, he stated that a Ripple Initial Public Offering (IPO) could also trigger a significant rally for XRP. This price pump, he claims, will be facilitated by market makers and whales who would want to create a positive sentiment around the IPO launch. To back up this point, he alleged that the biggest move for Bitcoin in 2021 wasn\u2019t as a result of Bitcoin Halving or any market cycle but because of the Coinbase IPO. These same market makers are said to have pumped the flagship crypto\u2019s price then. Token price at $0.53 | Source: XRPUSD on Tradingview.com Other Factors That Could Spark XRP\u2019s Parabolic Move The crypto analyst outlined crypto legislation as the third reason why XRP could rise exponentially from its current price levels. While admitting that the entire crypto market will benefit from this, he expects XRP to be one of the tokens that enjoy the most gains from this development. Related Reading: Report Shows Polygon Users Rivaled Ethereum In 2023, But Why Has Price Failed To Clear $1? Institutional adoption is also predicted to be another catalyst in XRP\u2019s parabolic move. The \u2018Discover Crypto\u2019 host noted how the Spot Bitcoin ETFs have opened the doors to mainstream adoption. As such, he expects that more entities will want to add crypto tokens like XRP to their portfolio alongside their Bitcoin exposure. The fifth factor that could spark the 1000% rally for XRP is the Bitcoin Halving. The crypto analyst predicts that all crypto tokens, including XRP, are going to pump post-halving. As such, he believes that buying XRP at $0.50 now is definitely a steal. Featured image from Crypto News, chart from Tradingview.com",
+        "KEYWORDS": "XRP|analyst|crypto|crypto analyst|crypto news|Ripple|ripple news|xrp|XRP Price|XRP Price Prediction|XRPUSD|xrpusdt",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706405482,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497955,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845435,
+        "GUID": "https://en.coin-turk.com/?p=127474",
+        "PUBLISHED_ON": 1706403963,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22845435.jpeg",
+        "TITLE": "Expert Analysis on Bitcoin\u2019s Consolidation and Altcoin Opportunities",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/expert-analysis-on-bitcoins-consolidation-and-altcoin-opportunities/",
+        "SOURCE_ID": 79,
+        "BODY": "Analyst Michael van de Poppe focuses on Bitcoin's expected consolidation. Altcoins may shine as Bitcoin consolidates, offering investment opportunities. Continue Reading: Expert Analysis on Bitcoin\u2019s Consolidation and Altcoin Opportunities",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706404006,
+        "UPDATED_ON": 1706404007,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845421,
+        "GUID": "https://dailyhodl.com/?p=273846",
+        "PUBLISHED_ON": 1706403840,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "JPMorgan Chase Refuses to Reimburse Couple After $24,000 Exits Bank Account in Burst of Fraudulent Transfers",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/01/27/jpmorgan-chase-blames-customers-after-24000-vanishes-in-burst-of-fraudulent-transactions-report/",
+        "SOURCE_ID": 37,
+        "BODY": "JPMorgan Chase is pointing the finger at its own customers after the sudden disappearance of $24,000. Eric Nickolas and his wife Brenda say the money abruptly left their joint bank account in four transactions and none of them were authorized, reports the NBC-affiliated news station WCMH. The couple filed two claims and were denied both The post JPMorgan Chase Refuses to Reimburse Couple After $24,000 Exits Bank Account in Burst of Fraudulent Transfers appeared first on The Daily Hodl .",
+        "KEYWORDS": "Futuremash|bank|banks|Chase|JPMorgan|JPMorgan Chase|News|US Bank|US banks",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706403995,
+        "UPDATED_ON": 1706405087,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845344,
+        "GUID": "https://dailyhodl.com/?p=273721",
+        "PUBLISHED_ON": 1706403608,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Hybrid Blockchain Altcoin Surges by More Than 20% As Project Announces New Partnership With a Venture Studio",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/01/27/hybrid-blockchain-altcoin-surges-by-more-than-20-as-project-announces-new-partnership-with-a-venture-studio/",
+        "SOURCE_ID": 37,
+        "BODY": "The native altcoin for an under-the-radar public blockchain project surged more than 20% on Friday, outpacing the vast majority of the crypto market. Conflux (CFX) is a hybrid proof-of-work and proof-of-stake chain that bills itself as the \u201conly regulatory compliant, public, and permissionless blockchain in China.\u201d The web3 project, which says it is suitable for The post Hybrid Blockchain Altcoin Surges by More Than 20% As Project Announces New Partnership With a Venture Studio appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|Trading|CFX|Conflux|News|trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706403749,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 158,
+                "NAME": "CFX",
+                "CATEGORY": "CFX"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845420,
+        "GUID": "https://www.cryptopolitan.com/?p=452910",
+        "PUBLISHED_ON": 1706403600,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/22845420.jpeg",
+        "TITLE": "Polkadot (DOT) and Polygon (MATIC) Investors Shift to Pandoshi (PAMBO)",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/polkadot-dot-and-polygon-matic-investors-shift-to-pandoshi-pambo/",
+        "SOURCE_ID": 43,
+        "BODY": "Plokadot (DOT) and Polygon (MATIC) started the year off with a stiff bearish trend, catching the attention of crypto analysts who are currently writing off the two cryptocurrencies. In response, investors are closely following and shifting to newer, on-demand, and more innovative projects like Pandoshi. The project\u2019s native token PAMBO, is described by market analysts",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706403894,
+        "UPDATED_ON": 1706403894,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 38,
+                "NAME": "MATIC",
+                "CATEGORY": "MATIC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 21,
+                "NAME": "DOT",
+                "CATEGORY": "DOT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22844711,
+        "GUID": "https://news.bitcoin.com/?p=630311&preview=true&preview_id=630311",
+        "PUBLISHED_ON": 1706401817,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22844711.jpeg",
+        "TITLE": "JPMorgan Sees Downward Pressure Easing for Bitcoin as Grayscale Profit-Taking Fades",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/jpmorgan-sees-downward-pressure-easing-for-bitcoin-as-grayscale-profit-taking-fades/",
+        "SOURCE_ID": 14,
+        "BODY": "Global investment bank JPMorgan says that profit-taking from Grayscale\u2019s bitcoin trust (GBTC) has largely happened already. \u201cThis would imply that most of the downward pressure on bitcoin from that channel should be largely behind us,\u201d the bank\u2019s analyst explained. JPMorgan\u2019s Bitcoin Price Outlook Global investment bank JPMorgan weighed in on the crypto market again this",
+        "KEYWORDS": "Markets and Prices|Bitcoin markets|Bitcoin Price Predictions|Crypto|Cryptocurrency|grayscale|jpmorgan|profit taking|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706402067,
+        "UPDATED_ON": 1706402068,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22845206,
+        "GUID": "https://timestabloid.com/?p=27876",
+        "PUBLISHED_ON": 1706400144,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "With XRP \u201cGiant Cup\u201d Formation, Top Analyst Shows Path to $27",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/with-xrp-giant-cup-formation-top-analyst-shows-path-to-27/",
+        "SOURCE_ID": 67,
+        "BODY": "Prominent crypto analyst EGRAG CRYPTO (@egragcrypto) has revealed a bold prediction for XRP\u2019s future, outlining a technical pattern dubbed the \u201cGiant Cup\u201d that could propel the asset from its current $0.5295 price point to a staggering $27. This analysis, first presented in November 2023, hinges on XRP\u2019s price action since its 2018 all-time high. The The post With XRP \u201cGiant Cup\u201d Formation, Top Analyst Shows Path to $27 appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|XRP|XRP Price|XRP Price Analysis|XRP Price Prediction",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1706403342,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497863,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    }
+]

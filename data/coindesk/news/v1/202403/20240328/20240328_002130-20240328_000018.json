@@ -1,0 +1,332 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 24885602,
+        "GUID": "https://decrypt.co/?p=223802",
+        "PUBLISHED_ON": 1711585290,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/24885602.jpeg",
+        "TITLE": "BlackRock's BUIDL Ethereum Fund Draws $245 Million In a Week",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/223802/blackrock-buidl-ethereum-tokenized-fund-245-million",
+        "SOURCE_ID": 44,
+        "BODY": "Starting with $5 million, BlackRock's BUIDL Ethereum fund now boasts $245 million since it launched on March 20.",
+        "KEYWORDS": "|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1711585406,
+        "UPDATED_ON": 1711585416,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24893900,
+        "GUID": "https://invezz.com/?p=1545382",
+        "PUBLISHED_ON": 1711584300,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+        "TITLE": "Crypto price predictions: Aevo, Clover Finance, BitBot",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://invezz.com/news/2024/03/28/crypto-price-predictions-aevo-clover-finance-bitbot/",
+        "SOURCE_ID": 69,
+        "BODY": "Cryptocurrency prices moved sideways after the Department of Justice (DoJ) sued KuCoin, one of the biggest exchanges in the world. They also wavered after a court ruled that the SEC lawsuit against Coinbase may continue. Bitcoin remained at $70,000 while Ethereum was stuck below $3,500. The total market cap of all cryptocurrencies retreated slightly to",
+        "KEYWORDS": "Crypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1711602040,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 69,
+            "SOURCE_KEY": "invezz",
+            "NAME": "Invezz",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/69/default.png",
+            "URL": "https://invezz.com/news/cryptocurrency/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497669,
+            "CREATED_ON": 1679069939,
+            "UPDATED_ON": 1679076581
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24884906,
+        "GUID": "https://www.newsbtc.com/?p=600058",
+        "PUBLISHED_ON": 1711584044,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Breaking Records: Mantle (MNT) Soars 40% In One Day To New All-Time Highs, Next Target Revealed",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/breaking-records-mantle-mnt-soars-40-in-one-day-to-new-all-time-highs-next-target-revealed/",
+        "SOURCE_ID": 21,
+        "BODY": "Layer 2 (L2) blockchain Mantle (MNT) has demonstrated remarkable performance, surpassing most of the top 100 cryptocurrencies in the market. The token has surged by 40% in the past 24 hours, reaching a new all-time high (ATH) of $1.49. Mantle Network\u2019s Layer 2 Solution Mantle Network operates as an Ethereum Virtual Machine (EVM)-compatible L2 scaling solution to provide a deeper understanding of the protocol. It leverages Optimistic rollups to enable fast and cost-effective transactions. The unique aspect of Mantle lies in its modular design, which combines Optimistic rollups with a separate data availability layer. Unlike traditional blockchains, Mantle\u2019s approach involves handling the four key blockchain functions on different layers. Related Reading: Here\u2019s Why The Cardano Price Is Struggling Below $0.7 Mantle\u2019s transaction execution function occurs on its EVM-compatible execution settlement layer. Blocks are generated on the L2 execution layer by Mantle\u2019s sequencer, which then submits state root data to the Ethereum mainnet. This architecture significantly reduces transaction costs compared to the base layer and improves network efficiency by separating the layers. Additionally, the implementation of Optimistic rollups minimizes the overall load on nodes. MNT Surges As Staking Launches One of the potential catalysts behind the recent surge in MNT can be attributed to the introduction of MNT staking, as highlighted by crypto researcher Alex Wacy. According to Wacy, the Mantle Rewards Station plays a key role in this staking initiative, offering rewards to MNT stakers from the Mantle Ecosystem. By participating in staking, users contribute to the network\u2019s security and operations while also being incentivized through these rewards. The staking process begins with the Ethena event, where users receive mShards tokens. These tokens have value within the Mantle decentralized finance (DeFi) ecosystem, allowing users to perform various decentralized finance activities within the network.\u00a0These activities may include trading, investing, or interacting with various DeFi protocols and applications built on top of Mantle. In particular, mShards can be traded within the Mantle decentralized application (dApp) ecosystem, allowing users to take advantage of potential market growth options. The ability to trade these tokens increases liquidity and fosters an active ecosystem within Mantle. In addition, the researcher notes that mShard token holders will soon be able to redeem for ENA, another token associated with the Mantle Ecosystem. This redemption process adds utility and value to mShards, further increasing their appeal to token holders. The issuance of Ethena shards for Epoch 2 will end on April 1, indicating a limited-time opportunity for users to acquire these shards through staking, which may have further increased interest in the blockchain ahead of the deadline from investors looking to capitalize on this opportunity. Bullish Prospects Examining the figures, MNT has experienced a surge in trading volume, reaching $647,118,249 in the past 24 hours, signifying a substantial 141.40% increase compared to the previous day. Related Reading: Will Bitcoin Break $74,000 Driven By TradFi FOMO? The market capitalization of the MNT token stands at $4,157,261,742, propelling it to the 33rd position on CoinGecko\u2019s rankings. Over the past 7 days, Mantle (MNT) has outperformed the global cryptocurrency market, which has seen a 2.30% increase, and similar cryptocurrencies within the Ethereum ecosystem have risen by 12.70%. The MNT token has retraced to the $1.27 level, marking a 2% decline in price over the past hour. Despite the temporary setback, the token\u2019s strong momentum suggests potential trading risks and opportunities. It is worth noting that the next identified support line for the token is at the $1.080 level. If this support level fails to hold, the token\u2019s price could drop further, potentially reaching the $1 mark. The next significant resistance level would be at $0.94. However, if the bullish momentum continues throughout the week, the token may target the $1.60 and $1.68 levels before potentially surging towards the $2 mark. Featured image from Shutterstock, chart from TradingView.com",
+        "KEYWORDS": "Cryptocurrency Market News|blockchain|crypto|cryptocurrency|ethereum|ethusd|ETHUSDT|Layer 2|Mantle|Mantle (MNT)|Mantle news|Mantle price|MNT|MNTUSD|MNTUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1711584101,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 88,
+                "NAME": "MNT",
+                "CATEGORY": "MNT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24903594,
+        "GUID": "https://bitcoinist.com/?p=289999",
+        "PUBLISHED_ON": 1711584039,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+        "TITLE": "Shiba Inu Scores Another Major Exchange Listing Amid Recovering Prices",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/shiba-inu-exchange-listing/",
+        "SOURCE_ID": 13,
+        "BODY": "Shiba Inu has gained another remarkable milestone by scoring a major listing on Bit.com.au, an Australian cryptocurrency exchange. This achievement adds to SHIB\u2019s growing list of accomplishments, reflecting the cryptocurrency\u2019s recent surge in momentum and impressive performances. Australian Crypto Exchange Lists SHIB On Monday, March 25, Bitcoin.com.au officially announced the listing of Shiba Inu\u2019s native",
+        "KEYWORDS": "Shiba Inu|shib|SHIB news|SHIB price|Shiba Inu exchange listing|Shiba Inu listing|Shiba Inu news|Shiba Inu price|SHIBUSD|SHIBUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1711621061,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497637,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 24884904,
+        "GUID": "https://nulltx.com/?p=123108",
+        "PUBLISHED_ON": 1711584018,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+        "TITLE": "BlockDAG Spearheads The Mobile Mining Revolution With X1 App Amid NEO & CAKE Crypto Price Fluctuations",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://nulltx.com/blockdag-spearheads-the-mobile-mining-revolution-with-x1-app-amid-neo-cake-crypto-price-fluctuations/",
+        "SOURCE_ID": 25,
+        "BODY": "In the current landscape, where blockchain technology merges with artificial intelligence (AI) to create new opportunities, BlockDAG (BDAG) positions itself as a trailblazer with innovative crypto-mining advantages. Amid the CAKE crypto price fluctuation and the buzz surrounding NEO crypto news, BlockDAG introduces a novel approach to generating substantial wealth for",
+        "KEYWORDS": "Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1711584097,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 25,
+            "SOURCE_KEY": "themerkle",
+            "NAME": "NullTx",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "URL": "https://nulltx.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497662,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673068655
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 167,
+                "NAME": "CAKE",
+                "CATEGORY": "CAKE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 141,
+                "NAME": "NEO",
+                "CATEGORY": "NEO"
+            }
+        ]
+    }
+]

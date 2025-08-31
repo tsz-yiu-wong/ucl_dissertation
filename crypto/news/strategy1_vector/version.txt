@@ -1,0 +1,17 @@
+nn v0.1: 
+multi-branch
+
+nn v0.2：
+multi-hot一个input
+动态计算类别权重
+新的损失函数
+取消寻找固定阈值
+增加模型复杂度
+
+
+
+xgboost v0.2:
+改成3class label
+vector降维到256
+引入样本权重
+增加超参数搜索

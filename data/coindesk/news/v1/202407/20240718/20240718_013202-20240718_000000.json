@@ -1,0 +1,1190 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 31139817,
+        "GUID": "https://news.bitcoin.com/?p=660780&preview=true&preview_id=660780",
+        "PUBLISHED_ON": 1721266322,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/31139817.jpeg",
+        "TITLE": "Skybridge\u2019s Scaramucci Warns Billionaires Supporting Trump: Dangerous Times Ahead",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/skybridges-scaramucci-warns-billionaires-supporting-trump-dangerous-times-ahead/",
+        "SOURCE_ID": 14,
+        "BODY": "Skybridge Capital founder Anthony Scaramucci criticized the support of billionaires for former U.S. President and presidential candidate Donald Trump, reflecting on his own experience. He joined the Trump administration in July 2017. However, his tenure as Communications Director was notably short-lived, lasting only 11 days, due to his controversial remarks and conflicts within the administration.",
+        "KEYWORDS": "News Bytes|Anthony Scaramucci|Crypto|Cryptocurrency|Donald Trump|News Bytes - 2|Skybridge",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721266426,
+        "UPDATED_ON": 1721266426,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31139753,
+        "GUID": "https://cointelegraph.com/news/trading-on-crypto-exchanges-fell-3-months-straight-ccdata",
+        "PUBLISHED_ON": 1721266189,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Trading on crypto exchanges fell for 3rd month straight in June: CCData",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/trading-on-crypto-exchanges-fell-3-months-straight-ccdata?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Combined spot and derivatives volumes on centralized crypto exchanges fell 21.8% in June as crypto exchanges continued to tussle for market share.",
+        "KEYWORDS": "crypto exchange volume|crypto exchange activity|centralized exchange trading volume|crypto trading volume|crypto exchange trading volumes|crypto june",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721266323,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31139492,
+        "GUID": "https://en.coinotag.com/bitcoin-soars-above-66000-amid-institutional-buying-and-bullish-etf-sentiment/",
+        "PUBLISHED_ON": 1721265804,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31139492.jpeg",
+        "TITLE": "Bitcoin Soars Above $66,000 Amid Institutional Buying and Bullish ETF Sentiment",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/bitcoin-soars-above-66000-amid-institutional-buying-and-bullish-etf-sentiment/",
+        "SOURCE_ID": 77,
+        "BODY": "Bitcoin (BTC) recently surged past $66,000, marking its highest point in several weeks. The rise coincided with the indictment of former U.S. President Donald Trump, fueling bullish sentiment among BTC holders. While the rally has reignited investor optimism, questions linger about whether bearish forces will reassert themselves. Bitcoin surges past $66,000 amid market speculation; find",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721265825,
+        "UPDATED_ON": 1721265825,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31139214,
+        "GUID": "https://decrypt.co/?p=240381",
+        "PUBLISHED_ON": 1721265157,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/31139214.jpeg",
+        "TITLE": "People Prefer Being \u2018Ruled\u2019 By AI Over Humans: Study",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/240381/ai-judgment-preferred-over-humans-study",
+        "SOURCE_ID": 44,
+        "BODY": "Artificial intelligence was initially trusted more than human judgment, but human decisions were rated more favorably.",
+        "KEYWORDS": "Artificial Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721265324,
+        "UPDATED_ON": 1721265325,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31139014,
+        "GUID": "https://en.coinotag.com/trump-launches-fourth-nft-collection-amid-growing-support-for-bitcoin/",
+        "PUBLISHED_ON": 1721264897,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31139014.jpeg",
+        "TITLE": "Trump Launches Fourth NFT Collection Amid Growing Support for Bitcoin",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/trump-launches-fourth-nft-collection-amid-growing-support-for-bitcoin/",
+        "SOURCE_ID": 77,
+        "BODY": "The former US President, Donald Trump, is gearing up to release his fourth collection of NFTs, further deepening his involvement in the digital assets space. This latest NFT series follows Trump\u2019s recent praise of his previous collections\u2019 success and a noticeable shift in his stance on cryptocurrencies, as highlighted in an interview with Bloomberg Businessweek.",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721264919,
+        "UPDATED_ON": 1721264919,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31139013,
+        "GUID": "https://en.coinotag.com/solana-sol-price-surges-5-amid-bullish-trends-faces-potential-correction/",
+        "PUBLISHED_ON": 1721264820,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31139013.jpeg",
+        "TITLE": "Solana (SOL) Price Surges 5% Amid Bullish Trends, Faces Potential Correction",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/solana-sol-price-surges-5-amid-bullish-trends-faces-potential-correction/",
+        "SOURCE_ID": 77,
+        "BODY": "Solana\u2019s recent price surge has caught the attention of the crypto community, climbing by over 5% in the past 24 hours. Despite the upward momentum, several market indicators are suggesting that a price correction could be imminent. A prominent market analyst has projected that Solana could potentially target the $1,000 mark in this bull cycle,",
+        "KEYWORDS": "News|SOL",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721264918,
+        "UPDATED_ON": 1721264918,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31138803,
+        "GUID": "https://bitcoinist.com/?p=310721",
+        "PUBLISHED_ON": 1721264448,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/31138803.jpeg",
+        "TITLE": "\u2018The People Want More\u2019 \u2013 Trump To Release 4th NFT Collection",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/the-people-want-more-trump-to-release-4th-nft-collection/",
+        "SOURCE_ID": 13,
+        "BODY": "Former US\u00a0President Donald Trump revealed intentions to release a fourth NFT collection in an unexpected action that draws attention to his growing interaction with the digital asset scene. The development follows an interview with Bloomberg Businessweek in which Trump praised the performance of past collections and expressed changing opinions about cryptocurrencies. Related Reading: Ripple Targets",
+        "KEYWORDS": "Crypto News|blockchain|cryptocurrencies|Donald Trump|NFT|Web3",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721264469,
+        "UPDATED_ON": 1721264469,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497637,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31138248,
+        "GUID": "https://en.coinotag.com/top-crypto-analyst-predicts-dogwifhat-wif-surge-over-350-using-elliott-wave-theory/",
+        "PUBLISHED_ON": 1721263316,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31138248.jpeg",
+        "TITLE": "Top Crypto Analyst Predicts Dogwifhat (WIF) Surge Over 350% Using Elliott Wave Theory",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/top-crypto-analyst-predicts-dogwifhat-wif-surge-over-350-using-elliott-wave-theory/",
+        "SOURCE_ID": 77,
+        "BODY": "The memecoin Dogwifhat (WIF) is gearing up for a significant rally. Prominent crypto strategist Bluntz has highlighted this new potential surge. Bluntz forecasts a dramatic price increase for WIF, citing the Elliott Wave theory. Crypto analysis suggests WIF could surge over 350%, propelling it to new heights in the memecoin market. Dogwifhat (WIF) Predicted to",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721263352,
+        "UPDATED_ON": 1721263352,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 77,
+                "NAME": "WIF",
+                "CATEGORY": "WIF"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31138131,
+        "GUID": "https://decrypt.co/?p=240410",
+        "PUBLISHED_ON": 1721263005,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/31138131.jpeg",
+        "TITLE": "Bitcoin Critic Senator Menendez to Quit Congress Following Corruption Conviction",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/240410/bitcoin-critic-menendez-quit-congress-corruption-conviction",
+        "SOURCE_ID": 44,
+        "BODY": "Known for his staunch opposition to crypto and Bitcoin, Menendez had been an outspoken critic, advocating for stricter regulation.",
+        "KEYWORDS": "|Law and Order",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721263111,
+        "UPDATED_ON": 1721263111,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137947,
+        "GUID": "https://www.newsbtc.com/?p=630259",
+        "PUBLISHED_ON": 1721262654,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitwise CIO Bullish On Ethereum ETFs Fueling Surge To Record Highs Above $5,000",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/ethereum/bitwise-cio-bullish-on-ethereum-etfs-fueling-surge-to-record-highs-above-5000/",
+        "SOURCE_ID": 21,
+        "BODY": "As the highly anticipated launch date of spot Ethereum ETFs approaches, Matt Hougan, Chief Investment Officer of crypto asset manager Bitwise, has stressed the potential for these ETF inflows to drive the Ethereum price to record highs. In a recent client note, Hougan highlighted the significant impact that ETF flows could have on the Ethereum price, surpassing even the effects witnessed in the spot Bitcoin ETF market in the US. Ethereum ETFs Poised To Surpass Bitcoin\u2019s Impact? Hougan confidently predicts that introducing spot Ethereum ETFs will lead to a surge in ETH\u2019s value, possibly reaching all-time highs above $5,000. However, he cautions that the first few weeks after the ETF launch could be volatile, as funds could flow out of the existing $11 billion Grayscale Ethereum Trust (ETHE) after it is converted to an ETF. This could be similar to the case of the Grayscale Bitcoin Trust (GBTC), which saw significant outflows of over $17 billion after the Bitcoin ETF market was approved in January, with the first inflows recorded 5 months later on May 3. Still, Hougan expects the market to stabilize in the long term, pushing Ethereum to record prices by the end of the year after the initial outflows subside, drawing a comparison with Bitcoin in key metrics to understand this thesis. Related Reading: \u2018Most Bullish Setup Ever\u2019: Crypto Analyst Lists 10 Reasons To Invest Now For example, Bitcoin ETFs have purchased more than twice the amount of Bitcoin compared to what miners have produced over the same period, contributing to a 25% increase in Bitcoin\u2019s price since the ETF launch and a 110% increase since the market began pricing in the launch in October 2023. That said, Hougan believes the impact on Ethereum could be even more significant, and identifies three structural reasons why Ethereum\u2019s ETF inflows could have a greater impact than Bitcoin\u2019s. Lower Inflation, Staking Advantage, And Scarcity The first reason Bitwise\u2019s CIO highlights is Ethereum\u2019s lower short-term inflation rate. While Bitcoin\u2019s inflation rate was 1.7% when Bitcoin ETFs launched, Ethereum\u2019s inflation rate over the past year has been 0%. The second reason lies in the difference between Bitcoin miners and Ethereum stakers. Due to the expenses associated with mining, Bitcoin miners generally sell much of the Bitcoin they acquire to cover operational costs. In contrast, Ethereum relies on a proof-of-stake (PoS) system, where users stake ETH as collateral to process transactions accurately. ETH stakers, not burdened with high direct costs, are not compelled to sell the ETH they earn. Consequently, Hougan suggests that Ethereum\u2019s daily forced selling pressure is lower than that of Bitcoin. Related Reading: XRP Whales Are On The Move Again \u2013 Here\u2019s What They\u2019re Doing This Time The third reason stems from the fact that a substantial portion of ETH is staked and, therefore, unavailable for sale. Currently, 28% of all ETH is staked, while 13% is locked in smart contracts, effectively removing it from the market. This results in approximately 40% of all ETH being unavailable for immediate sale, creating a considerable scarcity and ultimately favoring a potential increase in price for the second largest cryptocurrency on the market, depending on the outflows and inflows recorded. Hougan concluded: As I mentioned above, I expect the new Ethereum ETPs to be a success, gathering $15 billion in new assets over their first 18 months on the market\u2026 If the ETPs are as successful as I expect\u2014and given the dynamics above\u2014it\u2019s hard to imagine ETH not challenging its old record. ETH was trading at $3,460, up 1.5% in the past 24 hours and nearly 12% in the past seven days. Featured image from DALL-E, chart from TradingView.com",
+        "KEYWORDS": "Ethereum|ETH|ethereum|Ethereum ETF Launch|Ethereum ETF News|Ethereum ETFs|ethereum price|ethusd|ETHUSDT|Latest Ethereum News|Spot Ethereum ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721262750,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137944,
+        "GUID": "https://news.bitcoin.com/?p=660877&preview=true&preview_id=660877",
+        "PUBLISHED_ON": 1721262630,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/31137944.jpeg",
+        "TITLE": "Trump Reaffirms Support for Crypto, Plans to Launch 4th NFT Collection",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/trump-reaffirms-support-for-crypto-plans-to-launch-4th-nft-collection/",
+        "SOURCE_ID": 14,
+        "BODY": "Former U.S. President and presidential candidate Donald Trump has reaffirmed his support for cryptocurrency, emphasizing: \u201cIf we don\u2019t do it, China is going to pick it up\u201d and dominate the industry. He revealed that he will launch another non-fungible token (NFT) collection. He stressed that almost all of his previous NFTs were paid in crypto,",
+        "KEYWORDS": "Featured|China|Crypto|Cryptocurrency|Donald Trump|nft|Trump",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721262748,
+        "UPDATED_ON": 1721262749,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 47,
+                "NAME": "SPONSORED",
+                "CATEGORY": "SPONSORED"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137907,
+        "GUID": "https://en.coinotag.com/donald-trump-sees-jamie-dimon-warming-up-to-bitcoin-vows-to-protect-crypto-industry-in-the-us/",
+        "PUBLISHED_ON": 1721262608,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31137907.jpeg",
+        "TITLE": "Donald Trump Sees Jamie Dimon Warming Up to Bitcoin, Vows to Protect Crypto Industry in the US",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/donald-trump-sees-jamie-dimon-warming-up-to-bitcoin-vows-to-protect-crypto-industry-in-the-us/",
+        "SOURCE_ID": 77,
+        "BODY": "Former President Donald Trump highlights the shifting sentiments towards cryptocurrency from major financial players. JPMorgan Chase CEO Jamie Dimon\u2019s perspective on Bitcoin and the cryptocurrency market appears to be evolving. Trump himself acknowledges his changing stance on digital assets, emphasizing the importance of the US staying competitive. Donald Trump underscores the necessity of the US",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721262658,
+        "UPDATED_ON": 1721262658,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31138587,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=18434",
+        "PUBLISHED_ON": 1721262180,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Nigerian Stakeholders Advocate SEC to Classify Bitcoin and Ether as Commodities for Regulatory Clarity",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/nigerian-stakeholders-advocate-sec-to-classify-bitcoin-and-ether-as-commodities-for-regulatory-clarity/",
+        "SOURCE_ID": 95,
+        "BODY": "Following a recent court ruling in Illinois classifying Bitcoin and Ether as commodities, stakeholders in Nigeria are advocating for a similar approach from the Nigerian Securities and Exchange Commission (SEC) to enhance regulatory clarity. This call for classification comes amidst the growing importance of cryptocurrencies in global finance. Lucky Uwakwe, chairman of Nigeria\u2019s Blockchain Industry Coordinating Committee (BICCoN), emphasized the necessity of defining crypto asset classes clearly. In an interview with Cointelegraph, Uwakwe stressed, \u201cThe Nigerian SEC should make rules that define the asset class of crypto assets or break respective crypto into asset classes and explain how such crypto",
+        "KEYWORDS": "Bitcoin|Blockchain News|CD|Crypto News Today|Crypto Intelligence",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721264012,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497668,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 16,
+                "NAME": "COMMODITY",
+                "CATEGORY": "COMMODITY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137574,
+        "GUID": "https://en.coinotag.com/bitcoin-price-surge-boosts-altcoin-market-bonk-and-pepe-coins-show-promising-trends/",
+        "PUBLISHED_ON": 1721261866,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31137574.jpeg",
+        "TITLE": "Bitcoin Price Surge Boosts Altcoin Market: BONK and PEPE Coins Show Promising Trends",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/bitcoin-price-surge-boosts-altcoin-market-bonk-and-pepe-coins-show-promising-trends/",
+        "SOURCE_ID": 77,
+        "BODY": "Bitcoin\u2019s price has stabilized above $64,000 following a brief downturn to $63,854. While the recovery is encouraging, analysts urge caution as consistent high weekly closings have not been observed. This inconsistency is causing significant uncertainty in investor sentiment, particularly towards altcoins. Get the latest insights on Bitcoin and altcoins, including current trends and future projections,",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721261923,
+        "UPDATED_ON": 1721261923,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 113,
+                "NAME": "BONK",
+                "CATEGORY": "BONK"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137493,
+        "GUID": "https://dailyhodl.com/?p=295772",
+        "PUBLISHED_ON": 1721261686,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "JPMorgan Chase CEO Jamie Dimon Has \u2018Changed His Tune\u2019 on Bitcoin and Crypto \u2013 According To Former President Trump",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/07/17/jpmorgan-chase-ceo-jamie-dimon-has-changed-his-tune-on-bitcoin-and-crypto-according-to-former-president-trump/",
+        "SOURCE_ID": 37,
+        "BODY": "Former President Donald Trump says one of Bitcoin\u2019s biggest critics is warming up to the crypto industry. In a newly-released interview transcript from Bloomberg, Trump says JPMorgan Chase CEO Jamie Dimon\u2019s notoriously negative views on crypto are evolving. \u201cYou ask Jamie Dimon, Jamie Dimon was, you know, very negative and now all of a sudden The post JPMorgan Chase CEO Jamie Dimon Has \u2018Changed His Tune\u2019 on Bitcoin and Crypto \u2013 According To Former President Trump appeared first on The Daily Hodl .",
+        "KEYWORDS": "Bitcoin|BTC|Chase|Crypto|Donald Trump|Jamie Dimon|JPMorgan|JPMorgan Chase|News|trump",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721261756,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31140411,
+        "GUID": "https://cryptonews.com/?p=240894",
+        "PUBLISHED_ON": 1721261037,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/31140411.jpeg",
+        "TITLE": "Grayscale Debuts Decentralized AI Fund for AI Crypto Protocols",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/grayscale-debuts-decentralized-ai-fund-for-ai-crypto-protocols.htm",
+        "SOURCE_ID": 52,
+        "BODY": "Grayscale Investments has launched a new fund focusing on decentralized AI crypto protocols, providing accredited investors with exposure to AI-driven blockchain projects. The post Grayscale Debuts Decentralized AI Fund for AI Crypto Protocols appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|AI|Grayscale",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721267455,
+        "UPDATED_ON": 1721267455,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497656,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137207,
+        "GUID": "https://en.coinotag.com/ftx-reaches-12-7-billion-settlement-with-cftc-to-resolve-major-bankruptcy-claim/",
+        "PUBLISHED_ON": 1721260973,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/31137207.jpeg",
+        "TITLE": "FTX Reaches $12.7 Billion Settlement with CFTC to Resolve Major Bankruptcy Claim",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/ftx-reaches-12-7-billion-settlement-with-cftc-to-resolve-major-bankruptcy-claim/",
+        "SOURCE_ID": 77,
+        "BODY": "FTX and the CFTC reach a landmark $12.7 billion settlement. FTX filed for bankruptcy in 2022, initiating a complex legal battle. After two years of litigation, this settlement aims to address substantial bankruptcy claims and provide some closure for investors. FTX and CFTC finalize a $12.7 billion settlement to close significant bankruptcy claims and offer",
+        "KEYWORDS": "News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721261085,
+        "UPDATED_ON": 1721261085,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497661,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137096,
+        "GUID": "https://dailyhodl.com/?p=295656",
+        "PUBLISHED_ON": 1721260812,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Analyst Says New All-Time High for dogwifhat (WIF) \u2018Coded by Law,\u2019 Predicts Rallies for Two Other Memecoins",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/07/17/analyst-says-new-all-time-high-for-dogwifhat-wif-coded-by-law-predicts-rallies-for-two-other-memecoins/",
+        "SOURCE_ID": 37,
+        "BODY": "A top crypto strategist believes that memecoin dogwifhat (WIF) is now poised to witness an increase of more than 350%. The post Analyst Says New All-Time High for dogwifhat (WIF) \u2018Coded by Law,\u2019 Predicts Rallies for Two Other Memecoins appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|Trading|dogwifhat|Floki|News|popcat|wif",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721260923,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 77,
+                "NAME": "WIF",
+                "CATEGORY": "WIF"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137130,
+        "GUID": "https://ambcrypto.com/?p=407536",
+        "PUBLISHED_ON": 1721260812,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "FTX and CFTC reach a $12.7B settlement: What happens now?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/ftx-and-cftc-reach-a-12-7b-settlement-what-happens-now/",
+        "SOURCE_ID": 32,
+        "BODY": "FTX has finally reached a settlement with CFTC. The bankrupt crypto firm will pay $12.7b to creditors.",
+        "KEYWORDS": "News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721260955,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497670,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31137053,
+        "GUID": "https://coinpedia.org/?p=328127",
+        "PUBLISHED_ON": 1721260800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Shiba Inu Skyrockets: Discover the Jaw-Dropping Gains and Hidden Opportunities in the Market Rebound!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/press-release/shib-skyrockets-discover-gains-hidden-opportunities-in-market-rebound/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Shiba Inu Skyrockets: Discover the Jaw-Dropping Gains and Hidden Opportunities in the Market Rebound! appeared first on Coinpedia Fintech News Shiba Inu (SHIB) experiences notable price recovery amidst a market upturn, with a focus on trading volume, resistance levels, and historical data. Bitcoin and Ethereum also make gains, alongside the rise of altcoins like Solana and Ripple. Pawfury (PAW) emerges as a new investment opportunity with high-yield prospects and attractive bonus incentives for early investors. \u2026",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1721260811,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497638,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    }
+]

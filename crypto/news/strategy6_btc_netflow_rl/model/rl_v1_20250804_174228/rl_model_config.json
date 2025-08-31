@@ -1,0 +1,22 @@
+{
+    "strategy_type": "rl_v1",
+    "training_timestamp": "2025-08-04 17:42:28",
+    "train_period_start": "2024-01-01",
+    "train_period_end": "2025-03-31",
+    "parameters": {
+        "initial_capital": 10000,
+        "lookback_window": 30,
+        "transaction_cost": 0.001,
+        "stop_loss_pct": 0.05,
+        "take_profit_pct": 0.1,
+        "gamma": 0.99,
+        "learning_rate": 0.0001,
+        "batch_size": 64,
+        "epsilon_decay": 0.995
+    },
+    "network_architecture": {
+        "state_size": 6,
+        "action_size": 3,
+        "hidden_size": 64
+    }
+}

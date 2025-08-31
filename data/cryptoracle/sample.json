@@ -1,0 +1,202 @@
+[
+    {
+        "token": "BTC",
+        "startTime": "2025-07-01 00:00:00",
+        "endTime": "2025-08-01 00:00:00",
+        "timeType": "1h",
+        "timePeriods": [
+            {
+            "data": [
+                {
+                "endpoint": "CO-A-01-01",
+                "value": "1"
+                },
+                {
+                "endpoint": "CO-A-01-02",
+                "value": "1.00000"
+                },
+                {
+                "endpoint": "CO-A-01-03",
+                "value": "4676"
+                },
+                {
+                "endpoint": "CO-A-01-04",
+                "value": "652"
+                },
+                {
+                "endpoint": "CO-A-01-05",
+                "value": "3548"
+                },
+                {
+                "endpoint": "CO-A-02-01",
+                "value": "0.77040"
+                },
+                {
+                "endpoint": "CO-A-02-02",
+                "value": "0.22940"
+                },
+                {
+                "endpoint": "CO-A-02-03",
+                "value": "0.54100"
+                },
+                {
+                "endpoint": "CO-A-02-04",
+                "value": "0.02869"
+                },
+                {
+                "endpoint": "CO-A-02-05",
+                "value": "0.56490"
+                }
+            ],
+            "startTime": "2025-07-31 23:00:00",
+            "endTime": "2025-08-01 00:00:00"
+            },
+            {
+            "data": [
+                {
+                "endpoint": "CO-A-01-01",
+                "value": "1"
+                },
+                {
+                "endpoint": "CO-A-01-02",
+                "value": "1.01522"
+                },
+                {
+                "endpoint": "CO-A-01-03",
+                "value": "9370"
+                },
+                {
+                "endpoint": "CO-A-01-04",
+                "value": "867"
+                },
+                {
+                "endpoint": "CO-A-01-05",
+                "value": "7668"
+                },
+                {
+                "endpoint": "CO-A-02-01",
+                "value": "0.77752"
+                },
+                {
+                "endpoint": "CO-A-02-02",
+                "value": "0.22230"
+                },
+                {
+                "endpoint": "CO-A-02-03",
+                "value": "0.55522"
+                },
+                {
+                "endpoint": "CO-A-02-04",
+                "value": "0.02610"
+                },
+                {
+                "endpoint": "CO-A-02-05",
+                "value": "0.56000"
+                }
+            ],
+            "startTime": "2025-07-31 22:00:00",
+            "endTime": "2025-07-31 23:00:00"
+            }
+        ]
+    },
+    {
+        "token": "ETH",
+        "startTime": "2025-06-01 00:00:00",
+        "endTime": "2025-07-01 00:00:00",
+        "timeType": "1h",
+        "timePeriods": [
+          {
+            "data": [
+              {
+                "endpoint": "CO-A-01-01",
+                "value": "8"
+              },
+              {
+                "endpoint": "CO-A-01-02",
+                "value": "1.00000"
+              },
+              {
+                "endpoint": "CO-A-01-03",
+                "value": "464"
+              },
+              {
+                "endpoint": "CO-A-01-04",
+                "value": "11"
+              },
+              {
+                "endpoint": "CO-A-01-05",
+                "value": "464"
+              },
+              {
+                "endpoint": "CO-A-02-01",
+                "value": "0.79719"
+              },
+              {
+                "endpoint": "CO-A-02-02",
+                "value": "0.20140"
+              },
+              {
+                "endpoint": "CO-A-02-03",
+                "value": "0.59579"
+              },
+              {
+                "endpoint": "CO-A-02-04",
+                "value": "0.05594"
+              },
+              {
+                "endpoint": "CO-A-02-05",
+                "value": "0.57870"
+              }
+            ],
+            "startTime": "2025-06-30 23:00:00",
+            "endTime": "2025-07-01 00:00:00"
+          },
+          {
+            "data": [
+              {
+                "endpoint": "CO-A-01-01",
+                "value": "8"
+              },
+              {
+                "endpoint": "CO-A-01-02",
+                "value": "1.00520"
+              },
+              {
+                "endpoint": "CO-A-01-03",
+                "value": "388"
+              },
+              {
+                "endpoint": "CO-A-01-04",
+                "value": "43"
+              },
+              {
+                "endpoint": "CO-A-01-05",
+                "value": "388"
+              },
+              {
+                "endpoint": "CO-A-02-01",
+                "value": "0.80999"
+              },
+              {
+                "endpoint": "CO-A-02-02",
+                "value": "0.18810"
+              },
+              {
+                "endpoint": "CO-A-02-03",
+                "value": "0.62189"
+              },
+              {
+                "endpoint": "CO-A-02-04",
+                "value": "0.01999"
+              },
+              {
+                "endpoint": "CO-A-02-05",
+                "value": "0.58440"
+              }
+            ],
+            "startTime": "2025-06-30 22:00:00",
+            "endTime": "2025-06-30 23:00:00"
+          }
+        ]
+    }
+]

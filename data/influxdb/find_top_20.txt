@@ -1,0 +1,27 @@
+
+=== 分析结果 ===
+总时间点数: 1096
+始终保持前20的token数量: 18
+始终保持前20的token: ['ADA', 'AVAX', 'BCH', 'BNB', 'BTC', 'DOGE', 'ETH', 'HYPE', 'LEO', 'LINK', 'SHIB', 'SOL
+', 'SUI', 'TRX', 'USDC', 'USDT', 'XLM', 'XRP']
+
+=== 最终结果 ===
+找到 18 个始终保持前20的token:
+  - ADA
+  - AVAX
+  - BCH
+  - BNB
+  - BTC
+  - DOGE
+  - ETH
+  - HYPE
+  - LEO
+  - LINK
+  - SHIB
+  - SOL
+  - SUI
+  - TRX
+  - USDC
+  - USDT
+  - XLM
+  - XRP

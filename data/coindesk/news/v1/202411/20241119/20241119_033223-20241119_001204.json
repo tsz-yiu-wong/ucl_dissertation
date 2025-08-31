@@ -1,0 +1,2168 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 36541974,
+        "GUID": "https://www.cryptopolitan.com/?p=614079",
+        "PUBLISHED_ON": 1731987143,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/36541974.jpeg",
+        "TITLE": "Flag Football Showdown Brings NFL Legends to Bitcoin MENA 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/flag-football-showdown-brings-nfl-legends-to-bitcoin-mena-2024/",
+        "SOURCE_ID": 43,
+        "BODY": "Abu Dhabi, UAE \u2013 November 14, 2024\u00a0\u2013\u00a0The highly anticipated Bitcoin MENA Conference will host a groundbreaking flag football event featuring some of the biggest names in American football to celebrate the convergence of sport, technology, and finance. The event will take place at the Al Nahyan Stadium, Abu Dhabi, uniting football fans, Bitcoin enthusiasts, and",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731987505,
+        "UPDATED_ON": 1731987506,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36541785,
+        "GUID": "https://cointelegraph.com/news/us-lawmakers-question-what-treasury-tornado-cash",
+        "PUBLISHED_ON": 1731987107,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "US lawmakers demand Treasury explain what it\u2019s doing about Tornado Cash",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/us-lawmakers-question-what-treasury-tornado-cash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Democratic members of Congress want answers from the Treasury on why Tornado Cash is still operating after being sanctioned.",
+        "KEYWORDS": "Tornado Cash|mixer|sanctions|Treasury|Congress|regulations",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731987264,
+        "UPDATED_ON": 1731998483,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36541720,
+        "GUID": "https://news.bitcoin.com/?p=685111&preview=true&preview_id=685111",
+        "PUBLISHED_ON": 1731987039,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/36541720.jpeg",
+        "TITLE": "Goldman Sachs Unveils Plan for Independent Digital Asset Platform to Reshape Markets",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/goldman-sachs-unveils-plan-for-independent-digital-asset-platform-to-reshape-markets/",
+        "SOURCE_ID": 14,
+        "BODY": "Goldman Sachs is planning to spin off its digital assets platform into an independent company, aiming to enable large financial firms to create, trade, and settle instruments via blockchain. Mathew McDermott, Goldman\u2019s global head of digital assets, revealed that the initiative is in early stages, with a spin-out goal set within 12 to 18 months,",
+        "KEYWORDS": "News Bytes|Goldman Sachs|News Bytes - 2",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731987111,
+        "UPDATED_ON": 1731987112,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36541726,
+        "GUID": "https://www.newsbtc.com/?p=653648",
+        "PUBLISHED_ON": 1731987013,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Is $135,000 Bitcoin\u2019s Current Ceiling? This Model Says So",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/bitcoin-news/135000-bitcoin-current-ceiling-model-says-so/",
+        "SOURCE_ID": 21,
+        "BODY": "The CryptoQuant founder has shared a model for Bitcoin that suggests the cryptocurrency\u2019s maximum price could lie around $135,000 right now. Bitcoin Model Established On Realized Cap Could Reveal Price Ceiling & Floor In a new post on X, CryptoQuant founder and CEO Ki Young Ju has discussed about a BTC pricing model that\u2019s based on the Realized Cap. The \u201cRealized Cap\u201d here refers to an on-chain valuation model for Bitcoin that assumes the \u2018real\u2019 value of any coin in circulation is the price at which it was last transacted on the blockchain. Related Reading: Dogecoin Price Down 7%, But Whales Continue To Buy For any token, its last transfer is likely to represent the last instance of it changing hands, so the price at its time could be considered as the token\u2019s current cost basis. As such, the Realized Cap is a sum of the cost basis of all coins on the network. Put another way, the Realized Cap measures the total amount of capital that the holders of the cryptocurrency as a whole have invested into it. A new metric can be derived from this indicator by dividing it by the total circulating supply, representing the cost basis for the average token or investor on the chain. This indicator is known as the Realized Price. In the context of the current topic, the Realized Price itself isn\u2019t of interest, but its two multipliers are: 3.9x and 0.75x. Below is the chart shared by Young Ju that shows the trend in these two multipliers of the Realized Price over the history of Bitcoin. In the graph, the CryptoQuant founder has marked the 3.9x multiplier of the Realized Price as BTC\u2019s \u201cceiling price.\u201d Similarly, the 0.75x multiplier represents the \u201cfloor price.\u201d An inspection of the trend in the indicator during the past cycles reveals why the analyst has chosen to do so. It turns out that the asset has generally topped at or slightly above the 3.9x multiplier, while it has reached bottoms at or slightly under the 0.75x multiplier. At present, the ceiling price for the asset is sitting at a value of around $135,741, while the floor price at $26,104. Bitcoin is much higher than the latter right now, but there is also an appreciable distance to the former. Related Reading: Bitcoin Retail Is Finally Back: These Metrics Point To An Explosion In Interest This means that at the current amount of capital invested into the cryptocurrency, it still has room for growth, at least going by the pattern observed throughout history. Naturally, the ceiling price isn\u2019t something that\u2019s certain to remain where it is now for the rest of the bull run, since any further fresh capital inflows into the asset would raise it. But for now, under $136,000 is looking like Bitcoin\u2019s upper limit. BTC Price The Bitcoin rally has hit a pause button recently as the coin\u2019s value is still trading around $90,000 right now. Featured image from Dall-E, CryptoQuant.com, chart from TradingView.com",
+        "KEYWORDS": "Bitcoin News|bitcoin|Bitcoin Ceiling|Bitcoin Model|bitcoin price|Bitcoin Realized Cap|btc|BTCUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731987113,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497955,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36541672,
+        "GUID": "https://en.coinotag.com/breakingnews/metaplanet-expands-bitcoin-holdings-with-124-11-btc-acquisition-worth-1-6-billion-yen/",
+        "PUBLISHED_ON": 1731987002,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36541672.jpeg",
+        "TITLE": "Metaplanet Expands Bitcoin Holdings with 124.11 BTC Acquisition Worth 1.6 Billion Yen",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/metaplanet-expands-bitcoin-holdings-with-124-11-btc-acquisition-worth-1-6-billion-yen/",
+        "SOURCE_ID": 77,
+        "BODY": "On November 19th, Metaplanet, a publicly traded Japanese firm, disclosed its strategic acquisition of 124.11 bitcoins for approximately 1.6 billion yen. This substantial purchase has increased the company\u2019s total holdings",
+        "KEYWORDS": "BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731987016,
+        "UPDATED_ON": 1731987016,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36541379,
+        "GUID": "https://en.coinotag.com/breakingnews/whale-moves-20000-eth-to-binance-63-4-million-withdrawal-sparks-market-interest/",
+        "PUBLISHED_ON": 1731986511,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "Whale Moves 20,000 ETH to Binance: $63.4 Million Withdrawal Sparks Market Interest",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/whale-moves-20000-eth-to-binance-63-4-million-withdrawal-sparks-market-interest/",
+        "SOURCE_ID": 77,
+        "BODY": "In a significant move within the cryptocurrency market, a notable whale, identified by the wallet address 0xbec, has executed a large-scale transaction involving 20,000 ETH from the platform Ether.fi to",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731986520,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 62,
+                "NAME": "ZRX",
+                "CATEGORY": "ZRX"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36540781,
+        "GUID": "https://www.newsbtc.com/?p=653802",
+        "PUBLISHED_ON": 1731985572,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+        "TITLE": "Bitcoin Price Gears Up for New ATH: Will Bulls Push Through?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/analysis/btc/bitcoin-price-gears-up-92k/",
+        "SOURCE_ID": 21,
+        "BODY": "Bitcoin price is consolidating gains near the $90,000 zone. BTC is showing positive signs and might soon aim for a fresh increase above $92,000. Bitcoin started a fresh increase above the $90,000 zone. The price is trading above $90,000 and the 100 hourly Simple moving average. There is a key bullish trend line forming with support at $89,600 on the hourly chart of the BTC/USD pair (data feed from Kraken). The pair could gain bullish momentum if it clears the $92,600 resistance zone. Bitcoin Price Aims Another ATH Bitcoin price started a short-term downside correction below the $90,000 level. BTC traded below the $88,000 level before it found support. A low was formed at $86,621 and the price is now recovering higher. There was a move above the $90,000 level. A high was formed at $92,607 and the price is now consolidating. It is trading near the 23.6% Fib retracement level of the upward move from the $86,621 swing low to the $92,607 high. Bitcoin price is now trading above $90,000 and the 100 hourly Simple moving average. There is also a key bullish trend line forming with support at $89,600 on the hourly chart of the BTC/USD pair. The trend line is close to the 50% Fib retracement level of the upward move from the $86,621 swing low to the $92,607 high. On the upside, the price could face resistance near the $92,000 level. The first key resistance is near the $92,500 level. A clear move above the $92,500 resistance might send the price higher. The next key resistance could be $93,200. A close above the $93,200 resistance might initiate more gains. In the stated case, the price could rise and test the $95,000 resistance level. Any more gains might send the price toward the $98,000 resistance level. Another Drop In BTC? If Bitcoin fails to rise above the $92,000 resistance zone, it could start a downside correction. Immediate support on the downside is near the $90,000 level. The first major support is near the $89,650 level. The next support is now near the $88,000 zone. Any more losses might send the price toward the $86,500 support in the near term. Technical indicators: Hourly MACD \u2013 The MACD is now losing pace in the bearish zone. Hourly RSI (Relative Strength Index) \u2013 The RSI for BTC/USD is now above the 50 level. Major Support Levels \u2013 $89,650, followed by $88,000. Major Resistance Levels \u2013 $92,000, and $92,500.",
+        "KEYWORDS": "BTC|bitcoin|bitcoin price|btcusd|BTCUSDT|xbtusd",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731985631,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497955,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36540734,
+        "GUID": "https://coinpedia.org/?p=381444",
+        "PUBLISHED_ON": 1731985491,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "SEC News : Brian Brooks Could Be the Next Chair Under Trump!",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/news/sec-news-brian-brooks-could-be-the-next-chair-under-trump/",
+        "SOURCE_ID": 53,
+        "BODY": "The post SEC News : Brian Brooks Could Be the Next Chair Under Trump! appeared first on Coinpedia Fintech News Could Brian Brooks be the next SEC Chair? Many seem to think so. A prediction platform lists him as a top contender, and social media is buzzing with support. Brooks, known for his pro-crypto stance, could bring fresh ideas to the SEC. But he\u2019s facing tough competition, including names like Hester Pierce and Dan Gallagher. \u2026",
+        "KEYWORDS": "News|SEC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731985534,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36556093,
+        "GUID": "https://cryptonews.com/?p=308621",
+        "PUBLISHED_ON": 1731985200,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/36556093.jpeg",
+        "TITLE": "South Korean City Says It Will Liquidate Tax Dodgers\u2019 Crypto",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/south-korean-city-says-it-will-liquidate-tax-dodgers-crypto/",
+        "SOURCE_ID": 52,
+        "BODY": "The South Korean city of Paju says it has warned 17 residents to pay their taxes or it will forcibly liquidate their crypto holdings. The post South Korean City Says It Will Liquidate Tax Dodgers\u2019 Crypto appeared first on Cryptonews .",
+        "KEYWORDS": "Blockchain News|News|South Korea|Tax",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1732009835,
+        "UPDATED_ON": 1732009835,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36556092,
+        "GUID": "https://cryptonews.com/?p=308831",
+        "PUBLISHED_ON": 1731985165,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/52/36556092.jpeg",
+        "TITLE": "RFK Jr. Says Most of His Wealth is Now in Bitcoin, What\u2019s Next for BTC?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cryptonews.com/news/rfk-jr-says-most-of-his-wealth-is-now-in-bitcoin-whats-next-for-btc/",
+        "SOURCE_ID": 52,
+        "BODY": "RFK Jr. invests 70% of his wealth in Bitcoin, calling it the \"currency of freedom.\" Discover what this bold move means for Bitcoin prices and key levels to watch. The post RFK Jr. Says Most of His Wealth is Now in Bitcoin, What\u2019s Next for BTC? appeared first on Cryptonews .",
+        "KEYWORDS": "Price Analysis|Bitcoin|Cryptocurrency",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1732009834,
+        "UPDATED_ON": 1732009834,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 52,
+            "SOURCE_KEY": "cryptonews",
+            "NAME": "cryptonews",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptonews.png",
+            "URL": "https://cryptonews.com/news/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1680604053
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36540368,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=24976",
+        "PUBLISHED_ON": 1731984900,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Israeli Trump Solana Memecoin to Explode 19,000% Ahead of Exchange Listing, As SHIB and Doge Lag",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/israeli-trump-solana-memecoin-to-explode-19000-ahead-of-exchange-listing-as-shib-and-doge-lag/",
+        "SOURCE_ID": 95,
+        "BODY": "Israeli Trump could turn early investors into multi-millionaires, like Shiba Inu (SHIB) and Dogecoin (DOGE) did. Israeli Trump (TRUMPIS), a new Solana memecoin that was launched today, is set to explode over 19,000% in price in the coming days. This is because TRUMPIS is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and drive its price up. Currently, Israeli Trump can only be purchased via Solana decentralized exchanges, like Jup.ag and Raydium.io, and early investors stand to",
+        "KEYWORDS": "Blockchain News|Crypto News Today|Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731984933,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497885,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36539422,
+        "GUID": "https://news.bitcoin.com/?p=685650&preview=true&preview_id=685650",
+        "PUBLISHED_ON": 1731983410,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/36539422.jpeg",
+        "TITLE": "Analysts\u2019 Bitcoin $200K Target Fuels Bullish Fire, Bears Brace for Impact",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/analysts-bitcoin-200k-target-fuels-bullish-fire-bears-brace-for-impact/",
+        "SOURCE_ID": 14,
+        "BODY": "Bitcoin\u2019s projected surge to $200,000 gains momentum as analysts cite pro-crypto policies, sovereign-led demand, and growing institutional adoption reshaping the market\u2019s future. As Analysts Reaffirm $200K, the Pressure Mounts on Bitcoin Bears Leading research and brokerage firm Bernstein reiterated in a client note Monday that bitcoin could reach $200,000 by 2025, maintaining its earlier prediction.",
+        "KEYWORDS": "Markets and Prices|Bitcoin|Bullish",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731983545,
+        "UPDATED_ON": 1731983546,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36539168,
+        "GUID": "https://coinpedia.org/?p=381433",
+        "PUBLISHED_ON": 1731983116,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Vitalik Buterin Critiques Ethereum\u2019s Roll-Up Strategy",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/crypto-live-news/vitalik-buterin-critiques-ethereums-roll-up-strategy/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Vitalik Buterin Critiques Ethereum\u2019s Roll-Up Strategy appeared first on Coinpedia Fintech News Vitalik Buterin has expressed concerns over the \u201cbased\u201d roll-up strategy in Ethereum\u2019s scaling roadmap, highlighting issues with combining security, scalability, and interoperability into a single model. Critics argue for a modular approach, like Cosmos\u2019 Inter-Blockchain Communication (IBC) protocol, which separates these concerns and promotes app chain independence. Buterin suggests Ethereum can benefit from similar strategies \u2026",
+        "KEYWORDS": "Crypto Live News|Ethereum",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731983127,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497855,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36539031,
+        "GUID": "https://decrypt.co/?p=292263",
+        "PUBLISHED_ON": 1731982768,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/36539031.jpeg",
+        "TITLE": "MicroStrategy Plans $1.75 Billion Convertible Notes Offering to Expand Bitcoin Holdings",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/292263/microstrategy-plans-1-75-billion-convertible-notes-offering-to-expand-bitcoin-holdings",
+        "SOURCE_ID": 44,
+        "BODY": "It follows MicroStrategy's Monday purchase of another $4.6 billion worth of Bitcoin, bringing its total holdings to 331,200 BTC.",
+        "KEYWORDS": "|Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731982918,
+        "UPDATED_ON": 1731982919,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36538800,
+        "GUID": "https://en.coinotag.com/breakingnews/krakens-interlocutory-appeal-rejected-by-judge-delaying-sec-case-resolution/",
+        "PUBLISHED_ON": 1731982490,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36538800.jpeg",
+        "TITLE": "Kraken\u2019s Interlocutory Appeal Rejected by Judge, Delaying SEC Case Resolution",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/krakens-interlocutory-appeal-rejected-by-judge-delaying-sec-case-resolution/",
+        "SOURCE_ID": 77,
+        "BODY": "According to a recent report from Coindesk, a California judge has dismissed Kraken\u2019s interlocutory appeal, highlighting the potential for delays in the ongoing case with the U.S. Securities and Exchange",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731982535,
+        "UPDATED_ON": 1731982535,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36538416,
+        "GUID": "https://en.coinotag.com/breakingnews/cosmos-health-to-enhance-treasury-with-bitcoin-and-ethereum-for-financial-diversification/",
+        "PUBLISHED_ON": 1731981946,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36538416.jpeg",
+        "TITLE": "Cosmos Health to Enhance Treasury with Bitcoin and Ethereum for Financial Diversification",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/cosmos-health-to-enhance-treasury-with-bitcoin-and-ethereum-for-financial-diversification/",
+        "SOURCE_ID": 77,
+        "BODY": "On November 19th, COINOTAG reported that Cosmos Health (NASDAQ: COSM), a prominent player in the healthcare sector, has announced its intention to incorporate Bitcoin and Ethereum into its treasury reserve",
+        "KEYWORDS": "BTC|ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731981965,
+        "UPDATED_ON": 1731981966,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36538251,
+        "GUID": "https://www.newsbtc.com/?p=653663",
+        "PUBLISHED_ON": 1731981659,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/36538251.jpeg",
+        "TITLE": "Dogecoin Large Transactions Surge 41% With 35% Uptick In Daily Addresses, Will Price Follow?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/dogecoin/dogecoin-large-transactions/",
+        "SOURCE_ID": 21,
+        "BODY": "Dogecoin has seen a significant uptick in activity over the past few hours as its price begins to rebound following a correction over the weekend. Over the last 24 hours, there has been a notable increase in the number of large DOGE transactions being moved across Dogecoin wallets. These large Dogecoin transactions, typically involving amounts greater than $100,000, are often regarded as an important indicator of a whale or institutional involvement in the market. Although the Dogecoin large transactions could as much be selloffs as they were accumulations, the sheer surge in activity shows a positive trend for the meme coin. Dogecoin Large Transaction Activity Intensifies The recent Dogecoin rally appears to be losing steam following an impressive surge that pushed its price above $0.42 for the first time since the 2021 bull market. A seeming profit-taking trend among traders that rode through the price rally has led to a pullback, bringing the Dogecoin price back below the $0.40 threshold. At the time of writing, the Dogecoin price is currently trading below $0.40, having corrected to a $0.346 low in the past 24 hours. Related Reading: XRP Price Rockets Past $1: On-Chain Data Unveils Key Holder Cohort Behind Breakout The correction has brought about the idea that maybe the Dogecoin price has finally expanded its sentiment among crypto investors. However, on-chain data suggests this might not be the case. Despite the price correction, the Dogecoin blockchain continued to witness a surge in activity. According to data from analytics platform IntoTheBlock, Dogecoin recorded $23.35 billion in Dogecoin\u2019s large transaction volume over the past 24 hours, representing a notable 41.12% increase compared to the previous day. In addition, the blockchain registered 157,190 active addresses during the same period, marking a 34.91% rise. What Does This Mean For DOGE Price? These metrics highlight sustained interest in Dogecoin, even amid its price correction. The sharp increase in Dogecoin\u2019s large transaction volume and active addresses suggests that traders, particularly large holders, remain engaged with the meme coin. Related Reading: Bitcoin Golden Multiplier Ratio: Analyst Says The Party Is Just Getting Started This renewed interest appears to have translated into increased buying pressure, as evidenced by a concurrent price uptick in the past 24 hours. DOGE has risen by approximately 4% during the past 24 hours and is now up 7.4% from its weekend low. Adding to the bullish sentiment, crypto analyst Captain Faibik has pointed out that the Dogecoin price is on the verge of breaking above the upper trendline of a falling wedge pattern. This falling wedge formation has been developing since DOGE\u2019s price peaked at a three-year high of $0.4265 on November 14 and began consolidating. Based on this technical analysis, Captain Faibik predicts that a breakout from the wedge could trigger another rally, pushing Dogecoin\u2019s price up by 25% to reach $0.47 At the time of writing, the Dogecoin price is trading at $0.38. Featured image created with Dall.E, chart from Tradingview.com",
+        "KEYWORDS": "Dogecoin|analyst|crypto|crypto analyst|crypto news|doge|DOGE news|Doge price|Dogecoin news|dogecoin price|dogeusd|dogeusdt",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731981735,
+        "UPDATED_ON": 1731981735,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497955,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 182,
+                "NAME": "BTG",
+                "CATEGORY": "BTG"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36538176,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=24977",
+        "PUBLISHED_ON": 1731981436,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "Elon Loves Doge (ELODOGE) Solana Memecoin Will Explode 14,000% Before Exchange Listings, While Shiba Inu and Dogecoin Lag",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/elon-loves-doge-elodoge-solana-memecoin-will-explode-14000-before-exchange-listings-while-shiba-inu-and-dogecoin-lag/",
+        "SOURCE_ID": 95,
+        "BODY": "Elon Loves Doge could turn early investors into multi-millionaires, like Shiba Inu (SHIB) and Dogecoin (DOGE) did. Elon Loves Doge (ELODOGE), a new Solana memecoin that was launched today, is set to explode over 14,000% in price in the coming days. This is because ELODOGE is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and drive its price up. Currently, Elon Loves Doge can only be purchased via Solana decentralized exchanges, like Jup.ag and Raydium.io, and early",
+        "KEYWORDS": "Blockchain News|Crypto News Today|Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731981564,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497885,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537550,
+        "GUID": "https://en.coinotag.com/breakingnews/michael-saylor-bitcoins-strategic-reserve-could-surpass-16-trillion-revolutionizing-institutional-adoption/",
+        "PUBLISHED_ON": 1731980571,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36537550.jpeg",
+        "TITLE": "Michael Saylor: Bitcoin\u2019s Strategic Reserve Could Surpass $16 Trillion, Revolutionizing Institutional Adoption",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/michael-saylor-bitcoins-strategic-reserve-could-surpass-16-trillion-revolutionizing-institutional-adoption/",
+        "SOURCE_ID": 77,
+        "BODY": "At the recent Cantor Crypto Conference in Miami, Michael Saylor articulated his perspective on Bitcoin, emphasizing its unique position as an asset devoid of counterparty risk. With an impressive base",
+        "KEYWORDS": "BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980617,
+        "UPDATED_ON": 1731980618,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537502,
+        "GUID": "https://decrypt.co/?p=292208",
+        "PUBLISHED_ON": 1731980458,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/36537502.jpeg",
+        "TITLE": "Bitcoin and Ethereum ETFs Add Billions, Breaking Record for Crypto Products",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/292208/bitcoin-ethereum-etfs-add-billions",
+        "SOURCE_ID": 44,
+        "BODY": "Investors pumped another $2.2 billion into crypto funds last week, led by Bitcoin and Ethereum ETFs in the U.S.",
+        "KEYWORDS": "||Markets",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980580,
+        "UPDATED_ON": 1731981965,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497857,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537408,
+        "GUID": "https://en.coinotag.com/bakkt-shares-surge-amid-reports-of-trumps-company-pursuing-acquisition-deal/",
+        "PUBLISHED_ON": 1731980366,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36537408.jpeg",
+        "TITLE": "Bakkt Shares Surge Amid Reports of Trump\u2019s Company Pursuing Acquisition Deal",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/bakkt-shares-surge-amid-reports-of-trumps-company-pursuing-acquisition-deal/",
+        "SOURCE_ID": 77,
+        "BODY": "Bakkt\u2019s recent surge follows reports of a potential acquisition by Donald Trump\u2019s company, raising eyebrows across the cryptocurrency landscape. As the crypto market reacts vigorously, this news not only amplifies",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980405,
+        "UPDATED_ON": 1731980406,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537268,
+        "GUID": "https://cointelegraph.com/news/crypto-firm-bakkt-shares-surge-report-trump-media",
+        "PUBLISHED_ON": 1731980041,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Bakkt shares surge 162% after report suggests Trump Media is buying it",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/crypto-firm-bakkt-shares-surge-report-trump-media?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Shares in crypto exchange Bakkt jumped on Nov. 18 after a report that Donald Trump\u2019s company is in advanced stages of a deal to buy the struggling business.",
+        "KEYWORDS": "bakkt|crypto|trump|shares|djt|tmtg|trump media|bitcoin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980256,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537157,
+        "GUID": "https://en.coinotag.com/breakingnews/ethereum-whale-faces-1-22-million-loss-after-liquidating-position-at-3181/",
+        "PUBLISHED_ON": 1731980035,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36537157.jpeg",
+        "TITLE": "Ethereum Whale Faces $1.22 Million Loss After Liquidating Position at $3181",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/ethereum-whale-faces-1-22-million-loss-after-liquidating-position-at-3181/",
+        "SOURCE_ID": 77,
+        "BODY": "Ethereum has been experiencing notable volatility, highlighted by recent actions from a prominent whale in the market. According to Ashes Monitor, this Ethereum whale made an entry at a price",
+        "KEYWORDS": "ETH",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980052,
+        "UPDATED_ON": 1731980052,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537128,
+        "GUID": "https://en.coin-turk.com/?p=174176",
+        "PUBLISHED_ON": 1731979891,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/36537128.jpeg",
+        "TITLE": "Goldman Sachs Plans to Establish a New Company Using Blockchain Technology",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/goldman-sachs-plans-to-establish-a-new-company-using-blockchain-technology/",
+        "SOURCE_ID": 79,
+        "BODY": "Goldman Sachs aims to launch a new blockchain-based company. The initiative will enhance trading and investment services for financial institutions. Continue Reading: Goldman Sachs Plans to Establish a New Company Using Blockchain Technology The post Goldman Sachs Plans to Establish a New Company Using Blockchain Technology appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Blockchain News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731979974,
+        "UPDATED_ON": 1731979974,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36537311,
+        "GUID": "https://thecoinrise.com/binance-expands-usdc-trading-pairs-and-kaspa-records-strong-market-gains-a-new-crypto-presale-gains-traction-with-over-2700-holders-on-board/",
+        "PUBLISHED_ON": 1731979800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/36537311.jpeg",
+        "TITLE": "Binance Expands USDC Trading Pairs and Kaspa Records Strong Market Gains \u2013 A New Crypto Presale Gains Traction with Over 2700+ Holders on Board",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/binance-expands-usdc-trading-pairs-and-kaspa-records-strong-market-gains-a-new-crypto-presale-gains-traction-with-over-2700-holders-on-board/",
+        "SOURCE_ID": 60,
+        "BODY": "Binance Expands USDC Trading Pairs and Kaspa Records Strong Market Gains - A New Crypto Presale Gains Traction with Over 2700+ Holders on Board The post Binance Expands USDC Trading Pairs and Kaspa Records Strong Market Gains \u2013 A New Crypto Presale Gains Traction with Over 2700+ Holders on Board appeared first on TheCoinrise.com .",
+        "KEYWORDS": "Token Presale and ICO Insights|Qubetics",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731980280,
+        "UPDATED_ON": 1732143537,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497874,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 100,
+                "NAME": "USDC",
+                "CATEGORY": "USDC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36536581,
+        "GUID": "https://en.coinotag.com/breakingnews/binances-cz-hails-michael-saylors-vision-on-bitcoin-as-nations-prepare-to-build-strategic-reserves/",
+        "PUBLISHED_ON": 1731979068,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36536581.jpeg",
+        "TITLE": "Binance\u2019s CZ Hails Michael Saylor\u2019s Vision on Bitcoin as Nations Prepare to Build Strategic Reserves",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/binances-cz-hails-michael-saylors-vision-on-bitcoin-as-nations-prepare-to-build-strategic-reserves/",
+        "SOURCE_ID": 77,
+        "BODY": "On November 19, COINOTAG News reported that Binance CEO CZ lauded the impactful address delivered by Michael Saylor, founder of MicroStrategy. CZ remarked on the clarity and significance of Saylor\u2019s",
+        "KEYWORDS": "BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731979140,
+        "UPDATED_ON": 1731979140,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535923,
+        "GUID": "https://en.coin-turk.com/?p=174173",
+        "PUBLISHED_ON": 1731978089,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/36535923.jpeg",
+        "TITLE": "Tyler Winklevoss Questions Gary Gensler\u2019s Integrity",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/tyler-winklevoss-questions-gary-genslers-integrity/",
+        "SOURCE_ID": 79,
+        "BODY": "Tyler Winklevoss criticizes Gary Gensler's moral character and leadership at the SEC. Winklevoss calls for a boycott of organizations working with Gensler post-tenure. Continue Reading: Tyler Winklevoss Questions Gary Gensler\u2019s Integrity The post Tyler Winklevoss Questions Gary Gensler\u2019s Integrity appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Cryptocurrency Law",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731978160,
+        "UPDATED_ON": 1731978161,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535884,
+        "GUID": "https://ambcrypto.com/?p=443813",
+        "PUBLISHED_ON": 1731978043,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Mantra crypto soars 65% in 24 hours: Exploring key re-entry levels",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/mantra-crypto-soars-65-in-24-hours-exploring-key-re-entry-levels/",
+        "SOURCE_ID": 32,
+        "BODY": "OM whales' long positions remained unchanged despite the massive triple-digit gains hit last week.",
+        "KEYWORDS": "Altcoin|Analysis|HideCryptopanic|News|News 1|No Homepage|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731978073,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497887,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 169,
+                "NAME": "OM",
+                "CATEGORY": "OM"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535500,
+        "GUID": "https://en.coinotag.com/genius-group-aims-to-guide-firms-on-bitcoin-treasury-strategies-through-upcoming-podcast/",
+        "PUBLISHED_ON": 1731977444,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36535500.jpeg",
+        "TITLE": "Genius Group Aims to Guide Firms on Bitcoin Treasury Strategies Through Upcoming Podcast",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/genius-group-aims-to-guide-firms-on-bitcoin-treasury-strategies-through-upcoming-podcast/",
+        "SOURCE_ID": 77,
+        "BODY": "Artificial intelligence firm Genius Group is making headlines as it plans to convert a significant portion of its treasury into Bitcoin, paving the way for others. With a purchase of",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731977517,
+        "UPDATED_ON": 1731977518,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535198,
+        "GUID": "https://cointelegraph.com/news/genius-group-stocks-up-treasury-with-110-bitcoin-for-10-million",
+        "PUBLISHED_ON": 1731976989,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Genius Group kicks off Bitcoin treasury play with $10M in BTC",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/genius-group-stocks-up-treasury-with-110-bitcoin-for-10-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Genius Group has plans for a podcast to help other firms considering Bitcoin as a treasury reserve asset after it found there were no clear guidelines for the process.",
+        "KEYWORDS": "Genius Group Limited|Bitcoin treasury reserves|Bitcoin purchase|Bitcoin corporate adoption|MicroStrategy Bitcoin plan|Bitcoin business strategy|Cryptocurrency in corporate reserves.",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731977090,
+        "UPDATED_ON": 1732000877,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535196,
+        "GUID": "https://en.coinotag.com/bit-minings-bribery-scheme-raises-questions-about-future-viability-amid-10-million-fines-and-regulatory-scrutiny/",
+        "PUBLISHED_ON": 1731976960,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/36535196.jpeg",
+        "TITLE": "BIT Mining\u2019s Bribery Scheme Raises Questions About Future Viability Amid $10 Million Fines and Regulatory Scrutiny",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/bit-minings-bribery-scheme-raises-questions-about-future-viability-amid-10-million-fines-and-regulatory-scrutiny/",
+        "SOURCE_ID": 77,
+        "BODY": "BIT Mining, a prominent player in the Bitcoin mining sector, has come under legal scrutiny after admitting to a bribery scheme involving Japanese officials. The firm\u2019s actions, which took place",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731977028,
+        "UPDATED_ON": 1731977029,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36535058,
+        "GUID": "https://cointelegraph.com/news/bit-mining-10-million-fine-bribing-japanese-officials",
+        "PUBLISHED_ON": 1731976811,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "BIT Mining to pay $10M fine for bribing Japanese politicians in former life",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/bit-mining-10-million-fine-bribing-japanese-officials?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "BIT Mining, previously known as online sports casino 500.com, paid about $2.5 million worth of bribes to Japanese officials between 2017 and 2019.",
+        "KEYWORDS": "BIT Mining|500.com|Department of Justice|Civil Penalty|Criminal Fine|Bribe|Japan|Zhengming Pan",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731976882,
+        "UPDATED_ON": 1732002033,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 39,
+                "NAME": "MINING",
+                "CATEGORY": "MINING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36534778,
+        "GUID": "https://en.coin-turk.com/?p=174170",
+        "PUBLISHED_ON": 1731976290,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/36534778.jpeg",
+        "TITLE": "Binance Futures Launches Trading Contracts for Comedian and Akash Network",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/binance-futures-launches-trading-contracts-for-comedian-and-akash-network/",
+        "SOURCE_ID": 79,
+        "BODY": "Binance Futures launched trading contracts for Comedian and Akash Network. Both assets experienced significant price increases following the listing. Continue Reading: Binance Futures Launches Trading Contracts for Comedian and Akash Network The post Binance Futures Launches Trading Contracts for Comedian and Akash Network appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Altcoin News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731976392,
+        "UPDATED_ON": 1731976392,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497888,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 146,
+                "NAME": "AKT",
+                "CATEGORY": "AKT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36534711,
+        "GUID": "https://news.bitcoin.com/?p=685647&preview=true&preview_id=685647",
+        "PUBLISHED_ON": 1731976245,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/36534711.jpeg",
+        "TITLE": "Coinbase CEO Advocates Ending Individual Income Tax Entirely, Shifting Burden to Businesses",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/coinbase-ceo-advocates-ending-individual-income-tax-entirely-shifting-burden-to-businesses/",
+        "SOURCE_ID": 14,
+        "BODY": "Coinbase CEO Brian Armstrong wants to scrap income taxes entirely, dumping the 150,000-page tax code and shifting the chaos to businesses. Coinbase\u2019s CEO Challenges America\u2019s Tax Code Chaos With Controversial Idea Brian Armstrong, CEO of cryptocurrency exchange Coinbase (Nasdaq: COIN), has proposed a sweeping change to the U.S. tax system, calling for the elimination of",
+        "KEYWORDS": "Taxes|Coinbase|Tax",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731976352,
+        "UPDATED_ON": 1731976353,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36534498,
+        "GUID": "https://en.coinotag.com/xrp-shows-bullish-potential-with-target-of-2-as-investors-watch-resistance-breakouts/",
+        "PUBLISHED_ON": 1731975966,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+        "TITLE": "XRP Shows Bullish Potential with Target of $2 as Investors Watch Resistance Breakouts",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/xrp-shows-bullish-potential-with-target-of-2-as-investors-watch-resistance-breakouts/",
+        "SOURCE_ID": 77,
+        "BODY": "XRP has recently surged past significant resistance levels, hinting at a continued upward trajectory as it approaches the $2 mark. The cryptocurrency broke through crucial thresholds, including $1.20, driven by",
+        "KEYWORDS": "Analysis|Ethereum|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731975970,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 36533971,
+        "GUID": "https://seekingalpha.com/article/4738509-with-bitcoin-topping-90000-beware-crypto-copycats-like-dogecoin-and-microstrategy?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "PUBLISHED_ON": 1731975124,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/50/36533971.jpeg",
+        "TITLE": "With Bitcoin Topping $90,000, Beware Of Crypto Copycats Like Dogecoin And MicroStrategy",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://seekingalpha.com/article/4738509-with-bitcoin-topping-90000-beware-crypto-copycats-like-dogecoin-and-microstrategy?utm_source=cryptocompare.com&utm_medium=referral&feed_item_type=article",
+        "SOURCE_ID": 50,
+        "BODY": "Summary Bitcoin's value proposition is as strong as ever, but beware of middlemen and copycat investments like Dogecoin and MicroStrategy. Bitcoin's price surge is driven by reduced supply, increased demand, plus potential government adoption, giving it continued long-term upside. Dogecoin's recent rise is speculative and driven by memes and internet buzz about Elon Musk, but its fundamentals don't match Bitcoin's for stability and value. MicroStrategy's stock is overvalued due to irrational investor behavior\u2013it's far wiser to invest directly in Bitcoin through ETFs like IBIT. A friend of mine put some Bitcoin ( BTC-USD ) on a hard drive sometime in the 2010s. He soon forgot the password, but Bitcoin skyrocketed in price, turning a few-thousand-dollar hobby investment into lost treasure. He called me late last week with ecstatic news\u2013the long-lost password came to him in a dream. Suddenly, he had found the keys to $200,000 in lost crypto. These crazy ups and downs are hardly unique to the crypto world. This same friend (and others) took heavy losses to fraud at FTX and Celsius. Another happily traded his crypto for a house. Some acquaintances got money and blew it all in Miami at E11EVEN, Club Space, and rented yachts. Other crypto people who I've met had stories that simply didn't add up, and I figured that they'd someday be minor characters in government indictments (later, they were, though I would have no idea how deeply the webs would be tangled). Bitcoin was intended for people who wanted to store value outside the traditional banking system, but the first thing the crypto world did after it started to gain popularity was essentially make an unregulated banking-type system. That broke rule #1, and many of the shady people marketing crypto immediately started doing what they do. But it wasn't Bitcoin's fault. Bitcoin is not the same thing as the crypto world. If the premise of Bitcoin is that inflation is a tax on savings and that government banking systems are simply designed to make the rich richer, then Bitcoin has a ton of value. The only thing standing in between that value and you are the middlemen. You can see on the graph below how Bitcoin has gone parabolic over the past few years. But not if you invested it with Sam Bankman-Fried. Bitcoin has been my best investment, and I've been able to realize it because I believe in BTC's future, but I'm healthily skeptical of middlemen and was willing to quickly pull money away from trouble. I think that there's a lot to believe in with Bitcoin, but I'm seeing a couple of potential traps with how people are currently investing their money. More on these later. Data by YCharts Why Is Bitcoin Up? I would argue that Bitcoin is up mainly because it's delivering on its original value proposition. BTC is doing exactly what it was designed to do, with its inflation now well under the rate of the US dollar and other major currencies. Even gold has some inflation caused by new supply being mined out of the earth, and Bitcoin's new supply is now below gold's historical inflation of 1-2% annually as well. With Trump winning the US presidential election and key proponents of crypto in positions of power, it's not inconceivable that the US Treasury could start to own some Bitcoin as well (for example, they've talked about holding the Bitcoin they seize from criminals rather than selling it). Another idea could be for the government to mine Bitcoin with excess solar or hydroelectric electricity that would otherwise be wasted. It sounds kind of crazy, but the US government has about $350 billion in gold at Fort Knox, so there is some precedent. I don't know to what extent this will happen, but investors are certainly excited about a crypto-friendly administration coming in. El Salvador president Nayib Bukele was mocked by the media for investing some of his country's money in Bitcoin, but he's sitting on a healthy profit now. Supply is down this year, demand is up, and the price of BTC is following. The supply side is pretty easy to figure out\u2013Bitcoin had a halving event earlier this year that reduced inflation by 1/2 to roughly 0.8% per year . On the demand side, Bitcoin ETFs being approved earlier this year led to increased adoption and acceptance of Bitcoin as an asset class. And now, you have increased interest from sovereign buyers amid the US government discussions and El Salvador's continued buying. In economics, there's a saying that the cure for high prices is high prices. For example, when the price of silver shoots up, people see the ads on TV and dig through their houses to find their old silverware, jewelry, etc., and sell it back into the market. And when the price of gold or silver rises, there's more incentive to mine. There's no way to increase Bitcoin mining, so the question for Bitcoin here is, will a higher price incentivize existing holders to sell? Higher prices always incentivize some people to sell\u2013I wrote above that a friend bought a house and some acquaintances blew their crypto riches. But higher prices can also cause some FOMO. I think it's impossible to make highly accurate predictions on short-term price movement, but Bitcoin and other assets tend to have momentum, meaning that they tend to keep going up when they're rising and vice versa. Dollar-cost averaging on the way in and out is my best recommendation for investors looking to move in or out of crypto. Bitcoin Copycat #1: Dogecoin There is only one Bitcoin. However, there are something like 20,000 cryptocurrencies in existence. Some of them are redundant, some of them are scams, and well over 99% of them are useless. Dogecoin ( DOGE-USD ) is kind of a unique case as it was originally created as a joke but immediately got flooded with buyers. Dogecoin is surging again because of its proximity to Tesla ( TSLA ) founder Elon Musk. Musk likes jokes and frequently has tweeted about Dogecoin. Most recently, Elon Musk and Vivek Ramaswamy were appointed by Donald Trump to the newly created Department of Government Efficiency, to which someone cleverly attached the backronym of DOGE. When people found out about this, the internet went wild, and a new speculative frenzy in DOGE began. Dogecoin has more than doubled in price in the last 3 weeks, and you can buy it with the click of a couple of buttons on Robinhood ( HOOD ). If you think it's funny, and you want to put some money into it, feel free. But the last time people piled into DOGE was in 2021 before Elon went on Saturday Night Live, and as usual, retail investor interest peaked near the top. I wrote a piece on Dogecoin at the time that surprisingly became one of my most-read articles on Seeking Alpha. In the piece, I demonstrated that the biggest winners in most speculative bubbles are stock brokerages and the IRS , while market participants are playing a negative-sum game on an after-tax basis. Dogecoin never quite hit $1 like the TikTok prophets said it would, but hope springs eternal this time around. I assume most of the early holders cashed out\u2013I mean, why wouldn't you trade a bunch of Dogecoin for a house if you could? Dogecoin's fundamentals don't match up with Bitcoin. The rate of inflation in Doge is currently around 3.5%, which is significantly higher than Bitcoin's rate of less than 1%. Moreover, transaction costs are significantly higher for DOGE than for Bitcoin, which can be easily traded with the iShares Bitcoin Trust ETF ( IBIT ). Trade DOGE for your entertainment, and if it brings you joy, then feel free. But even though Robinhood puts them side by side, Dogecoin is not in the same ballpark as Bitcoin. Buy Bitcoin if you want to buy crypto and simply ignore the frenzy in Doge. Bitcoin Copycat #2: MicroStrategy MicroStrategy Incorporated ( MSTR ) is probably the clearest current example of a Bitcoin copycat. For those of you who don't know, MicroStrategy is a software company that went public during the dot-com boom in 1998. MicroStrategy gained fame for skyrocketing during the dot-com boom and later gained infamy for crashing after being forced to massively restate its previous years' earnings in 2000. Unlike many dot-com businesses, MicroStrategy managed to stay in business, and in the 2010s the company was turning modest profits . The business started to sour later in the decade, and the company took the unusual step of investing its corporate reserves into Bitcoin in 2020. The timing was great, and Bitcoin started to ramp up later in 2020 into 2021, and MSTR ended up buying a lot more BTC after. While it's unusual, there's nothing necessarily wrong with investing corporate money in Bitcoin. MicroStrategy even borrowed money to buy more crypto, and while this is pretty risky, I've seen much crazier things for small companies to do to try to bail out their business. However, over time, MSTR has become somewhat of a crypto closed-end fund of sorts, with their Bitcoin pile hitting an estimated $26 billion. However, if you look at MicroStrategy's market cap, it's ballooned to nearly $75 billion. Their core business loses money, and they're essentially a Bitcoin hedge fund at this point, though they market themselves as an AI business. Investors buying this are betting on financial alchemy. You can't turn lead into gold, and simply buying Bitcoin shouldn't increase your company's market cap by multiples of the amount of Bitcoin you amass. MicroStrategy founder Michael Saylor and his lieutenants are not dumb\u2013far from it. However, I believe their interests are not aligned with the retail investors who are piling into MSTR, and the transfer of wealth is going to flow from the retail investors to the company over time. We're talking about potentially seeing a $40+ billion wealth transfer that could happen here in the next 12-24 months from retail investors in MSTR and MSTR itself. Financial markets create these sorts of products because there's money to be made. Heck, in South Korea they're even planning a triple leveraged Berkshire Hathaway fund . You have to know how to do some serious due diligence to invest in this sort of stuff, though. Data by YCharts Here you can see that while Bitcoin is up 146% over the last year, MSTR is up 600%. That's not rational, considering MSTR's only real moneymaker is investing in Bitcoin. On a back-of-the-envelope calculation, for every dollar you put into MSTR, you're getting less than 35 cents in NAV. Put another way, the fair value of MSTR is roughly $127 per share. The underlying value of MSTR has risen as investors pile money into the stock and the company issues shares on the open market at crazy high prices. Eventually, these two numbers will converge. However, it's not likely to be favorable for retail investors in MSTR. You can buy IBIT and get 100 cents of Bitcoin for each dollar you invest, and fees of somewhere in the neighborhood of 0.15% annually. Or you can buy MSTR and get less than 35 cents of value for each dollar you buy. This is a bubble that is all but guaranteed to burst. Bitcoin is going to outperform MSTR, and that's why MSTR is selling its stock to the public and buying Bitcoin with it. It's genius for them, but not so much for everyone piling in. The Grayscale Bitcoin Trust (GBTC) illustrates how these types of market inefficiencies can work. Data by YCharts At first, GBTC traded for huge premiums to NAV. There was a game here. Institutional investors could buy GBTC at fair market value, hold for 6 months, and then sell to the public for 1.5 to 2x the value of the actual Bitcoin because there was so much demand. When people started to figure out that they were buying into a closed-end fund with high fees and no way out, the fund traded for a discount. That's when I started buying, knowing that they intended to convert the fund to an ETF to unlock the frozen value. A legal battle with the SEC ensued, but Grayscale won in the end, and it ended up being a great trade and outperforming Bitcoin itself. The discount eventually equalized. Today, MSTR trades for a higher premium to NAV than GBTC ever did, and most of the premium has appeared in a matter of weeks. Moreover, the company is actively unloading as much as $21 billion in stock at a premium to try to capture as much of this spread as possible. If you own MSTR, you should run, not walk to the exit. Simply sell and move your money into IBIT, and you avoid this whole accident waiting to happen. Bottom Line While I continue to be a long-term believer in Bitcoin, glaring market inefficiencies in copycat products underscore just how much misinformation and craziness there is in the crypto market. If you want to buy Bitcoin, I recommend dollar-cost averaging into IBIT and avoiding the swamp of crazy crypto products and funds out there.",
+        "KEYWORDS": "GBTC|HOOD|IBIT|MSTR|BTC-USD|DOGE-USD",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1731975204,
+        "UPDATED_ON": 1732292360,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 50,
+            "SOURCE_KEY": "seekingalpha",
+            "NAME": "Seeking Alpha",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/seekingalpha.png",
+            "URL": "https://seekingalpha.com/feeds/cryptocompare/cryptos",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497883,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673257636
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    }
+]

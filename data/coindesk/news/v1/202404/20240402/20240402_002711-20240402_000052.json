@@ -1,0 +1,362 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 25102029,
+        "GUID": "https://en.coin-turk.com/?p=140447",
+        "PUBLISHED_ON": 1712017631,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/25102029.jpeg",
+        "TITLE": "Spot Bitcoin ETF Data Influences Market Dynamics",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/spot-bitcoin-etf-data-influences-market-dynamics/",
+        "SOURCE_ID": 79,
+        "BODY": "Spot Bitcoin ETFs now impact Bitcoin price performance. Recent fluctuations in BTC price were triggered by ETF data. Continue Reading: Spot Bitcoin ETF Data Influences Market Dynamics",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712017684,
+        "UPDATED_ON": 1712017689,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25102028,
+        "GUID": "https://en.coin-turk.com/?p=140444",
+        "PUBLISHED_ON": 1712017627,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/25102028.jpeg",
+        "TITLE": "Spot Bitcoin ETF Data and Its Impact on Market Dynamics",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/spot-bitcoin-etf-data-and-its-impact-on-market-dynamics/",
+        "SOURCE_ID": 79,
+        "BODY": "Spot Bitcoin ETFs now influence Bitcoin price performance. Recent ETF data suggests significant impact on BTC price fluctuations. Continue Reading: Spot Bitcoin ETF Data and Its Impact on Market Dynamics",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712017684,
+        "UPDATED_ON": 1712017686,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25101876,
+        "GUID": "https://decrypt.co/?p=224381",
+        "PUBLISHED_ON": 1712017262,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/25101876.jpeg",
+        "TITLE": "Blizzard's \u2018World of Warcraft\u2019 Head Says Online Game Isn\u2019t Using Generative AI",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/224381/no-ai-in-world-of-warcraft-but-blizzard-uses-it-for-grungy-work",
+        "SOURCE_ID": 44,
+        "BODY": "Blizzard leverages AI for tedious tasks, enhancing game creativity, but asserts the technology is not used in its flagship MMO.",
+        "KEYWORDS": "Gaming",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712017320,
+        "UPDATED_ON": 1712017326,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497640,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 49,
+                "NAME": "TECHNOLOGY",
+                "CATEGORY": "TECHNOLOGY"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25101466,
+        "GUID": "https://en.coin-turk.com/?p=140441",
+        "PUBLISHED_ON": 1712016441,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/25101466.jpeg",
+        "TITLE": "Bitcoin Cash (BCH) Faces a Potential Sell-Off After Recent Gains",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/bitcoin-cash-bch-faces-a-potential-sell-off-after-recent-gains/",
+        "SOURCE_ID": 79,
+        "BODY": "Parabolic rallies have brought joy to investors after a bear market. Is it time to sell Bitcoin Cash (BCH) as losses continue? Continue Reading: Bitcoin Cash (BCH) Faces a Potential Sell-Off After Recent Gains",
+        "KEYWORDS": "Bitcoin Cash (BCH)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712016491,
+        "UPDATED_ON": 1712016492,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 12,
+                "NAME": "BCH",
+                "CATEGORY": "BCH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25101405,
+        "GUID": "https://www.newsbtc.com/?p=600762",
+        "PUBLISHED_ON": 1712016313,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/21/25101405.jpeg",
+        "TITLE": "Hedge Fund Manager Predicts When Bitcoin Price Will Reach $150,000",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.newsbtc.com/news/bitcoin/when-bitcoin-price-150000/",
+        "SOURCE_ID": 21,
+        "BODY": "Founder and Chief Executive Officer (CEO) of Morgan Creek Capital Management, Mark Yusko has predicted a massive price increase for Bitcoin during the 2024 bull cycle. Emphasizing Bitcoin\u2019s immense potential, the hedge fund manager has crowned it as the unrivaled \u201cKing\u201d among digital assets. $150,000 Price Target Set For BTC Appearing in a recent interview with CNBC Television on March 27, Yusko shared a bold forecast of Bitcoin, predicting that the cryptocurrency will see a significant rise to $150,000 in 2024. When asked why he believes the cryptocurrency would have such an astronomical price increase, Yusko cited the impacts of the upcoming Bitcoin halving and Spot Bitcoin Exchange Traded Fund (ETF), on the price of BTC. The hedge fund manager has revealed that historically after a BTC halving cycle is completed, the fair value of the cryptocurrency rises. Related Reading: Dogecoin Price Breaks New 3-Year High \u2013 Here Are Factors That Could Drive The Price To $1 He explained that when the upcoming 2024 Bitcoin halving occurs in April, BTC miners will face challenges, with transaction fees poised to soar, consequently driving a price increase to $75,000. After the Bitcoin halving event, the cryptocurrency is expected to surge two times its fair value to $150,000. The hedge fund manager cited factors like increased interest from investors and Fear of Missing Out (FOMO) as triggers for this price spike. Yusko also revealed that after the Bitcoin halving, there would be a surge in demand for Spot Bitcoin ETFs, while the supply of new coins would decrease from 900 BTC to 450 BTC a day. \u201cIf there\u2019s more demand than supply, price has to rise,\u201d the hedge fund manager stated. The investment management CEO has expressed a strong belief in BTC\u2019S\u00a0value as one of the world\u2019s leading digital assets. He envisions the cryptocurrency \u201ceasily\u201d skyrocketing by 10x over the next decade. \u201cBitcoin is the king, it is the dominant token. It is a better form of gold or digital property. And I do think it will be the best,\u201d Yusko said. Bitcoin Price Top Expected By Year\u2019s End During his interview, Yusko predicted that Bitcoin could reach its peak price value by the end of 2024. The hedge fund manager disclosed that historically, nine months after a Bitcoin halving event, sometime in December, BTC undergoes a surge to its peak value before entering the next bear market. Related Reading: Shiba Inu Dips Below $0.00003 Again \u2013 Can Bulls Reverse The Bullish Momentum? During this time, the investment management CEO has stated that smaller crypto projects could potentially experience substantial increases, surpassing the gains witnessed by BTC. He disclosed several altcoins and investment assets that his company, Morgan Creek Capital Management, typically buys and HODLs, including Solana, Avalanche and Coinbase. BTC bulls and bears vie for control | Source: BTCUSD on Tradingview.com Featured image from Crypto News, chart from Tradingview.com",
+        "KEYWORDS": "Bitcoin|bitcoin|Bitcoin news|bitcoin price|bitcoin price prediction|btc|BTC news|btc price|btc price prediction|btcusd|BTCUSDT",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712016391,
+        "UPDATED_ON": 1712016391,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 21,
+            "SOURCE_KEY": "newsbtc",
+            "NAME": "NewsBTC",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/newsbtc.png",
+            "URL": "https://www.newsbtc.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1380585600,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 50,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620962
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 62,
+                "NAME": "ZRX",
+                "CATEGORY": "ZRX"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 25101289,
+        "GUID": "https://bitcoinist.com/?p=291137",
+        "PUBLISHED_ON": 1712016052,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/25101289.jpeg",
+        "TITLE": "Inside Ethereum\u2019s Roadmap: Buterin Reveals Plans For The Purge",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/ethereum-roadmap-buterin-reveals-plans-the-purge/",
+        "SOURCE_ID": 13,
+        "BODY": "In an in-depth exploration of Ethereum\u2019s future, co-founder Vitalik Buterin has detailed an ambitious set of initiatives aimed at refining the protocol and easing the burden on node operators. Dubbed \u201cThe Purge,\u201d this multifaceted plan targets the removal of obsolete functionalities and the introduction of several Ethereum Improvement Proposals (EIPs) to streamline the network\u2019s operations",
+        "KEYWORDS": "Ethereum|ethereum news|Ethereum roadmap|Ethereum The Purge|vitalik buterin",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1712016127,
+        "UPDATED_ON": 1712016127,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497637,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    }
+]

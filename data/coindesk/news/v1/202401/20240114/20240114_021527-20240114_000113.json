@@ -1,0 +1,692 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 22411787,
+        "GUID": "https://coinpedia.org/?p=261323",
+        "PUBLISHED_ON": 1705198527,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Expert Analysts Reveal Huge Price Forecasts for Ethereum (ETH), Pullix (PLX), and Arbitrum (ARB) in Q1 2024",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/press-release/expert-analysts-reveal-price-forecasts-for-eth-plx-arb-in-q1-2024/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Expert Analysts Reveal Huge Price Forecasts for Ethereum (ETH), Pullix (PLX), and Arbitrum (ARB) in Q1 2024 appeared first on Coinpedia Fintech News The DeFi market braces for an exciting Q1 2024 as Ethereum (ETH), Pullix (PLX), and Arbitrum (ARB) capture global attention. While you may be familiar with ETH and ARB, PLX is a new ICO which has rapidly raced through to Stage 6 of its presale after raising more than $3million in less than a month. \u2026",
+        "KEYWORDS": "Press Release",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705198530,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497638,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 71,
+                "NAME": "ARB",
+                "CATEGORY": "ARB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22457783,
+        "GUID": "https://cointelegraph.com/news/hong-kong-virtual-asset-consortium-xrp-solana",
+        "PUBLISHED_ON": 1705198332,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "Hong Kong Virtual Asset Consortium removes XRP from global crypto index",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/hong-kong-virtual-asset-consortium-xrp-solana",
+        "SOURCE_ID": 16,
+        "BODY": "Solana took over XRP\u2019s position in HKVAC\u2019s top five cryptocurrencies global index, with AVAX replacing Tron amid market fluctuations in the past 30 days.",
+        "KEYWORDS": "Hong Kong Virtual Asset Consortium|HKVAC|Ryan Mcmillin|Merkle Tree Capital",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705320271,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497630,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 8,
+                "NAME": "AVAX",
+                "CATEGORY": "AVAX"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22411681,
+        "GUID": "https://coinpedia.org/?p=261319",
+        "PUBLISHED_ON": 1705198168,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Chirpley Takes Flight to Ethereum Chain: Expanding CHRP Horizons in the Crypto Cosmos",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/guest-post/chirpley-takes-flight-to-ethereum-chain-expanding-chrp-horizons/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Chirpley Takes Flight to Ethereum Chain: Expanding CHRP Horizons in the Crypto Cosmos appeared first on Coinpedia Fintech News Amsterdam, 15th January \u2014 Chirpley, the dynamic influencer marketplace, has embarked on a transformative journey by spreading its wings to the Ethereum chain. This strategic move aligns with Chirpley\u2019s vision to broaden the reach of CHRP holders within the vibrant crypto community. While the Chirpley platform remains rooted in the Binance Smart Chain (BSC) as \u2026",
+        "KEYWORDS": "Guest Post",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705198240,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497638,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 74,
+                "NAME": "BNB",
+                "CATEGORY": "BNB"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22411510,
+        "GUID": "https://en.coin-turk.com/?p=124739",
+        "PUBLISHED_ON": 1705197680,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22411510.jpeg",
+        "TITLE": "FTX Bankruptcy Plan Faces Customer Opposition Over Valuation Concerns",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/ftx-bankruptcy-plan-faces-customer-opposition-over-valuation-concerns/",
+        "SOURCE_ID": 79,
+        "BODY": "FTX's bankruptcy plan is being contested by former customers. Customers argue the plan unfairly excludes them from past crypto gains. Continue Reading: FTX Bankruptcy Plan Faces Customer Opposition Over Valuation Concerns",
+        "KEYWORDS": "Cryptocurrency Exchanges",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705197757,
+        "UPDATED_ON": 1705197758,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22410848,
+        "GUID": "https://news.bitcoin.com/?p=627929&preview=true&preview_id=627929",
+        "PUBLISHED_ON": 1705195857,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/22410848.jpeg",
+        "TITLE": "Blackrock\u2019s Spot Bitcoin ETF Now Holds 11,439 BTC",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/blackrocks-spot-bitcoin-etf-now-holds-11439-btc/",
+        "SOURCE_ID": 14,
+        "BODY": "Blackrock\u2019s spot bitcoin exchange-traded fund (ETF) has acquired 11,439 bitcoin, with a market value of nearly $500 million, within two days of trading on the Nasdaq stock exchange. Blackrock\u2019s Ishares Bitcoin Trust was among the 11 spot bitcoin ETFs approved by the U.S. Securities and Exchange Commission (SEC) this week. Ishares Bitcoin Trust\u2019s BTC Holdings",
+        "KEYWORDS": "Markets and Prices|Blackrock|Crypto|Cryptocurrency|Ishares Bitcoin Trust|spot bitcoin ETFs|spot crypto ETFs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705195928,
+        "UPDATED_ON": 1705195929,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497631,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22410863,
+        "GUID": "https://coinpedia.org/?p=261310",
+        "PUBLISHED_ON": 1705195800,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+        "TITLE": "Top Altcoins To Watch Next Week: BONK, APT, SUI Prices May Gain As Bitcoin Loses Dominance",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://coinpedia.org/price-analysis/top-altcoins-to-watch-next-week-bonk-apt-sui-prices-may-gain-as-bitcoin-loses-dominance/",
+        "SOURCE_ID": 53,
+        "BODY": "The post Top Altcoins To Watch Next Week: BONK, APT, SUI Prices May Gain As Bitcoin Loses Dominance appeared first on Coinpedia Fintech News The approval of an ETF by the SEC appears to have triggered a \u201csell the news\u201d scenario, as previously forecasted by various analysts. Consequently, the price of BTC is experiencing a significant decline. In contrast, altcoins remain relatively unaffected by this decline. A number of altcoins, including Bonk, Aptos, and Sui, are showing strong performance \u2026",
+        "KEYWORDS": "Price Analysis|Altcoins|Bitcoin|Cryptocurrency|Ethereum",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705195948,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 53,
+            "SOURCE_KEY": "coinpedia",
+            "NAME": "coinpedia",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/coinpedia.png",
+            "URL": "https://coinpedia.org/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1404691200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 46,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497638,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621282
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 70,
+                "NAME": "APT",
+                "CATEGORY": "APT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 113,
+                "NAME": "BONK",
+                "CATEGORY": "BONK"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22411238,
+        "GUID": "https://timestabloid.com/?p=27238",
+        "PUBLISHED_ON": 1705194570,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "XRP to $513,158? Research Paper Shows Fair Market Value Is Worth a Surge By 90,027,619%",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/xrp-to-513158-research-paper-shows-fair-market-value-is-worth-a-surge-by-90027619/",
+        "SOURCE_ID": 67,
+        "BODY": "Despite its potential to revolutionize cross-border payments, XRP has languished in the shadow of other cryptocurrencies. This poor performance has not gone unnoticed with experts trying to explain the digital asset\u2019s underperformance. While other popular assets have soared over the last few months, XRP has remained subdued. Some attribute its behavior to price suppression, but The post XRP to $513,158? Research Paper Shows Fair Market Value Is Worth a Surge By 90,027,619% appeared first on Times Tabloid .",
+        "KEYWORDS": "Cryptocurrency|News|XRP|XRP Price|XRP Price Prediction",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705197007,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497559,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 58,
+                "NAME": "XRP",
+                "CATEGORY": "XRP"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22410270,
+        "GUID": "https://dailyhodl.com/?p=271569",
+        "PUBLISHED_ON": 1705194256,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Frantic Customer Calls JPMorgan Chase As $10,700 Exits Bank Account \u2013 Now the Banking Giant Says It\u2019s Not To Blame: Report",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/01/13/frantic-customer-calls-jpmorgan-chase-as-10700-exits-bank-account-now-the-banking-giant-says-its-not-to-blame-report/",
+        "SOURCE_ID": 37,
+        "BODY": "Banking giant JPMorgan Chase is reportedly refusing to make a customer whole after thousands of dollars exited her account in a slick banking scam. Colorado resident Betsy Rich says she received a text message last month asking her to authorize a $1,700 transaction from her JPMorgan Chase account, reports the ABC-affiliated news station KMGH. After The post Frantic Customer Calls JPMorgan Chase As $10,700 Exits Bank Account \u2013 Now the Banking Giant Says It\u2019s Not To Blame: Report appeared first on The Daily Hodl .",
+        "KEYWORDS": "Scams, Schemes and Hacks|JPMorgan|JPMorgan Chase|News|Scams",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705194291,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22410269,
+        "GUID": "https://thecoinrise.com/?p=88356",
+        "PUBLISHED_ON": 1705194229,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/60/22410269.jpeg",
+        "TITLE": "$Kirby Token Skyrockets After Elon Musk\u2019s Playful CEO Remark",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://thecoinrise.com/kirby-token-skyrockets-after-elon-musks-playful-ceo-remark/",
+        "SOURCE_ID": 60,
+        "BODY": "Discover how Kirby, a new meme token, surged in popularity and value following a playful comment by Elon Musk, dubbing $Kirby as the CEO. Explore the dynamics of this emerging crypto trend and its potential in the market The post $Kirby Token Skyrockets After Elon Musk\u2019s Playful CEO Remark appeared first on Latest News and Insights on Blockchain, Cryptocurrency, and Investing .",
+        "KEYWORDS": "Altcoin News|$Kirby",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705194290,
+        "UPDATED_ON": 1705194291,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 60,
+            "SOURCE_KEY": "thecoinrise",
+            "NAME": "The Coin Rise",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/thecoinrise.png",
+            "URL": "https://thecoinrise.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497546,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673256036
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22410198,
+        "GUID": "https://dailyhodl.com/?p=272206",
+        "PUBLISHED_ON": 1705194017,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Decentralized Exchange Altcoin Flashing Signs of Upcoming Rally, Says Crypto Trader \u2013 Here\u2019s His Forecast",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/01/13/decentralized-exchange-altcoin-flashing-signs-of-upcoming-rally-says-crypto-trader-heres-his-forecast/",
+        "SOURCE_ID": 37,
+        "BODY": "A closely followed crypto strategist believes that a decentralized exchange (DEX) altcoin is flashing signs that it could be about to take off on a bullish rally. The trader Ali Martinez tells his 40,400 followers on the social media platform X that GMX looks primed to break out from an inverse head-and-shoulders pattern, a technical The post Decentralized Exchange Altcoin Flashing Signs of Upcoming Rally, Says Crypto Trader \u2013 Here\u2019s His Forecast appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|Bitcoin|Trading|BTC|GMX|News|trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705194098,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497629,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 22408949,
+        "GUID": "https://en.coin-turk.com/?p=124733",
+        "PUBLISHED_ON": 1705190473,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/22408949.jpeg",
+        "TITLE": "Bitcoin\u2019s Potential Trajectory: Historical Parallels with Gold ETF Launch",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/bitcoins-potential-trajectory-historical-parallels-with-gold-etf-launch/",
+        "SOURCE_ID": 79,
+        "BODY": "Analyst highlights a historical event that could inform Bitcoin's trajectory. Similarities and differences between gold ETF launch and Bitcoin are discussed. Continue Reading: Bitcoin\u2019s Potential Trajectory: Historical Parallels with Gold ETF Launch",
+        "KEYWORDS": "Bitcoin (BTC)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1705190507,
+        "UPDATED_ON": 1705190508,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            }
+        ]
+    }
+]

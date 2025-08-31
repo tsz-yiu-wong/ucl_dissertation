@@ -1,0 +1,653 @@
+{
+    "Data": [
+        {
+            "TYPE": "121",
+            "ID": 45348770,
+            "GUID": "https://coinedition.com/?p=657086",
+            "PUBLISHED_ON": 1748736000,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+            "TITLE": "IMF Warns Pakistan Over Bitcoin Reserve Amid Energy and Legal Concerns",
+            "SUBTITLE": null,
+            "AUTHORS": "Coin Edition",
+            "URL": "https://coinedition.com/imf-warns-pakistan-over-bitcoin-reserve-amid-energy-and-legal-concerns/",
+            "SOURCE_ID": 7,
+            "BODY": "IMF warns Pakistan over Bitcoin reserve plans, questioning legality and electricity use. Pakistan’s Bitcoin integration plans mirror El Salvador’s crypto push, raising concerns. The outcome of the IMF discussions will decide Pakistan’s future in digital asset adoption. The International Monetary Fund (IMF) is concerned about Pakistan’s recent plan to hold Bitcoin as a long-term investment. The Bitcoin Vegas 2025 conference was the first time the country officially revealed its strategic Bitcoin reserve . This is seen as a significant move for Pakistan in the digital finance sector, although it has raised questions from the IMF. Many have begun discussing if this is the start of “El Salvador 2.0” for Pakistan. The government is investing significant resources in supporting the digital asset industry. Yet, the IMF is concerned about these decisions, especially regarding whether cryptocurrencies are legal and how the power requirements for mining are handled. IMF Seeks Clarity on Pakistan’s BTC Plans Amid Energy Crisis The issues have not been fully explained by Pakistan, particularly since the country continues to experience ongoing energy shor… The post IMF Warns Pakistan Over Bitcoin Reserve Amid Energy and Legal Concerns appeared first on Coin Edition .",
+            "KEYWORDS": "Market|Market News|News|Bitcoin News",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748737294,
+            "UPDATED_ON": null,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 7,
+                "SOURCE_KEY": "coinquora",
+                "NAME": "Coin Edition",
+                "IMAGE_URL": "https://resources.cryptocompare.com/news/7/default.png",
+                "URL": "https://coinedition.com/news/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748969,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1673259737
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 26,
+                    "NAME": "FIAT",
+                    "CATEGORY": "FIAT"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 39,
+                    "NAME": "MINING",
+                    "CATEGORY": "MINING"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 14,
+                    "NAME": "BTC",
+                    "CATEGORY": "BTC"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45347881,
+            "GUID": "content_683b89fead07db52baf54eb2",
+            "PUBLISHED_ON": 1748735491,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/94/45347881.jpeg",
+            "TITLE": "Panama’s Bitcoin Strategy Starts With Tax Payments And Regulation",
+            "SUBTITLE": null,
+            "AUTHORS": "Javier Bastardo, Contributor",
+            "URL": "https://www.forbes.com/sites/digital-assets/2025/05/31/panamas-bitcoin-strategy-starts-with-tax-payments-and-regulation/",
+            "SOURCE_ID": 94,
+            "BODY": "Panama’s Bitcoin Strategy gains traction with tax payments in crypto, new regulation, and global visibility as the country positions itself as a regional crypto hub.",
+            "KEYWORDS": "Forbes Digital Assets|/digital-assets|Forbes Digital Assets|/digital-assets|standard",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "POSITIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748735527,
+            "UPDATED_ON": 1748735527,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 94,
+                "SOURCE_KEY": "forbes",
+                "NAME": "Forbes Digital Assets",
+                "IMAGE_URL": "https://resources.cryptocompare.com/news/94/default.png",
+                "URL": "https://feeds.forbes.com/?feedId=65e751905f3da70f9b117908",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": -1650326400,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748937,
+                "CREATED_ON": 1709735346,
+                "UPDATED_ON": 1709735471
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 14,
+                    "NAME": "BTC",
+                    "CATEGORY": "BTC"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45346813,
+            "GUID": "https://www.cryptopolitan.com/?p=738725",
+            "PUBLISHED_ON": 1748733184,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45346813.jpeg",
+            "TITLE": "Escalating concerns in China's ministry over EV price wars",
+            "SUBTITLE": null,
+            "AUTHORS": "Hannah Collymore",
+            "URL": "https://www.cryptopolitan.com/china-warns-ev-makers-about-price-wars/",
+            "SOURCE_ID": 43,
+            "BODY": "China’s Ministry of Industry and Information Technology (MIIT) has issued a warning to automakers involved in aggressive price wars. The ministry vowed to crack down on what it describes as “involution-style” competition threatening the country’s fast-growing electric vehicle (EV) and auto sectors. The statement, issued on Saturday, comes shortly after the China Association of Automobile Manufacturers (CAAM) launched an industry-wide initiative urging auto companies to preserve fair competition and avoid practices that could destabilize the market. The MIIT said it will step up regulatory oversight and intervene where necessary to restore order to the market. Escalating concerns over China’s EV price wars At the core of MIIT’s warning is the escalating discount frenzy that has swept across China’s EV landscape . Over the past year, automakers, from EV leader BYD, to traditional players like Geely and Chery have slashed prices on dozens of models to hold or grow market share. BYD , for instance, cut prices across more than 20 models in late May, setting off a new wave of markdowns throughout the industry. The MIIT’s intervention is a deviation from the norm for how China manages its production sector. The regulatory approach for the auto market appears to have gone from fostering growth at any cost to ensuring long-term sustainability and quality across its strategic industries, including new energy vehicles (NEVs), which now account for over 40% of new car sales in the country. The CAAM echoed the ministry’s concerns in a statement last week. While it acknowledged the impressive growth of the NEV sector, the association said profitability is declining due to the rise of destructive pricing tactics. While competitive pricing is legal and expected, the group cautioned that it should not come at the expense of industry fundamentals. Tu Le, managing director of Sino Auto Insights, provided insights into the ongoing price wars, stating that the current pricing strategies could lead to a “bloodbath” later this year, particularly affecting weaker players like Neta and Polestar. Industry analysts say the MIIT’s intervention is timely, though the effectiveness of its new regulatory push remains to be seen. Some fear that without enforceable penalties or an overhaul of pricing policies, companies may continue prioritizing volume over value. Cryptopolitan Academy: Tired of market swings? Learn how DeFi can help you build steady passive income. Register Now",
+            "KEYWORDS": "Tech",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748733422,
+            "UPDATED_ON": 1748763302,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 43,
+                "SOURCE_KEY": "cryptopolitan",
+                "NAME": "Cryptopolitan",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+                "URL": "https://www.cryptopolitan.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748961,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1681205909
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 50,
+                    "NAME": "TRADING",
+                    "CATEGORY": "TRADING"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 49,
+                    "NAME": "TECHNOLOGY",
+                    "CATEGORY": "TECHNOLOGY"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 6,
+                    "NAME": "ASIA",
+                    "CATEGORY": "ASIA"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45346477,
+            "GUID": "https://www.cryptopolitan.com/?p=738697",
+            "PUBLISHED_ON": 1748732737,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45346477.jpeg",
+            "TITLE": "Elon Musk backlash over Starlink deal in South Africa",
+            "SUBTITLE": null,
+            "AUTHORS": "Hannah Collymore",
+            "URL": "https://www.cryptopolitan.com/south-africa-plan-musk-starlink-criticism/",
+            "SOURCE_ID": 43,
+            "BODY": "The South African government has drawn heavy criticism for its proposal to loosen its Black Economic Empowerment (BEE) laws to accommodate Elon Musk’s Starlink. Elon Musk exited the White House and immediately got himself caught up in more political drama, this time in his home country of South Africa. The South African government is reportedly in the process of loosening its empowerment laws to accommodate Starlink , a feat that the South African telecom company, Vodacom failed to achieve. Backlash over Starlink deal The South African government has proposed to loosen its Black Economic Empowerment (BEE) laws to accommodate Elon Musk’s Starlink. This proposal has sparked public outrage and caused opposition parties to accuse the acting government of striking a “backdoor deal” to give the US tech giant preferential treatment. Under existing regulations, telecom companies are required to sell at least 30% of their local equity to historically disadvantaged South Africans to operate in the country. The government intends to loosen the laws just enough to allow telecom companies to bypass that strict 30% Black ownership requirement by investing in alternative empowerment initiatives. The government has been under pressure to improve internet access and modernize telecommunications, and argues that the law change is part of its economic reform strategy. Critics have warned that the government’s decision sets a dangerous precedent by prioritizing foreign capital over domestic equity. Opposition parties like Build One South Africa (BOSA) and the Economic Freedom Fighters (EFF) are leading the growing backlash against the government’s proposal. The BOSA deputy leader, Nobuntu Hlazo-Webster, said that the party has formally requested a public record of the decision from parliament to ensure transparency. “The message being sent is that if you are a powerful foreign billionaire, you can sidestep South Africa’s laws, while our local businesses are forced to jump through hoops,” she said. “We cannot build an economy based on exceptions. Our laws must apply equally to all—foreign or domestic, rich or poor.” Roger Solomons, a BOSA spokesperson, described the move as “impulsive” and accused the government of rewriting long-standing transformation rules to make Starlink’s market entry “favorable to them, and not the country.” The EFF’s Julius Malema warned that he would oppose the decision in parliament. “We cannot be dictated to by business,” he said. South Africa’s BEE laws The loosening of rules in the telecom sector has inspired other industries to seek similar treatment. In the mining sector, the Minerals Council South Africa has urged the government to exclude exploration companies from proposed Black ownership requirements. A new mining bill seeks to enshrine into law a 30% Black ownership target for mining companies. Allan Seccombe, the communications director at the Minerals Council, said: “Prospecting is extremely high risk. There’s no guarantee they’re going to find something that’s economically viable. Every cent they raise should ideally go towards drilling out or finding a resource.” The Democratic Alliance (DA), the second-largest party in the ANC-led coalition government, is currently challenging the BEE laws in court. James Lorimer, a DA Member of Parliament, said that the proposed mining legislation will “effectively end the already tottering case for foreign investment in South African mining.” He added that the bill “seeks to double down on racial transformation and brings back a legion of bad ideas.” Despite mounting pressure, President Cyril Ramaphosa has remained firm in his defense of the BEE laws. In a parliamentary session this week, he rejected claims that the empowerment policies were stifling economic growth. “I find it very worrying that we continue to have this notion that BEE is the one that’s holding our economy back,” he said. “It is the partial and exclusive ownership of the means of production in our country that is holding this economy from growing.” Your crypto news deserves attention - KEY Difference Wire puts you on 250+ top sites",
+            "KEYWORDS": "Tech|Elon Musk|Starlink",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748732778,
+            "UPDATED_ON": 1748761755,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 43,
+                "SOURCE_KEY": "cryptopolitan",
+                "NAME": "Cryptopolitan",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+                "URL": "https://www.cryptopolitan.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748961,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1681205909
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 15,
+                    "NAME": "BUSINESS",
+                    "CATEGORY": "BUSINESS"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 39,
+                    "NAME": "MINING",
+                    "CATEGORY": "MINING"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45344121,
+            "GUID": "https://en.coinotag.com/newer-bitcoin-treasury-companies-face-uncertainty-in-prolonged-bear-market-says-max-keiser/",
+            "PUBLISHED_ON": 1748728119,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/45344121.jpeg",
+            "TITLE": "Newer Bitcoin Treasury Companies Face Uncertainty in Prolonged Bear Market, Says Max Keiser",
+            "SUBTITLE": null,
+            "AUTHORS": "Jocelyn Blake",
+            "URL": "https://en.coinotag.com/newer-bitcoin-treasury-companies-face-uncertainty-in-prolonged-bear-market-says-max-keiser/",
+            "SOURCE_ID": 77,
+            "BODY": "Recent comments from Bitcoin maximalist Max Keiser have raised concerns about the viability of new Bitcoin treasury companies during prolonged market downturns. Keiser emphasizes the importance of financial discipline, citing",
+            "KEYWORDS": "News|BTC",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748728200,
+            "UPDATED_ON": 1748728201,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 77,
+                "SOURCE_KEY": "coinotag",
+                "NAME": "CoinOtag",
+                "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+                "URL": "https://en.coinotag.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748973,
+                "CREATED_ON": 1686819961,
+                "UPDATED_ON": 1717748924
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 14,
+                    "NAME": "BTC",
+                    "CATEGORY": "BTC"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 50,
+                    "NAME": "TRADING",
+                    "CATEGORY": "TRADING"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45344135,
+            "GUID": "https://cointelegraph.com/news/max-keiser-casts-doubt-new-bitcoin-treasury-companies",
+            "PUBLISHED_ON": 1748728062,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "TITLE": "Bitcoin advocate Max keiser casts doubt over new BTC treasury companies",
+            "SUBTITLE": null,
+            "AUTHORS": "Cointelegraph by Vince Quill",
+            "URL": "https://cointelegraph.com/news/max-keiser-casts-doubt-new-bitcoin-treasury-companies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "SOURCE_ID": 16,
+            "BODY": "Newer Bitcoin treasury companies have not yet been battle-tested in prolonged bear market conditions, the Bitcoin maximalist said.",
+            "KEYWORDS": "",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748728275,
+            "UPDATED_ON": null,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 16,
+                "SOURCE_KEY": "cointelegraph",
+                "NAME": "CoinTelegraph",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+                "URL": "https://cointelegraph.com/rss",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": 1382227200,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 66,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748923,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1711620813
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 14,
+                    "NAME": "BTC",
+                    "CATEGORY": "BTC"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 50,
+                    "NAME": "TRADING",
+                    "CATEGORY": "TRADING"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45344009,
+            "GUID": "https://nulltx.com/?p=150128",
+            "PUBLISHED_ON": 1748727862,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "TITLE": "FTX Begins Second Phase of $5 Billion Fund Distribution to Creditors",
+            "SUBTITLE": null,
+            "AUTHORS": "Will Izuchukwu",
+            "URL": "https://nulltx.com/ftx-begins-second-phase-of-5-billion-fund-distribution-to-creditors/",
+            "SOURCE_ID": 25,
+            "BODY": "FTX , the cryptocurrency exchange, has now started round two of sending back funds to its users. The exchange has returned to the convenience class creditors and is considering the next steps for those in the non-convenience class. That means if you traded on the exchange and didn’t send over a passport picture, you might still get some crypto back. To the extent that FTX can return some of these assets, that’s a positive development, said James Murphy, an associate professor at American University’s Washington College of Law. The firm has announced that qualifying customers should see their funds credited to their accounts within one to three business days from the time of the announcement. This is an initial step in what promises to be a rather long recovery for creditors following FTX’s sudden collapse. Understanding the Second Distribution: Who Benefits and What to Expect The second distribution from FTX bankrupt estate marks one of the biggest single-payout moments of the whole bankruptcy case. This time, 5 billion dollars is being handed over in a kind of 50-50 split between two main categories of creditors: the convenient class and the non-convenient class. Now, the convenient class, according to FTX and its lawyers, generally includes smaller account holders with balances below 1 million dollars, while the non-convenient class includes anyone with an account balance above that threshold. So, in the convenient class, we’ve got a bunch of smaller account holders, and in the non-convenient class, we’ve got larger account holders and what seems to be a lot of institutional clients. (1/3) FTX today announced that it has commenced the Second Distribution of more than $5 billion to holders of allowed claims in the Plan’s Convenience and Non-Convenience Classes that have completed the pre-distribution requirements. — FTX (@FTX_Official) May 30, 2025 For creditors to be included in this second distribution, they were required to finish some verification steps and submit the essential documentation that confirms their claims as valid. Payouts only went to accounts that had completed these steps and were therefore eligible for distributions. Meanwhile, FTX’s attorneys and restructuring team have been working intensively behind the scenes to verify as many claims as possible and ensure that the integrity of the process is above board. Cash should arrive in creditors’ accounts within a few days, so lots of folks are apparently seeing movement on their accounts. For most, movement means something along the lines of this tweet from BlackLine customer account recovery director Joe Kavanagh: “@BlackLine has processed and successfully accounted for the cash received from our unsecured creditors. Thank you for your hard work and transparency in this process!” Security Alert: FTX Warns Against Phishing Scams In conjunction with the announcement of the distribution, FTX also issued an essential security reminder. This reminder was aimed at protecting customers from the upsurge of phishing scams and fraudulent websites attempting to mimic official FTX communications. Since the exchange’s collapse, scam actors have exploited the customer uncertainty created by these events. They have done so by sending deceptive emails and creating fake portals that look like FTX’s official platforms. FTX advises users to exercise extreme caution when receiving any email or link purporting to be from the company. The announcement emphasized that all legitimate communications will originate from verified channels, and implored customers not to click on any links that look even somewhat suspicious or to furnish any amount of sensitive information on sites that are not quite as secure as Fort Knox. This warning comes as an especially critical reminder because customers are getting ready to receive large amounts of money back into their accounts. During times of high customer activity, scammers step up their game in trying to steal login info and personal details. Customers can stay a couple of steps ahead of these threats by being on the lookout and confirming that the communications they’re receiving are actually from the companies they do business with. What the Future Holds for FTX Creditors Although the second distribution is a momentous step, it is just one part of what is an all-too-regular appearance of this ongoing, larger process. The appearances may seem familiar, but the plot is not yet resolved. As FTX keeps going with its long, somewhat drawn-out bankruptcy saga, it and we too can expect some more asset-recovery appearances and creditor claim-finalization appearances, with some releases in between. Here is the latest appearance. For a lot of people, this second payment could almost be like a hug. It may be as close to an apology as we get from FTX. And in the absence of such an apology, companies going under historically haven’t been very good at saying sorry. My excuse-making earlier in this piece aside, this payment could almost position FTX as a better actor than the normal Chapter 11 players. Figuring out what happens next requires remembering that FTX is a global company. Meanwhile, clients must keep themselves updated via FTX’s official communication channels, make sure they complete any remaining tasks that concern them, and follow any and all security notifications that come from the exchange. FTX’s promise to be as upfront and engaging with its creditors as possible is, within my view, crucial to the rebuilding of trust that is necessary for any kind of meaningful resolution to occur. This latest distribution marks a crucial step forward in an unprecedented chapter of crypto history. For the thousands affected, it brings hope that the recovery process is tangible and progressing, even as many challenges remain to be addressed in the months to come. Disclosure: This is not trading or investment advice. Always do your research before buying any cryptocurrency or investing in any services. Follow us on Twitter @nulltxnews to stay updated with the latest Crypto, NFT, AI, Cybersecurity, Distributed Computing, and Metaverse news !",
+            "KEYWORDS": "Crypto|News",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "POSITIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748727973,
+            "UPDATED_ON": null,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 25,
+                "SOURCE_KEY": "themerkle",
+                "NAME": "NullTx",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+                "URL": "https://nulltx.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748943,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1673068655
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 64,
+                    "NAME": "RESEARCH",
+                    "CATEGORY": "RESEARCH"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 25,
+                    "NAME": "EXCHANGE",
+                    "CATEGORY": "EXCHANGE"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 15,
+                    "NAME": "BUSINESS",
+                    "CATEGORY": "BUSINESS"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 50,
+                    "NAME": "TRADING",
+                    "CATEGORY": "TRADING"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45342838,
+            "GUID": "https://www.cryptopolitan.com/?p=738717",
+            "PUBLISHED_ON": 1748725579,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/43/45342838.jpeg",
+            "TITLE": "Czech justice minister steps down over $45M BTC gift from darknet ex-convict",
+            "SUBTITLE": null,
+            "AUTHORS": "Cryptopolitan News",
+            "URL": "https://www.cryptopolitan.com/czech-justice-minister-quits-bitcoin-gift/",
+            "SOURCE_ID": 43,
+            "BODY": "Czech Republic Minister of Justice Pavel Blažek has resigned after reports emerged that the Justice Ministry collected Bitcoin donations from an ex-convict. The ministry announced the donations, stating that they had sold the BTC. According to reports , the ministry had accepted a donation of 480 Bitcoins worth around 1 billion Czech Koruna (over $45 million) from Tomáš Jiřikovský, who previously served four years in prison. Jiřikovský was convicted for operating the darknet platform Sheep Marketplace, where users bought drugs and other illegal items. However, the platform stopped operating in 2013, which many considered an exit scam, as the operators disappeared with users’ money. It was not until 2016 that Jiřikovský would be arrested for the incident with a wallet containing over 1,500 Bitcoins found on his computer, according to authorities. He was eventually sentenced to prison for drug trafficking and embezzlement. Blažek’s decision to accept the donation despite the donor’s checkered history has landed him in hot water. Opposition parties have been especially critical of his actions, with speculations of money laundering since he did not know the origin of the funds. The bad press surrounding the incident appeared to be the major factor in the minister’s resignation. Although he has continued denying any wrongdoing, he said he resigned to prevent a negative impact on Prime Minister Peter Fiala’s coalition government. Interestingly, Blažek is a close ally of Fiala, with the two belonging to the same Civic Democratic Party. With the parliamentary election set to happen in October, there are concerns that the incident could further worsen the chances of the incumbent government , which many have already predicted would lose the election. Blažek defends Bitcoin donations Despite his decision to resign, Blažek has defended the ministry’s acceptance of the funds, noting that it was fully legal and would go towards improving the justice system. He highlighted several ways the ministry would use donations, including digitizing the justice system, improving housing conditions for prison staff, and helping fight drugs. According to him, Jiřikovský likely donated the funds to show remorse. He is reported to have said: “Why should a convicted person not be allowed to give something to the state, for example, as a form of penance?” Unsurprisingly, Prime Minister Fiala said that he believed the Justice Minister had acted in good faith and praised his decision to resign. However, many suggest there might be more to the donation than Blažek claims. According to reports , Jiřikovský has been trying to recover the Bitcoins the government seized from him upon his arrest. Although he claimed that he had obtained them legally, which entitles him to keep them, investigations at the time suggested they might be connected to another darknet marketplace, Nucleus. Nucleus shut down the day Jiřikovský was arrested. Czech authorities are investigating the donation Interestingly, Jiřikovský’s lawyer had reached out to Blažek to negotiate the return of the seized assets with an agreement that one-third of the funds would be donated to the ministry. The minister reportedly agreed. This eventually led to the signing of an agreement and the movement of Bitcoin, which was connected to Nucleus, to another wallet in March after being dormant for almost 10 years. While Blažek insisted that he had no interest in the case, which happened long ago, the circumstances around the incident continue to raise eyebrows. Meanwhile, Czech legal authorities are investigating the Bitcoin donation to determine the source of the funds. Given Jiřikovský’s past, there are concerns that the funds might be part of money laundering from criminal activity. According to reports , the National Headquarters for Combating Organization is investigating the incident, while the Public Prosecutor Office for Olomouc is separately probing whether the minister, as a public official, exceeded his powers. Cryptopolitan Academy: Coming Soon - A New Way to Earn Passive Income with DeFi in 2025. Learn More",
+            "KEYWORDS": "News|BTC|CZK",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748725722,
+            "UPDATED_ON": 1748756944,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 43,
+                "SOURCE_KEY": "cryptopolitan",
+                "NAME": "Cryptopolitan",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+                "URL": "https://www.cryptopolitan.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748961,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1681205909
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 14,
+                    "NAME": "BTC",
+                    "CATEGORY": "BTC"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45342796,
+            "GUID": "https://news.bitcoin.com/?p=730342&preview=true&preview_id=730342",
+            "PUBLISHED_ON": 1748725548,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/14/45342796.jpeg",
+            "TITLE": "5 US States Keep Attacking Coinbase Despite SEC Shift",
+            "SUBTITLE": null,
+            "AUTHORS": "Kevin Helms",
+            "URL": "https://news.bitcoin.com/5-us-states-keep-attacking-coinbase-despite-sec-shift/",
+            "SOURCE_ID": 14,
+            "BODY": "Five U.S. states refuse to budge as Coinbase escalates its defense, defying SEC guidance and a dropped federal lawsuit that challenged staking’s status, fueling national controversy. 5 US States Won’t Budge on Coinbase Lawsuits After SEC Drops Staking Case, Releases Guidance Following guidance from the U.S. Securities and Exchange Commission (SEC) Division of Corporation Finance",
+            "KEYWORDS": "Regulation|Coinbase|United States US",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEGATIVE",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748725696,
+            "UPDATED_ON": 1748725696,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 14,
+                "SOURCE_KEY": "bitcoin.com",
+                "NAME": "Bitcoin.com",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+                "URL": "https://news.bitcoin.com/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": 1438387200,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 51,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748924,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1711621233
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 25,
+                    "NAME": "EXCHANGE",
+                    "CATEGORY": "EXCHANGE"
+                }
+            ]
+        },
+        {
+            "TYPE": "121",
+            "ID": 45341979,
+            "GUID": "https://zycrypto.com/?p=106827",
+            "PUBLISHED_ON": 1748723658,
+            "PUBLISHED_ON_NS": null,
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/zycrypto.png",
+            "TITLE": "Cardano Backer Details Case for SEC Approval of Spot ADA ETF",
+            "SUBTITLE": null,
+            "AUTHORS": "Aliyu Pokima",
+            "URL": "https://zycrypto.com/cardano-backer-details-case-for-sec-approval-of-spot-ada-etf/",
+            "SOURCE_ID": 51,
+            "BODY": "Cardano network enthusiast Dave urged the Securities and Exchange Commission (SEC) to approve spot ADA ETFs in the United States. This comes after the regulator’s announcement to delay a decision concerning these products. The SEC has repeatedly delayed the approvals of multiple altcoin ETFs citing recent rule changes and financial regulations. Cardano’s Decentralized Governance Offers Transparency The financial regulator monitors transparency, stability, and other factors to protect investors before approving a spot ETF. In a comment to the Commission, Dave highlighted multiple factors backing a spot Cardano product approval. According to the note, the network’s decentralized governance and on-chain mechanism show a clear and transparent path. Mirroring decentralization are a community-driven roadmap and treasury allocations. Cardano bulls argue that the blockchain has shown sufficient financial strength, soaring to a $28.8 billion market capitalization, which proves that it meets regulators’ standards and investor protection principles. Further, Dave lauded Cardano’s security and robust architecture over the years, describing it as resilient enough to bag a spot ETF product in the United States. Cardano has integrated 3,200 stake pools globally, ensuring no downtimes in the last decade. Supported by a clear and predictable monetary policy, its capped 45 billion ADA cools inflation concerns. “ Its clear and predictable monetary policy, including a capped maximum supply of 45 billion ADA, ensures transparency and addresses potential inflation concerns. Cardano’s global presence is complemented by a strong and growing U.S. footprint, with many contributors and projects based domestically, reinforcing its relevance to U.S. markets.” Dave wrote. The SEC delayed its decision on Grayscale’s Cardano and Avalanche ETFs this week. Community sentiment dipped slightly with the ADA price pulling back 10% before marking gains. The wider market continues a sideways trading pattern as bullish sentiment drops over 48 hours. Bulls Poised For ADA Rally? Crypto traders have supported a bullish Cardano price range in the next two quarters. This follows growing institutional interest in the crypto market and a spike in decentralized finance (DeFi) activities. As mainstream finance increases its crypto exposure, many investors are backing altcoins to lead the next bull cycle. Approval of spot ADA ETFs could be the catalyst for added bull pressure. After the launch of Bitcoin products , traditional investors increased their exposure, driving the price to new all-time highs. Cardano and other altcoins could move on a similar trajectory.",
+            "KEYWORDS": "Cryptocurrency|News|ADA|Cardano",
+            "LANG": "EN",
+            "UPVOTES": 0,
+            "DOWNVOTES": 0,
+            "SCORE": 0,
+            "SENTIMENT": "NEUTRAL",
+            "STATUS": "ACTIVE",
+            "CREATED_ON": 1748723976,
+            "UPDATED_ON": null,
+            "SOURCE_DATA": {
+                "TYPE": "120",
+                "ID": 51,
+                "SOURCE_KEY": "zycrypto",
+                "NAME": "ZyCrypto",
+                "IMAGE_URL": "https://images.cryptocompare.com/news/default/zycrypto.png",
+                "URL": "https://zycrypto.com/category/news/feed/",
+                "LANG": "EN",
+                "SOURCE_TYPE": "RSS",
+                "LAUNCH_DATE": null,
+                "SORT_ORDER": 0,
+                "BENCHMARK_SCORE": 0,
+                "STATUS": "ACTIVE",
+                "LAST_UPDATED_TS": 1752748958,
+                "CREATED_ON": 1657730129,
+                "UPDATED_ON": 1673216359
+            },
+            "CATEGORY_DATA": [
+                {
+                    "TYPE": "122",
+                    "ID": 3,
+                    "NAME": "ADA",
+                    "CATEGORY": "ADA"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 37,
+                    "NAME": "MARKET",
+                    "CATEGORY": "MARKET"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 15,
+                    "NAME": "BUSINESS",
+                    "CATEGORY": "BUSINESS"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 41,
+                    "NAME": "REGULATION",
+                    "CATEGORY": "REGULATION"
+                },
+                {
+                    "TYPE": "122",
+                    "ID": 50,
+                    "NAME": "TRADING",
+                    "CATEGORY": "TRADING"
+                }
+            ]
+        }
+    ],
+    "Err": {}
+}

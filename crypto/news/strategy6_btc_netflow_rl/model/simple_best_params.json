@@ -1,0 +1,239 @@
+{
+    "strategy_type": "simple",
+    "optimization_timestamp": "2025-08-01 15:59:47",
+    "train_period_start": "2024-01-01",
+    "train_period_end": "2024-08-31",
+    "top_n_params": 10,
+    "best_parameter_sets": [
+        {
+            "rank": 1,
+            "parameters": {
+                "vel_buy_threshold": 200,
+                "vel_sell_threshold": -50,
+                "acc_buy_threshold": 25,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.07,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.4508940643585982,
+                "annualized_return": 0.7489852212615646,
+                "sharpe_ratio": 2.3692357246037448,
+                "max_drawdown": 0.1128846963764402,
+                "win_rate": 0.5789473684210527,
+                "num_trades": 38,
+                "final_value": 14508.940643585982
+            }
+        },
+        {
+            "rank": 2,
+            "parameters": {
+                "vel_buy_threshold": 125,
+                "vel_sell_threshold": -75,
+                "acc_buy_threshold": 100,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.05,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.4487368310589982,
+                "annualized_return": 0.7450806623753237,
+                "sharpe_ratio": 2.3318426354396213,
+                "max_drawdown": 0.1128690712599823,
+                "win_rate": 0.5555555555555556,
+                "num_trades": 36,
+                "final_value": 14487.368310589982
+            }
+        },
+        {
+            "rank": 3,
+            "parameters": {
+                "vel_buy_threshold": 125,
+                "vel_sell_threshold": -50,
+                "acc_buy_threshold": 100,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.07,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.4487368310589982,
+                "annualized_return": 0.7450806623753237,
+                "sharpe_ratio": 2.3318426354396213,
+                "max_drawdown": 0.1128690712599823,
+                "win_rate": 0.5555555555555556,
+                "num_trades": 36,
+                "final_value": 14487.368310589982
+            }
+        },
+        {
+            "rank": 4,
+            "parameters": {
+                "vel_buy_threshold": 150,
+                "vel_sell_threshold": 0,
+                "acc_buy_threshold": 50,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.07,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.378101999227532,
+                "annualized_return": 0.6188575359804558,
+                "sharpe_ratio": 1.8822062873490877,
+                "max_drawdown": 0.11163767784795343,
+                "win_rate": 0.5714285714285714,
+                "num_trades": 42,
+                "final_value": 13781.01999227532
+            }
+        },
+        {
+            "rank": 5,
+            "parameters": {
+                "vel_buy_threshold": 200,
+                "vel_sell_threshold": -25,
+                "acc_buy_threshold": 75,
+                "acc_sell_threshold": -30,
+                "stop_loss_pct": 0.1,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.369103062390792,
+                "annualized_return": 0.6030052533721908,
+                "sharpe_ratio": 2.2399556032505097,
+                "max_drawdown": 0.11288469637644022,
+                "win_rate": 0.6,
+                "num_trades": 40,
+                "final_value": 13691.03062390792
+            }
+        },
+        {
+            "rank": 6,
+            "parameters": {
+                "vel_buy_threshold": 200,
+                "vel_sell_threshold": -75,
+                "acc_buy_threshold": 50,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.07,
+                "take_profit_pct": 0.15,
+                "position_size": 0.8,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.3543110354806426,
+                "annualized_return": 0.5770615792561502,
+                "sharpe_ratio": 2.369566375392682,
+                "max_drawdown": 0.09108840916932776,
+                "win_rate": 0.5789473684210527,
+                "num_trades": 38,
+                "final_value": 13543.110354806426
+            }
+        },
+        {
+            "rank": 7,
+            "parameters": {
+                "vel_buy_threshold": 200,
+                "vel_sell_threshold": -25,
+                "acc_buy_threshold": 25,
+                "acc_sell_threshold": -30,
+                "stop_loss_pct": 0.05,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.3454099096447144,
+                "annualized_return": 0.5615182567172317,
+                "sharpe_ratio": 2.1115346914267126,
+                "max_drawdown": 0.11288469637644027,
+                "win_rate": 0.5714285714285714,
+                "num_trades": 42,
+                "final_value": 13454.099096447144
+            }
+        },
+        {
+            "rank": 8,
+            "parameters": {
+                "vel_buy_threshold": 200,
+                "vel_sell_threshold": -75,
+                "acc_buy_threshold": 25,
+                "acc_sell_threshold": -30,
+                "stop_loss_pct": 0.03,
+                "take_profit_pct": 0.15,
+                "position_size": 1.0,
+                "min_hold_days": 1,
+                "trend_filter": false
+            },
+            "performance": {
+                "total_return": 0.3454099096447144,
+                "annualized_return": 0.5615182567172317,
+                "sharpe_ratio": 2.1115346914267126,
+                "max_drawdown": 0.11288469637644027,
+                "win_rate": 0.5714285714285714,
+                "num_trades": 42,
+                "final_value": 13454.099096447144
+            }
+        },
+        {
+            "rank": 9,
+            "parameters": {
+                "vel_buy_threshold": 150,
+                "vel_sell_threshold": -75,
+                "acc_buy_threshold": 75,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.03,
+                "take_profit_pct": 0.08,
+                "position_size": 1.0,
+                "min_hold_days": 3,
+                "trend_filter": true
+            },
+            "performance": {
+                "total_return": 0.3295592310192507,
+                "annualized_return": 0.5339672127452777,
+                "sharpe_ratio": 1.9943999561834735,
+                "max_drawdown": 0.11288469637644034,
+                "win_rate": 0.6666666666666666,
+                "num_trades": 24,
+                "final_value": 13295.592310192507
+            }
+        },
+        {
+            "rank": 10,
+            "parameters": {
+                "vel_buy_threshold": 50,
+                "vel_sell_threshold": -50,
+                "acc_buy_threshold": 25,
+                "acc_sell_threshold": -50,
+                "stop_loss_pct": 0.03,
+                "take_profit_pct": 0.1,
+                "position_size": 1.0,
+                "min_hold_days": 3,
+                "trend_filter": true
+            },
+            "performance": {
+                "total_return": 0.32945420046510954,
+                "annualized_return": 0.5337851999067424,
+                "sharpe_ratio": 1.744095565067855,
+                "max_drawdown": 0.1301147876732585,
+                "win_rate": 0.6428571428571429,
+                "num_trades": 28,
+                "final_value": 13294.542004651095
+            }
+        }
+    ]
+}

@@ -1,0 +1,500 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 30825570,
+        "GUID": "https://en.coinotag.com/mixed-crypto-sentiments-bitcoins-future-divides-investors-amid-market-recovery/",
+        "PUBLISHED_ON": 1720742795,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/30825570.jpeg",
+        "TITLE": "Mixed Crypto Sentiments: Bitcoin\u2019s Future Divides Investors Amid Market Recovery",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/mixed-crypto-sentiments-bitcoins-future-divides-investors-amid-market-recovery/",
+        "SOURCE_ID": 77,
+        "BODY": "The sentiments surrounding cryptocurrency values continue to be highly divided among investors and market participants. New data reveals nearly half of the respondents believe in a bullish future for cryptocurrencies, while a significant portion remains wary or neutral. Interestingly, experienced cryptocurrency owners and industry insiders maintain a notably positive outlook, showcasing their enduring faith in",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742863,
+        "UPDATED_ON": 1720742864,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30836332,
+        "GUID": "https://bitcoinworld.co.in/?p=76616",
+        "PUBLISHED_ON": 1720742794,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Crypto Payment Service Payeer Hit With Record $10 Million Fine In Lithuania",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/crypto-payment-service-payeer-hit-with-record-10-million-fine-in-lithuania/",
+        "SOURCE_ID": 82,
+        "BODY": "Payeer was fined approximately $10 million in Lithuania after it allegedly allowed transfers to sanctioned banks. The Lithuanian Financial Crime Investigation Service (FNTT) imposed fines of 9.29 million euros (approximately $10 million) on crypto payment company Payeer, according to a July 7 announcement. The government agency claimed that Payeer violated Anti-Money Laundering regulations and allowed",
+        "KEYWORDS": "Latest News|News|#Lithuania|$10M Fine|Crypto Payment Service|Payeer|record",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720762097,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497781,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30825518,
+        "GUID": "https://en.coinotag.com/donald-trump-to-speak-at-bitcoin-2024-conference-amid-crypto-regulatory-clash-with-biden/",
+        "PUBLISHED_ON": 1720742732,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/30825518.jpeg",
+        "TITLE": "Donald Trump to Speak at Bitcoin 2024 Conference Amid Crypto Regulatory Clash with Biden",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/donald-trump-to-speak-at-bitcoin-2024-conference-amid-crypto-regulatory-clash-with-biden/",
+        "SOURCE_ID": 77,
+        "BODY": "Former U.S. President Donald Trump has been announced as a keynote speaker for the Bitcoin 2024 conference in Nashville, Tennessee. The House of Representatives has delayed their vote on overriding President Biden\u2019s veto concerning the SEC\u2019s SAB 121 rule. The dual events reveal the growing political divide surrounding cryptocurrency as the 2024 presidential election approaches.",
+        "KEYWORDS": "News|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742753,
+        "UPDATED_ON": 1720742753,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497762,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30825413,
+        "GUID": "https://ambcrypto.com/?p=406271",
+        "PUBLISHED_ON": 1720742451,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Donald Trump will win, help Bitcoin reach $150K in 2025 \u2013 Analyst",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/donald-trump-will-win-help-bitcoin-reach-150k-in-2025-analyst/",
+        "SOURCE_ID": 32,
+        "BODY": "Former President Trump to speak at Bitcoin 2024 amidst the House's vote to delay Biden's SEC veto.",
+        "KEYWORDS": "Bitcoin|BTC Trading View|News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742567,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497752,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30825411,
+        "GUID": "https://nulltx.com/?p=129350",
+        "PUBLISHED_ON": 1720742445,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+        "TITLE": "BlockDAG vs. FLOKI and TIA: Leading Layer 1 Blockchain Growth",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://nulltx.com/the-blockdag-vs-floki-and-tia-leading-layer-1-blockchain-growth/",
+        "SOURCE_ID": 25,
+        "BODY": "BlockDAG: Pioneering the Layer 1 Blockchain with a 1300% Value Surge; Floki Inu & Celestia Price Surges Shift Market Dynamics As the cryptocurrency market experiences a downturn, Floki Inu and Celestia are bucking the trend with potential surges driven by new updates. Amidst these developments, BlockDAG has emerged as a",
+        "KEYWORDS": "Press Releases",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742563,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 25,
+            "SOURCE_KEY": "themerkle",
+            "NAME": "NullTx",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/nulltx.png",
+            "URL": "https://nulltx.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497760,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1673068655
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 118,
+                "NAME": "TIA",
+                "CATEGORY": "TIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 107,
+                "NAME": "FLOKI",
+                "CATEGORY": "FLOKI"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30825368,
+        "GUID": "https://bitcoinist.com/?p=309834",
+        "PUBLISHED_ON": 1720742441,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/13/30825368.jpeg",
+        "TITLE": "Crypto Sentiments Divided: 49% Bullish Despite Recent Market Turbulence, Survey Finds",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinist.com/crypto-sentiments-divided-bullish-market-turbulence/",
+        "SOURCE_ID": 13,
+        "BODY": "With the cryptocurrency market still tumbling through its never-ending cycles, a recent survey of CoinGecko touched on those embedded inside this rollercoaster \u2013 and drew out what appeared to be their sentiments. The survey ran between June 25 and July 8, collecting answers from over 2,500 respondents, most of whom have some connection to the",
+        "KEYWORDS": "Crypto News|Bearish Market|bitcoin|Bitcoin Bullish|Bitcoin market|Bullish market|CoinGecko|crypto|Crypto Market|survey",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742524,
+        "UPDATED_ON": 1720742525,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 13,
+            "SOURCE_KEY": "bitcoinist",
+            "NAME": "Bitcoinist",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoinist.png",
+            "URL": "https://bitcoinist.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1387843200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 48,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497747,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620995
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30825360,
+        "GUID": "https://dailyhodl.com/?p=294996",
+        "PUBLISHED_ON": 1720742427,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Whale Withdraws Uniswap (UNI) and Aave Tokens From Kraken: Lookonchain",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/07/11/whale-withdraws-uniswap-uni-and-aave-tokens-from-kraken-lookonchain/",
+        "SOURCE_ID": 37,
+        "BODY": "A crypto whale is accumulating massive amounts of Uniswap (UNI) and Aave (AAVE), according to on-chain data. Blockchain tracking firm Lookonchain reports that the deep-pocked investor abruptly spent $4 million to add more UNI, the native asset of the decentralized exchange (DEX), and AAVE, a money market protocol, to his digital asset holdings. \u201cA whale/institution The post Whale Withdraws Uniswap (UNI) and Aave Tokens From Kraken: Lookonchain appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|Trading|Aave|Kraken|News|UNI|Uniswap",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720742521,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497737,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 53,
+                "NAME": "UNI",
+                "CATEGORY": "UNI"
+            },
+            {
+                "TYPE": "122",
+                "ID": 2,
+                "NAME": "AAVE",
+                "CATEGORY": "AAVE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 29,
+                "NAME": "ICO",
+                "CATEGORY": "ICO"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 30826482,
+        "GUID": "https://timestabloid.com/?p=40632",
+        "PUBLISHED_ON": 1720742417,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+        "TITLE": "Blockchain\u2019s New Dawn: BlockDAG Spearheads $57.4M Movement; SHIB Burn Rates and Cardano Price Surges",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://timestabloid.com/blockchains-new-dawn-blockdag-spearheads-57-4m-movement/",
+        "SOURCE_ID": 67,
+        "BODY": "In the cryptocurrency arena, giants like Shiba Inu, Cardano, and the breakthrough contender BlockDAG are taking significant leaps forward. Shiba Inu\u2019s sharp rise in token burning suggests an impending price climb, while Cardano focuses on green technology in line with upcoming EU standards. Meanwhile, BlockDAG\u00a0unveils revolutionary mining technology that could deliver considerable profits. These advances The post Blockchain\u2019s New Dawn: BlockDAG Spearheads $57.4M Movement; SHIB Burn Rates and Cardano Price Surges appeared first on Times Tabloid - Latest Cryptocurrency News, Bitcoin (BTC) News, Ethereum (ETH) News, Shiba Inu (SHIB) News, Ripple's XRP News .",
+        "KEYWORDS": "Finance",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1720744515,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 67,
+            "SOURCE_KEY": "timestabloid",
+            "NAME": "TimesTabloid",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/67/default.png",
+            "URL": "https://timestabloid.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497776,
+            "CREATED_ON": 1664381507,
+            "UPDATED_ON": 1673235440
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 3,
+                "NAME": "ADA",
+                "CATEGORY": "ADA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            }
+        ]
+    }
+]

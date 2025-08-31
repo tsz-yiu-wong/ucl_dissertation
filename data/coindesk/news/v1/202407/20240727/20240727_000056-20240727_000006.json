@@ -1,0 +1,128 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 31594913,
+        "GUID": "https://en.coin-turk.com/?p=158600",
+        "PUBLISHED_ON": 1722038456,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/79/31594913.jpeg",
+        "TITLE": "Solana Ecosystem Achieves Significant Gains",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coin-turk.com/solana-ecosystem-achieves-significant-gains/",
+        "SOURCE_ID": 79,
+        "BODY": "Solana ecosystem saw significant gains in the last 24 hours. Market value of Solana altcoins jumped from $220.93 billion to $234.7 billion. Continue Reading: Solana Ecosystem Achieves Significant Gains The post Solana Ecosystem Achieves Significant Gains appeared first on COINTURK NEWS .",
+        "KEYWORDS": "Solana (SOL)",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1722038475,
+        "UPDATED_ON": 1722038477,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 79,
+            "SOURCE_KEY": "cointurken",
+            "NAME": "CoinTurk News",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/79/default.png",
+            "URL": "https://en.coin-turk.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497533,
+            "CREATED_ON": 1689939795,
+            "UPDATED_ON": 1690273097
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 31594915,
+        "GUID": "https://dailyhodl.com/?p=296678",
+        "PUBLISHED_ON": 1722038406,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+        "TITLE": "Low-Cap Altcoin Surges by More Than 27% This Week Amid New Involvement in CBDC Project",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://dailyhodl.com/2024/07/26/low-cap-altcoin-surges-by-more-than-27-this-week-amid-new-involvement-in-cbdc-project/",
+        "SOURCE_ID": 37,
+        "BODY": "One low-cap altcoin surged by more than 27% this week amid its newly announced involvement in a central bank digital currency (CBDC) project. Coti (COTI) is a privacy-focused layer-2 network built on Ethereum (ETH). The project\u2019s native asset is trading at $0.118 at time of writing, up from $0.0929 one week ago. Coti announced on The post Low-Cap Altcoin Surges by More Than 27% This Week Amid New Involvement in CBDC Project appeared first on The Daily Hodl .",
+        "KEYWORDS": "Altcoins|cbdc|central bank digital currency|coti|News",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1722040250,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 37,
+            "SOURCE_KEY": "dailyhodl",
+            "NAME": "The Daily Hodl",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/dailyhodl.png",
+            "URL": "https://dailyhodl.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1513555200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 59,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497519,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621079
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 26,
+                "NAME": "FIAT",
+                "CATEGORY": "FIAT"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    }
+]

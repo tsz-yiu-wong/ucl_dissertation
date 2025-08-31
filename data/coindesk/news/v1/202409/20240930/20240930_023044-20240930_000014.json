@@ -1,0 +1,890 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 34135687,
+        "GUID": "https://news.bitcoin.com/?p=674521&preview=true&preview_id=674521",
+        "PUBLISHED_ON": 1727663444,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/34135687.jpeg",
+        "TITLE": "Malicious Crypto-Stealing App Exposed on Google Play",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/malicious-crypto-stealing-app-exposed-on-google-play/",
+        "SOURCE_ID": 14,
+        "BODY": "An app on Google Play was discovered stealing cryptocurrency from users, employing advanced social engineering and trusted protocols. Check Point Research exposed the app after it had siphoned $70,000, deceiving over 150 victims. The attackers used the Walletconnect protocol to appear legitimate, manipulating Google search rankings and avoiding detection through encryption and obfuscation techniques. Malicious",
+        "KEYWORDS": "Security|Check Point Research|Crypto|Cryptocurrency|cybercriminal|decentralized finance|Digital Assets|drainer|encryption|Google Play|Malware|obfuscation|search rankings|Social Engineering|Transaction|walletconnect",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727663560,
+        "UPDATED_ON": 1727663561,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 64,
+                "NAME": "RESEARCH",
+                "CATEGORY": "RESEARCH"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34135679,
+        "GUID": "https://cointelegraph.com/news/california-governor-vetoes-controversial-ai-safety-bill",
+        "PUBLISHED_ON": 1727663375,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+        "TITLE": "California governor vetoes hotly contested AI safety bill",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://cointelegraph.com/news/california-governor-vetoes-controversial-ai-safety-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "SOURCE_ID": 16,
+        "BODY": "Gavin Newsom vetoed SB 1048, saying that \u201cwhile well-intentioned,\u201d it could place unnecessary restrictions on emerging AI companies in California.",
+        "KEYWORDS": "sb 1047|ai safety bill|newsom ai|california ai bill|ai safety|ai legislation|gavin newsom ai|gavin newsom tech|california ai bill",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727663556,
+        "UPDATED_ON": 1727684969,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 16,
+            "SOURCE_KEY": "cointelegraph",
+            "NAME": "CoinTelegraph",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cointelegraph.png",
+            "URL": "https://cointelegraph.com/rss",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1382227200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 66,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497953,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620813
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34134720,
+        "GUID": "https://www.cryptopolitan.com/?p=594346",
+        "PUBLISHED_ON": 1727661156,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/43/34134720.jpeg",
+        "TITLE": "What Japan\u2019s new prime minister means for crypto",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptopolitan.com/what-japans-new-prime-minister-means-for-crypto/",
+        "SOURCE_ID": 43,
+        "BODY": "As of Sept. 27, 2024 Liberal Democratic Party member Shigeru Ishiba has been voted the next prime minister (PM) of Japan. But Ishiba\u2019s former role as defense minster and his affinity for taxes and revving the money printer, could be problematic for crypto enthusiasts in the country. Christian. Military expansionist. Banker. Incoming Japanese PM Shigeru",
+        "KEYWORDS": "News|Bitcoin|Japan|JPY",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727661240,
+        "UPDATED_ON": 1727661241,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 43,
+            "SOURCE_KEY": "cryptopolitan",
+            "NAME": "Cryptopolitan",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/cryptopolitan.png",
+            "URL": "https://www.cryptopolitan.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497870,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1681205909
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34134596,
+        "GUID": "https://en.coinotag.com/breakingnews/musk-warns-of-last-unified-democratic-election-if-trump-loses-highlights-potential-impact-on-swing-states/",
+        "PUBLISHED_ON": 1727660859,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/34134596.jpeg",
+        "TITLE": "Musk Warns of Last Unified Democratic Election if Trump Loses, Highlights Potential Impact on Swing States",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/musk-warns-of-last-unified-democratic-election-if-trump-loses-highlights-potential-impact-on-swing-states/",
+        "SOURCE_ID": 77,
+        "BODY": "COINOTAG reported on September 30 that Musk highlighted a significant concern on his social platform, stating that many Americans are unaware of the potential long-term implications if Trump is not",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727660921,
+        "UPDATED_ON": 1727660922,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 63,
+                "NAME": "OTHER",
+                "CATEGORY": "OTHER"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34134194,
+        "GUID": "https://news.bitcoin.com/?p=674534&preview=true&preview_id=674534",
+        "PUBLISHED_ON": 1727659848,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/34134194.jpeg",
+        "TITLE": "Dutch Regulator Warns of Crypto Pump-and-Dump, New Regulation to Ban These Schemes",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/dutch-regulator-warns-of-crypto-pump-and-dump-new-regulation-to-ban-these-schemes/",
+        "SOURCE_ID": 14,
+        "BODY": "The Dutch Authority for the Financial Markets (AFM) has issued a warning about the dangers of pump-and-dump schemes in the cryptocurrency space, as new regulations prepare to target this market manipulation tactic. The upcoming Markets in Crypto-Assets Regulation (MiCAR), effective from Dec. 30 will ban these practices. AFM Sounds Alarm on Crypto Pump-and-Dump Schemes The",
+        "KEYWORDS": "Regulation|AFM|Bitcoin|Crypto|Cryptocurrency|Digital Assets|Dutch Authority|investor protection|market|market manipulation|MiCAR|pump and dump|Scams|Social Media|trading",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727659970,
+        "UPDATED_ON": 1727659970,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34134351,
+        "GUID": "https://www.bloomberg.com/news/articles/2024-09-30/crypto-mogul-zhao-vows-more-tech-investment-after-leaving-us-custody",
+        "PUBLISHED_ON": 1727659744,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/103/34134351.jpeg",
+        "TITLE": "Crypto Billionaire Zhao Vows More Tech Investment After Leaving US Custody",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.bloomberg.com/news/articles/2024-09-30/crypto-mogul-zhao-vows-more-tech-investment-after-leaving-us-custody",
+        "SOURCE_ID": 103,
+        "BODY": "Billionaire Changpeng Zhao pledged to keep investing in the blockchain sector as well as artificial intelligence and biotechnology, in the crypto mogul\u2019s first public comments since his release from US custody.",
+        "KEYWORDS": "",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727660339,
+        "UPDATED_ON": 1727660340,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 103,
+            "SOURCE_KEY": "bloomberg_crypto_",
+            "NAME": "Bloomberg (Crypto)",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/103/default.png",
+            "URL": "https://feeds.bloomberg.com/crypto/news.rss?ageHours=10000000",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1365724800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497962,
+            "CREATED_ON": 1721308309,
+            "UPDATED_ON": 1721308597
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133732,
+        "GUID": "https://www.cryptointelligence.co.uk/?p=22251",
+        "PUBLISHED_ON": 1727658780,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+        "TITLE": "DOGE and Bonk Rival Flying Pepe (PEPEFLY) Memecoin Will Skyrocket Over 16,000% Before Exchange Listing",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://www.cryptointelligence.co.uk/doge-and-bonk-rival-flying-pepe-pepefly-memecoin-will-skyrocket-over-16000-before-exchange-listing/",
+        "SOURCE_ID": 95,
+        "BODY": "Flying Pepe could turn early investors into multi-millionaires, like other memecoins, such as Shiba Inu (SHIB) and Dogecoin (DOGE), did. Flying Pepe (PEPEFLY), a Solana memecoin launched today, is set to explode over 16,000% in price in the coming days. This is because PEPEFLY is set to soon be listed on numerous crypto exchanges, according to reports. This will give the Solana memecoin exposure to millions of additional investors, who will pour funds into the coin and cause its price to rally, which will benefit investors who buy before these new exchange listings. Currently, Flying Pepe can only be purchased",
+        "KEYWORDS": "Blockchain News|Crypto News Today",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658818,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 95,
+            "SOURCE_KEY": "cryptointelligence",
+            "NAME": "CryptoIntelligence",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/95/default.png",
+            "URL": "https://www.cryptointelligence.co.uk/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1554076800,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497969,
+            "CREATED_ON": 1710179061,
+            "UPDATED_ON": 1710179075
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 20,
+                "NAME": "DOGE",
+                "CATEGORY": "DOGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133729,
+        "GUID": "https://decrypt.co/?p=283700",
+        "PUBLISHED_ON": 1727658668,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/44/34133729.jpeg",
+        "TITLE": "Australia\u2019s Vinyl Group Hits the Right Note with $1.6M Serenade Crypto Collectibles Deal",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://decrypt.co/283700/australias-vinyl-group-1-6m-serenade-crypto-collectibles-deal",
+        "SOURCE_ID": 44,
+        "BODY": "The acquisition will accelerate Vinyl\u2019s expansion into the EU market while bolstering its digital and physical collectibles portfolio.",
+        "KEYWORDS": "matic-network|NFTs",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658812,
+        "UPDATED_ON": 1727658813,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 44,
+            "SOURCE_KEY": "decrypt",
+            "NAME": "Decrypt",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/decrypt.png",
+            "URL": "https://decrypt.co/feed",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1521331200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 57,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497962,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711620560
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133651,
+        "GUID": "https://bitcoinworld.co.in/?p=86981",
+        "PUBLISHED_ON": 1727658545,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Analysis: Bitcoin Approaches $66K, But Still Far From New Record Highs",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/analysis-bitcoin-approaches-66k/",
+        "SOURCE_ID": 82,
+        "BODY": "Analysis: Bitcoin Approaches $66K, But Still Far From New Record Highs As Bitcoin (BTC) edges closer to $66,000, many investors are wondering if the world\u2019s largest cryptocurrency by market capitalization is on the verge of entering a new bull market. Despite the recent upward momentum, Bitcoin remains far from reaching new all-time highs, and market",
+        "KEYWORDS": "Crypto News|analysis",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658625,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497859,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 15,
+                "NAME": "BUSINESS",
+                "CATEGORY": "BUSINESS"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133570,
+        "GUID": "https://bitcoinworld.co.in/?p=86978",
+        "PUBLISHED_ON": 1727658405,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Layer-1 Blockchain Sui Reaches $1 Billion in Total Value Locked (TVL) Milestone",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/layer-1-blockchain-sui-reaches-1-billion/",
+        "SOURCE_ID": 82,
+        "BODY": "Layer-1 Blockchain Sui Reaches $1 Billion in Total Value Locked (TVL) Milestone Sui, a rapidly growing Layer-1 blockchain, has officially reached the impressive milestone of $1 billion in total value locked (TVL), according to a recent announcement via X (formerly Twitter). This achievement comes in less than two years after the blockchain launched its mainnet,",
+        "KEYWORDS": "Crypto News|Layer-1",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658431,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497859,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 13,
+                "NAME": "BLOCKCHAIN",
+                "CATEGORY": "BLOCKCHAIN"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133451,
+        "GUID": "https://ambcrypto.com/?p=428282",
+        "PUBLISHED_ON": 1727658034,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Ethereum analysis: Profitable holders increase despite price dip",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/ethereum-analysis-profitable-holders-increase-despite-price-dip/",
+        "SOURCE_ID": 32,
+        "BODY": "Ethereum's price action reflects short-term bullish momentum, trading above its 50-day moving average despite recent declines.",
+        "KEYWORDS": "Ethereum|News|News 1|Social|Trading View|ambcrypto",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658134,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497968,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34133406,
+        "GUID": "https://en.coinotag.com/breakingnews/cftc-targets-bitcoin-scam-fraud-charges-filed-against-fake-trading-platform-aipu-ltd/",
+        "PUBLISHED_ON": 1727657982,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/77/34133406.jpeg",
+        "TITLE": "CFTC Targets Bitcoin Scam: Fraud Charges Filed Against Fake Trading Platform Aipu Ltd.",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://en.coinotag.com/breakingnews/cftc-targets-bitcoin-scam-fraud-charges-filed-against-fake-trading-platform-aipu-ltd/",
+        "SOURCE_ID": 77,
+        "BODY": "The U.S. Commodity Futures Trading Commission (CFTC) has initiated legal proceedings against a fraudulent online commodity trading platform. According to COINOTAG, charges include fraud and misappropriation of customer funds, primarily",
+        "KEYWORDS": "BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEGATIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727658034,
+        "UPDATED_ON": 1727658035,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 77,
+            "SOURCE_KEY": "coinotag",
+            "NAME": "CoinOtag",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/77/default.png",
+            "URL": "https://en.coinotag.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497877,
+            "CREATED_ON": 1686819961,
+            "UPDATED_ON": 1717748924
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 16,
+                "NAME": "COMMODITY",
+                "CATEGORY": "COMMODITY"
+            },
+            {
+                "TYPE": "122",
+                "ID": 41,
+                "NAME": "REGULATION",
+                "CATEGORY": "REGULATION"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34132706,
+        "GUID": "https://news.bitcoin.com/?p=674513&preview=true&preview_id=674513",
+        "PUBLISHED_ON": 1727656256,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/14/34132706.jpeg",
+        "TITLE": "Coinbase Sees Strong Q4 for Bitcoin, Fueled by US Rate Cuts, China Stimulus",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://news.bitcoin.com/coinbase-sees-strong-q4-for-bitcoin-fueled-by-us-rate-cuts-china-stimulus/",
+        "SOURCE_ID": 14,
+        "BODY": "Coinbase Institutional\u2019s report highlights optimism for the crypto market, driven by expectations of U.S. rate cuts and China\u2019s monetary stimulus, which could boost bitcoin\u2019s performance in Q4 2024. While bitcoin remains strong, ethereum faces challenges with rising transaction fees and limited impact from U.S. spot exchange-traded funds (ETFs). Coinbase: \u2018We Anticipate a Constructive Q4 2024\u2019",
+        "KEYWORDS": "Markets and Prices|Bitcoin|BTC|China|Coinbase|Crypto|Cryptocurrency|David Duong|David Han|DEX|ETH|ether|Ethereum|Solana|spot ETFs|TOKEN2049|U.S.",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727656315,
+        "UPDATED_ON": 1727656316,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 14,
+            "SOURCE_KEY": "bitcoin.com",
+            "NAME": "Bitcoin.com",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/bitcoincom.png",
+            "URL": "https://news.bitcoin.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1438387200,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 51,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497954,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1711621233
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            },
+            {
+                "TYPE": "122",
+                "ID": 6,
+                "NAME": "ASIA",
+                "CATEGORY": "ASIA"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 46,
+                "NAME": "SOL",
+                "CATEGORY": "SOL"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34132266,
+        "GUID": "https://u.today/70000-has-never-been-closer-for-bitcoin-btc-will-shiba-inu-shib-finally-reach-000002-ethereum-eth",
+        "PUBLISHED_ON": 1727654460,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/64/34132266.jpeg",
+        "TITLE": "$70,000 Has Never Been Closer For Bitcoin (BTC), Will Shiba Inu (SHIB) Finally Reach $0.00002? Ethereum (ETH) Is Missing Comeback",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://u.today/70000-has-never-been-closer-for-bitcoin-btc-will-shiba-inu-shib-finally-reach-000002-ethereum-eth",
+        "SOURCE_ID": 64,
+        "BODY": "Bitcoin on verge of reaching $70,000 as market recovers",
+        "KEYWORDS": "Bitcoin|BTC",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727655133,
+        "UPDATED_ON": 1727655134,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 64,
+            "SOURCE_KEY": "utoday",
+            "NAME": "U.Today",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/utoday.png",
+            "URL": "https://u.today/cryptocompare.php",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": 1506816000,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 49,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497957,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1745920032
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 14,
+                "NAME": "BTC",
+                "CATEGORY": "BTC"
+            },
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 44,
+                "NAME": "SHIB",
+                "CATEGORY": "SHIB"
+            },
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            }
+        ]
+    },
+    {
+        "TYPE": "121",
+        "ID": 34132050,
+        "GUID": "https://ambcrypto.com/?p=428262",
+        "PUBLISHED_ON": 1727654414,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+        "TITLE": "Pepe analysis: Is now the time to hold or sell amid recent rally?",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://ambcrypto.com/pepe-analysis-is-now-the-time-to-hold-or-sell-amid-recent-rally/",
+        "SOURCE_ID": 32,
+        "BODY": "PEPE moving above the 50DMA was another sign that the long-term momentum is shifting bullishly.",
+        "KEYWORDS": "Altcoin|Analysis|HideCryptopanic|Memecoins|News|News 1|No Homepage|Pepe|Social|Trading View",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "POSITIVE",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1727654562,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 32,
+            "SOURCE_KEY": "ambcrypto",
+            "NAME": "AMB Crypto",
+            "IMAGE_URL": "https://images.cryptocompare.com/news/default/ambcrypto.png",
+            "URL": "https://ambcrypto.com/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497968,
+            "CREATED_ON": 1657730129,
+            "UPDATED_ON": 1674467937
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 37,
+                "NAME": "MARKET",
+                "CATEGORY": "MARKET"
+            },
+            {
+                "TYPE": "122",
+                "ID": 50,
+                "NAME": "TRADING",
+                "CATEGORY": "TRADING"
+            },
+            {
+                "TYPE": "122",
+                "ID": 5,
+                "NAME": "ALTCOIN",
+                "CATEGORY": "ALTCOIN"
+            },
+            {
+                "TYPE": "122",
+                "ID": 93,
+                "NAME": "PEPE",
+                "CATEGORY": "PEPE"
+            }
+        ]
+    }
+]

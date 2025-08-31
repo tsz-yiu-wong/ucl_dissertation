@@ -1,0 +1,46 @@
+input
+1. embedding(news_text)
+2. 类别Multi-Hot([0,1,1,0,0,0,0,0,0,0,0])
+
+label
+1. Portfolio：
+    - Top‑20 市值占比（去掉稳定币）
+    - cap=0.2（避免btc权重过高）
+    - 权重归一化（加起来=1）
+    - 周调仓
+2. Dual-Head
+    - Head‑A：二分 Up (1) / Down (0)
+    - Head‑B：回归 Return（数值-绝对收益）
+    - 计算方式：
+        - 新闻时间 t
+        - P(t), 组合初始价格
+        - P(t+8h), 8小时后价格
+        - r_{t,8h}, 绝对收益
+        - 滚动 μ_{8h}, 过去7天8h的平均涨幅。（Return需要剥离趋势）
+        - 滚动 σ_{8h}, 过去7天8h的波动率。（归一化让阈值自适应行情）
+        - z_{t,8h} = (r-μ)/σ
+        
+        - if sign(z)>0, 二分Label = 1, else = 0
+        - 回归label = z
+
+model
+1. 监督学习
+2. 双模型-双头，Model‑1 预测 1h，Model‑2 预测 8h。
+
+
+
+
+
+dataset prompt:
+@format_dataset.py 帮我完成构建数据集的代码。数据集的字段包括，time，news_text，news_vector，categories，sign_1h，z_1h, sign_8h, z_8h。分别保存json格式跟Parquet格式。
+
+参考@sample_output.json ，“Data"里一个{}是一则新闻，每则新闻中：
+1. “PUBLISHED_ON”是“time”，不过需要注意，这里是时间戳，需要转化成YYYY-MM-DD HH-MM-SS。
+2. “BODY”是“news_text。
+3. 通过openai的embedding，把news_text转换为"news_vector"。
+4. “CATEGORY_DATA”里的每一个{}里面的“CATEGORY”是类别名，但是我们采用multi-hot，所以“categories”是一个11位的列表。按照categories_type = ["COMMODITY", "FIAT", "MARKET", "REGULATION", "ASIA", "EXCHANGE", "TECHNOLOGY", "FORKS", "BLOCKCHAIN", "PEOPLE", "OTHER"]的顺序，如果CATEGORY_DATA里有对应的category，则标为1，否则则为0。
+5. sign_1h，z_1h, sign_8h, z_8h，通过@cal_return.py 的“z_t_1h, z_t_8h = calculate_portfolio_metrics(input_datetime_str)”来获取，sign就是判断一下正负。需要注意的是这里传入的参数只精确到分钟，所以秒数<30，则传入分钟+1的时间。如果秒数>=30，则传入分钟+2的时间。
+
+另外所有新闻都在文件夹里，你需要一个global variable，我稍后更改。每一个文件夹里会有若干个@sample_output.json 一样的文件。你处理代码的时候应该遍历文件夹中的文件。
+
+注意所有文件目录都要用绝对路径。

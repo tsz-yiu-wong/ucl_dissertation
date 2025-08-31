@@ -1,0 +1,20 @@
+--- Backtest Simple Rank 1 Performance Report ---
+Parameters: {
+  "vel_buy_threshold": 200,
+  "vel_sell_threshold": -50,
+  "acc_buy_threshold": 25,
+  "acc_sell_threshold": -50,
+  "stop_loss_pct": 0.07,
+  "take_profit_pct": 0.15,
+  "position_size": 1.0,
+  "min_hold_days": 1,
+  "trend_filter": false
+}
+
+Total Return: 10.69%
+Annualized Return: 35.85%
+Sharpe Ratio: 1.325
+Max Drawdown: 10.41%
+Win Rate: 68.75%
+Num Trades: 32
+Final Value: 11069.003

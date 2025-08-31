@@ -1,0 +1,56 @@
+[
+    {
+        "TYPE": "121",
+        "ID": 23314797,
+        "GUID": "https://bitcoinworld.co.in/?p=65643",
+        "PUBLISHED_ON": 1707696774,
+        "PUBLISHED_ON_NS": null,
+        "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+        "TITLE": "Ethereum Co-Founder, Jeffrey Wilcke, Sent 4,300 ETH ($10.7M) To Kraken Exchange",
+        "SUBTITLE": null,
+        "AUTHORS": null,
+        "URL": "https://bitcoinworld.co.in/ethereum-co-founder-jeffrey-wilcke-sent-4300-eth-10-7m-to-kraken-exchange/",
+        "SOURCE_ID": 82,
+        "BODY": "Jeffrey Wilcke, Ethereum\u2019s co-founder, has initiated substantial transaction, transferring 4,300 ETH worth about $10.7 Million to Kraken Exchange. Jeffrey Wilcke, co-founder of Ethereum, recently transferred 4,300 ETH (valued at approximately The post Ethereum Co-Founder, Jeffrey Wilcke, Sent 4,300 ETH ($10.7M) To Kraken Exchange appeared first on BitcoinWorld .",
+        "KEYWORDS": "Latest News|News|ETH|Ethereum co-founder|Exchange|Jeffrey Wilcke|KRAKEN",
+        "LANG": "EN",
+        "UPVOTES": 0,
+        "DOWNVOTES": 0,
+        "SCORE": 0,
+        "SENTIMENT": "NEUTRAL",
+        "STATUS": "ACTIVE",
+        "CREATED_ON": 1707696871,
+        "UPDATED_ON": null,
+        "SOURCE_DATA": {
+            "TYPE": "120",
+            "ID": 82,
+            "SOURCE_KEY": "bitcoinworld",
+            "NAME": "Bitcoin World",
+            "IMAGE_URL": "https://resources.cryptocompare.com/news/82/default.png",
+            "URL": "https://bitcoinworld.co.in/feed/",
+            "LANG": "EN",
+            "SOURCE_TYPE": "RSS",
+            "LAUNCH_DATE": null,
+            "SORT_ORDER": 0,
+            "BENCHMARK_SCORE": 0,
+            "STATUS": "ACTIVE",
+            "LAST_UPDATED_TS": 1753497641,
+            "CREATED_ON": 1698066984,
+            "UPDATED_ON": 1747932437
+        },
+        "CATEGORY_DATA": [
+            {
+                "TYPE": "122",
+                "ID": 24,
+                "NAME": "ETH",
+                "CATEGORY": "ETH"
+            },
+            {
+                "TYPE": "122",
+                "ID": 25,
+                "NAME": "EXCHANGE",
+                "CATEGORY": "EXCHANGE"
+            }
+        ]
+    }
+]
